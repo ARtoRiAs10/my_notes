@@ -1,67 +1,23 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Redux Practice notes · Practice Docs</title>
-<link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">
-<aside><h2 style="border:0;margin:.2rem 0"><a href="index.html" style="color:var(--ink)">📚 Practice Docs</a></h2>
-<input id="q" type="search" placeholder="Filter projects…" aria-label="Filter projects">
-<h3>Languages</h3>
-<a data-search="erlang_ erlang practice" href="erlang_.html">Erlang Practice</a>
-<a data-search="more_practice_in_erlang advanced erlang practice" href="more_practice_in_erlang.html">Advanced Erlang Practice</a>
-<a data-search="elixir elixir practice" href="elixir.html">Elixir Practice</a>
-<a data-search="odin odin practice" href="odin.html">Odin Practice</a>
-<a data-search="c-_ c practice" href="C-_.html">C Practice</a>
-<a data-search="c-plus_practice c++ practice" href="c-plus_practice.html">C++ Practice</a>
-<a data-search="assembly_lang assembly language practice" href="Assembly_lang.html">Assembly Language Practice</a>
-<a data-search="rust_basicss rust basics (production track)" href="rust_basicss.html">Rust Basics (Production Track)</a>
-<a data-search="go_practice_ go practice" href="go_practice_.html">Go Practice</a>
-<a data-search="java_practice java practice" href="java_practice.html">Java Practice</a>
-<a data-search="kotlin_practice kotlin practice" href="Kotlin_practice.html">Kotlin Practice</a>
-<a data-search="scala scala practice" href="Scala.html">Scala Practice</a>
-<a data-search="dart_practice dart practice" href="dart_practice.html">Dart Practice</a>
-<a data-search="julia- julia practice" href="Julia-.html">Julia Practice</a>
-<a data-search="r- r practice" href="R-.html">R Practice</a>
-<a data-search="javascript_practice javascript practice" href="javaScript_Practice.html">JavaScript Practice</a>
-<a data-search="typescript typescript practice" href="TypeScript.html">TypeScript Practice</a>
-<h3>Web &amp; frontend</h3>
-<a data-search="react react practice" href="react.html">React Practice</a>
-<a data-search="framer-motion_practice framer motion practice" href="Framer-motion_Practice.html">Framer Motion Practice</a>
-<a class="on" data-search="redux_practice redux practice" href="Redux_Practice.html">Redux Practice</a>
-<a data-search="python-pyside6-gui-practice pyside6 gui practice" href="Python-PySide6-GUI-Practice.html">PySide6 GUI Practice</a>
-<a data-search="streamlit streamlit practice" href="Streamlit.html">Streamlit Practice</a>
-<a data-search="chatbot chatbot (openrouter, free models)" href="chatbot.html">Chatbot (OpenRouter, Free Models)</a>
-<h3>Systems, infra &amp; backend</h3>
-<a data-search="docker_practice docker practice" href="Docker_practice.html">Docker Practice</a>
-<a data-search="kubernetes-practice kubernetes practice" href="Kubernetes-Practice.html">Kubernetes Practice</a>
-<a data-search="terraform terraform practice" href="terraform.html">Terraform Practice</a>
-<a data-search="jenkins jenkins practice" href="jenkins.html">Jenkins Practice</a>
-<a data-search="github git &amp; github mastery" href="github.html">Git &amp; GitHub Mastery</a>
-<a data-search="practice-backend practice backend (production api)" href="practice-backend.html">Practice Backend (Production API)</a>
-<a data-search="go_system_design_practice go system design practice" href="Go_system_design_practice.html">Go System Design Practice</a>
-<a data-search="java_system_design_practice java system design practice" href="java_system_design_practice.html">Java System Design Practice</a>
-<h3>Data &amp; AI</h3>
-<a data-search="big_data big data frameworks practice" href="Big_data.html">Big Data Frameworks Practice</a>
-<a data-search="pytorch_practice pytorch practice" href="pytorch_practice.html">PyTorch Practice</a>
-<a data-search="llm_from_scratch llm from scratch" href="LLM_from_Scratch.html">LLM From Scratch</a>
-<a data-search="ros__ ros 2 practice" href="Ros__.html">ROS 2 Practice</a>
-<a data-search="python-dsa python dsa practice" href="python-dsa.html">Python DSA Practice</a>
-<a data-search="java_dsa java dsa practice" href="Java_dsa.html">Java DSA Practice</a>
-<h3>Hub</h3>
-<a data-search="my_notes my notes — practice knowledge hub" href="my_notes.html">My Notes — Practice Knowledge Hub</a>
-</aside>
-<main><p class=meta><a href="../Redux_Practice.html">← Redux Practice</a></p><h1>Redux Practice — essential notes</h1><p>Repo <code>Redux_Practice</code> · 16 lessons · full lessons, code and assignments live in the GitHub repo.</p><ul><li><strong>1. Redux mental model</strong> — Single store, actions, reducers and unidirectional data flow.<br><em>Real-world:</em> Predictable cart state shared by header, page and drawer.</li>
-<li><strong>2. Actions and action creators</strong> — Typed action shapes and serialisable payloads only.<br><em>Real-world:</em> Analytics middleware seeing every meaningful user intent.</li>
-<li><strong>3. Reducers and immutable updates</strong> — Immer co-location, draft mutations and structural sharing.<br><em>Real-world:</em> Todo/order lists updated without accidental mutation bugs.</li>
-<li><strong>4. combineReducers and slice design</strong> — Feature slices with clear ownership and selectors.<br><em>Real-world:</em> Auth, cart and notifications evolving in separate teams.</li>
-<li><strong>5. Redux Toolkit (RTK) essentials</strong> — configureStore, createSlice and RTK Query rationale.<br><em>Real-world:</em> Boilerplate-light stores that still enforce serialisability.</li>
-<li><strong>6. Selectors and memoisation</strong> — reselect-style derived data and avoiding render storms.<br><em>Real-world:</em> Filtered product lists recomputed only when inputs change.</li>
-<li><strong>7. Middleware and thunk patterns</strong> — Async thunks vs listeners, cancellation and optimistic updates.<br><em>Real-world:</em> Checkout that optimistically clears the cart, rolls back on failure.</li>
-<li><strong>8. RTK Query</strong> — Cache tags, polling, optimistic mutations and endpoints from OpenAPI.<br><em>Real-world:</em> Server cache with automatic invalidation after mutations.</li>
-<li><strong>9. DevTools and time-travel debugging</strong> — Redux DevTools, action logging and replaying bug reports.<br><em>Real-world:</em> Reproducing a user&#x27;s exact state sequence from a support ticket.</li>
-<li><strong>10. Testing reducers, thunks and selectors</strong> — Pure reducer tests, mock stores and Given/When/Then flows.<br><em>Real-world:</em> CI proof that a discount rule cannot overcharge.</li>
-<li><strong>11. Persistence and rehydration</strong> — Selective persist, versioned migrations and secret exclusion.<br><em>Real-world:</em> A cart surviving refresh without persisting auth tokens.</li>
-<li><strong>12.  normalised state shape</strong> — Entities, foreign keys in store and denormalising at selectors.<br><em>Real-world:</em> Chat threads referencing messages without duplication.</li>
-<li><strong>13. Anti-patterns</strong> — Non-serialisable state, god-reducers, business logic in components.<br><em>Real-world:</em> Finding why a store grew to 400ms re-renders.</li>
-<li><strong>14. Migration JS -&gt; RTK + TS</strong> — Incremental slice extraction and typed dispatch/hooks.<br><em>Real-world:</em> Modernising a legacy store without freezing feature work.</li>
-<li><strong>15. Security and correctness</strong> — Never store secrets in Redux, validate persisted state on rehydrate.<br><em>Real-world:</em> A tampered localStorage cart cannot mint discounts server-side.</li>
-<li><strong>16. Performance: subscriptions and batching</strong> — useSelector equality, subscription optimisation and INP budgets.<br><em>Real-world:</em> Header badge updates that do not re-render the whole shell.</li></ul></main></div><script src="assets/app.js"></script></body></html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Redux Practice notes (pylit).">
+<title>Redux Practice · my_notes</title>
+<link rel="stylesheet" href="../assets/pylit.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="window.renderMathInElement&&renderMathInElement(document.body)"></script>
+</head><body>
+<button id="themeBtn" title="Toggle light/dark">◐ theme</button>
+<div id="container"><div id="background"></div>
+<div class="section" id="top"><div class="docs"><span class="section-link"><a href="#top">#</a></span><h1>Redux Practice</h1><p>Notes now live in the pylit layout — <a href="../Redux_Practice.html">open Redux Practice</a>.</p></div><div class="code"><p class="code-head">Redirect stub: the canonical page is the one linked at left.</p></div></div>
+<div class="footer">
+  <a href="../index.html">all notes</a> ·
+  <a href="https://github.com/ARtoRiAs10/my_notes">source on GitHub</a> ·
+  <a href="https://github.com/ARtoRiAs10">@ARtoRiAs10</a> ·
+  built by <a href="https://github.com/ARtoRiAs10/my_notes/blob/main/scripts/build_site.py">scripts/build_site.py</a>
+</div></div>
+<div id="modal"><span class="close">&times;</span><div><img alt=""><p></p></div></div>
+<script src="../assets/interactive.js"></script>
+</body></html>

@@ -1,66 +1,23 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Streamlit Practice notes · Practice Docs</title>
-<link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">
-<aside><h2 style="border:0;margin:.2rem 0"><a href="index.html" style="color:var(--ink)">📚 Practice Docs</a></h2>
-<input id="q" type="search" placeholder="Filter projects…" aria-label="Filter projects">
-<h3>Languages</h3>
-<a data-search="erlang_ erlang practice" href="erlang_.html">Erlang Practice</a>
-<a data-search="more_practice_in_erlang advanced erlang practice" href="more_practice_in_erlang.html">Advanced Erlang Practice</a>
-<a data-search="elixir elixir practice" href="elixir.html">Elixir Practice</a>
-<a data-search="odin odin practice" href="odin.html">Odin Practice</a>
-<a data-search="c-_ c practice" href="C-_.html">C Practice</a>
-<a data-search="c-plus_practice c++ practice" href="c-plus_practice.html">C++ Practice</a>
-<a data-search="assembly_lang assembly language practice" href="Assembly_lang.html">Assembly Language Practice</a>
-<a data-search="rust_basicss rust basics (production track)" href="rust_basicss.html">Rust Basics (Production Track)</a>
-<a data-search="go_practice_ go practice" href="go_practice_.html">Go Practice</a>
-<a data-search="java_practice java practice" href="java_practice.html">Java Practice</a>
-<a data-search="kotlin_practice kotlin practice" href="Kotlin_practice.html">Kotlin Practice</a>
-<a data-search="scala scala practice" href="Scala.html">Scala Practice</a>
-<a data-search="dart_practice dart practice" href="dart_practice.html">Dart Practice</a>
-<a data-search="julia- julia practice" href="Julia-.html">Julia Practice</a>
-<a data-search="r- r practice" href="R-.html">R Practice</a>
-<a data-search="javascript_practice javascript practice" href="javaScript_Practice.html">JavaScript Practice</a>
-<a data-search="typescript typescript practice" href="TypeScript.html">TypeScript Practice</a>
-<h3>Web &amp; frontend</h3>
-<a data-search="react react practice" href="react.html">React Practice</a>
-<a data-search="framer-motion_practice framer motion practice" href="Framer-motion_Practice.html">Framer Motion Practice</a>
-<a data-search="redux_practice redux practice" href="Redux_Practice.html">Redux Practice</a>
-<a data-search="python-pyside6-gui-practice pyside6 gui practice" href="Python-PySide6-GUI-Practice.html">PySide6 GUI Practice</a>
-<a class="on" data-search="streamlit streamlit practice" href="Streamlit.html">Streamlit Practice</a>
-<a data-search="chatbot chatbot (openrouter, free models)" href="chatbot.html">Chatbot (OpenRouter, Free Models)</a>
-<h3>Systems, infra &amp; backend</h3>
-<a data-search="docker_practice docker practice" href="Docker_practice.html">Docker Practice</a>
-<a data-search="kubernetes-practice kubernetes practice" href="Kubernetes-Practice.html">Kubernetes Practice</a>
-<a data-search="terraform terraform practice" href="terraform.html">Terraform Practice</a>
-<a data-search="jenkins jenkins practice" href="jenkins.html">Jenkins Practice</a>
-<a data-search="github git &amp; github mastery" href="github.html">Git &amp; GitHub Mastery</a>
-<a data-search="practice-backend practice backend (production api)" href="practice-backend.html">Practice Backend (Production API)</a>
-<a data-search="go_system_design_practice go system design practice" href="Go_system_design_practice.html">Go System Design Practice</a>
-<a data-search="java_system_design_practice java system design practice" href="java_system_design_practice.html">Java System Design Practice</a>
-<h3>Data &amp; AI</h3>
-<a data-search="big_data big data frameworks practice" href="Big_data.html">Big Data Frameworks Practice</a>
-<a data-search="pytorch_practice pytorch practice" href="pytorch_practice.html">PyTorch Practice</a>
-<a data-search="llm_from_scratch llm from scratch" href="LLM_from_Scratch.html">LLM From Scratch</a>
-<a data-search="ros__ ros 2 practice" href="Ros__.html">ROS 2 Practice</a>
-<a data-search="python-dsa python dsa practice" href="python-dsa.html">Python DSA Practice</a>
-<a data-search="java_dsa java dsa practice" href="Java_dsa.html">Java DSA Practice</a>
-<h3>Hub</h3>
-<a data-search="my_notes my notes — practice knowledge hub" href="my_notes.html">My Notes — Practice Knowledge Hub</a>
-</aside>
-<main><p class=meta><a href="../Streamlit.html">← Streamlit Practice</a></p><h1>Streamlit Practice — essential notes</h1><p>Repo <code>Streamlit</code> · 15 lessons · full lessons, code and assignments live in the GitHub repo.</p><ul><li><strong>1. Streamlit execution model</strong> — Apps rerun top-to-bottom on every interaction; caching is explicit.<br><em>Real-world:</em> Dashboards that feel instant because expensive work is cached.</li>
-<li><strong>2. Widgets and inputs</strong> — Sliders/selectboxes/text inputs bound to state, and their rerun costs.<br><em>Real-world:</em> Analytics tools non-programmers can drive safely.</li>
-<li><strong>3. st.cache_data / st.cache_resource</strong> — Memoising dataframes vs singletons (models, connections).<br><em>Real-world:</em> A model loaded once per session, not per click.</li>
-<li><strong>4. Layout: columns, tabs, sidebar, containers</strong> — Composing readable pages without HTML soup.<br><em>Real-world:</em> Report pages stakeholders actually read.</li>
-<li><strong>5. Charts: native, Plotly, Altair, PyDeck</strong> — Choosing chart libs and their serialisation costs.<br><em>Real-world:</em> Map dashboards over delivery data (see practice/plot.py).</li>
-<li><strong>6. Session state patterns</strong> — Initialising, guarding and namespacing session_state keys.<br><em>Real-world:</em> Multi-step forms that survive reruns without losing input.</li>
-<li><strong>7. Forms and batching interactions</strong> — st.form batching so apps do not rerun per keystroke.<br><em>Real-world:</em> Parameter sweeps evaluated on one explicit Submit.</li>
-<li><strong>8. File upload/download</strong> — BytesIO handling, size limits and type checks (OWASP).<br><em>Real-world:</em> Users analysing their own CSVs without server risk.</li>
-<li><strong>9. Secrets and config</strong> — st.secrets/.env handling — never hard-code keys.<br><em>Real-world:</em> Apps deployable to Streamlit Cloud with scoped secrets.</li>
-<li><strong>10. Auth patterns (survey)</strong> — OIDC/query-param approaches and their limits.<br><em>Real-world:</em> Internal tools gated beyond &#x27;anyone with the link&#x27;.</li>
-<li><strong>11. Multipage apps</strong> — pages/ routing and shared cached loaders.<br><em>Real-world:</em> Suites of small tools under one navigation.</li>
-<li><strong>12. Performance profiling</strong> — Callback costs, fragment reruns (@st.fragment) and measured wins.<br><em>Real-world:</em> A dashboard going from 6s to 400ms per interaction.</li>
-<li><strong>13. Testing Streamlit apps</strong> — AppTest harness for widget logic without a browser.<br><em>Real-world:</em> CI catching a broken widget before deploy.</li>
-<li><strong>14. Deploying: Docker + Streamlit Cloud</strong> — Requirements pinning, headless flags and health checks.<br><em>Real-world:</em> One Dockerfile moving between local and cloud hosting.</li>
-<li><strong>15. Capstone: data-explorer app</strong> — Upload→clean→chart→download with caching, tests and a README runbook.<br><em>Real-world:</em> A complete, shippable Streamlit application.</li></ul></main></div><script src="assets/app.js"></script></body></html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Streamlit Practice notes (pylit).">
+<title>Streamlit Practice · my_notes</title>
+<link rel="stylesheet" href="../assets/pylit.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="window.renderMathInElement&&renderMathInElement(document.body)"></script>
+</head><body>
+<button id="themeBtn" title="Toggle light/dark">◐ theme</button>
+<div id="container"><div id="background"></div>
+<div class="section" id="top"><div class="docs"><span class="section-link"><a href="#top">#</a></span><h1>Streamlit Practice</h1><p>Notes now live in the pylit layout — <a href="../Streamlit.html">open Streamlit Practice</a>.</p></div><div class="code"><p class="code-head">Redirect stub: the canonical page is the one linked at left.</p></div></div>
+<div class="footer">
+  <a href="../index.html">all notes</a> ·
+  <a href="https://github.com/ARtoRiAs10/my_notes">source on GitHub</a> ·
+  <a href="https://github.com/ARtoRiAs10">@ARtoRiAs10</a> ·
+  built by <a href="https://github.com/ARtoRiAs10/my_notes/blob/main/scripts/build_site.py">scripts/build_site.py</a>
+</div></div>
+<div id="modal"><span class="close">&times;</span><div><img alt=""><p></p></div></div>
+<script src="../assets/interactive.js"></script>
+</body></html>

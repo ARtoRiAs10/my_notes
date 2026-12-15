@@ -1,78 +1,581 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Odin Practice · Practice Docs</title>
-<link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">
-<aside><h2 style="border:0;margin:.2rem 0"><a href="index.html" style="color:var(--ink)">📚 Practice Docs</a></h2>
-<input id="q" type="search" placeholder="Filter projects…" aria-label="Filter projects">
-<h3>Languages</h3>
-<a data-search="erlang_ erlang practice" href="erlang_.html">Erlang Practice</a>
-<a data-search="more_practice_in_erlang advanced erlang practice" href="more_practice_in_erlang.html">Advanced Erlang Practice</a>
-<a data-search="elixir elixir practice" href="elixir.html">Elixir Practice</a>
-<a class="on" data-search="odin odin practice" href="odin.html">Odin Practice</a>
-<a data-search="c-_ c practice" href="C-_.html">C Practice</a>
-<a data-search="c-plus_practice c++ practice" href="c-plus_practice.html">C++ Practice</a>
-<a data-search="assembly_lang assembly language practice" href="Assembly_lang.html">Assembly Language Practice</a>
-<a data-search="rust_basicss rust basics (production track)" href="rust_basicss.html">Rust Basics (Production Track)</a>
-<a data-search="go_practice_ go practice" href="go_practice_.html">Go Practice</a>
-<a data-search="java_practice java practice" href="java_practice.html">Java Practice</a>
-<a data-search="kotlin_practice kotlin practice" href="Kotlin_practice.html">Kotlin Practice</a>
-<a data-search="scala scala practice" href="Scala.html">Scala Practice</a>
-<a data-search="dart_practice dart practice" href="dart_practice.html">Dart Practice</a>
-<a data-search="julia- julia practice" href="Julia-.html">Julia Practice</a>
-<a data-search="r- r practice" href="R-.html">R Practice</a>
-<a data-search="javascript_practice javascript practice" href="javaScript_Practice.html">JavaScript Practice</a>
-<a data-search="typescript typescript practice" href="TypeScript.html">TypeScript Practice</a>
-<h3>Web &amp; frontend</h3>
-<a data-search="react react practice" href="react.html">React Practice</a>
-<a data-search="framer-motion_practice framer motion practice" href="Framer-motion_Practice.html">Framer Motion Practice</a>
-<a data-search="redux_practice redux practice" href="Redux_Practice.html">Redux Practice</a>
-<a data-search="python-pyside6-gui-practice pyside6 gui practice" href="Python-PySide6-GUI-Practice.html">PySide6 GUI Practice</a>
-<a data-search="streamlit streamlit practice" href="Streamlit.html">Streamlit Practice</a>
-<a data-search="chatbot chatbot (openrouter, free models)" href="chatbot.html">Chatbot (OpenRouter, Free Models)</a>
-<h3>Systems, infra &amp; backend</h3>
-<a data-search="docker_practice docker practice" href="Docker_practice.html">Docker Practice</a>
-<a data-search="kubernetes-practice kubernetes practice" href="Kubernetes-Practice.html">Kubernetes Practice</a>
-<a data-search="terraform terraform practice" href="terraform.html">Terraform Practice</a>
-<a data-search="jenkins jenkins practice" href="jenkins.html">Jenkins Practice</a>
-<a data-search="github git &amp; github mastery" href="github.html">Git &amp; GitHub Mastery</a>
-<a data-search="practice-backend practice backend (production api)" href="practice-backend.html">Practice Backend (Production API)</a>
-<a data-search="go_system_design_practice go system design practice" href="Go_system_design_practice.html">Go System Design Practice</a>
-<a data-search="java_system_design_practice java system design practice" href="java_system_design_practice.html">Java System Design Practice</a>
-<h3>Data &amp; AI</h3>
-<a data-search="big_data big data frameworks practice" href="Big_data.html">Big Data Frameworks Practice</a>
-<a data-search="pytorch_practice pytorch practice" href="pytorch_practice.html">PyTorch Practice</a>
-<a data-search="llm_from_scratch llm from scratch" href="LLM_from_Scratch.html">LLM From Scratch</a>
-<a data-search="ros__ ros 2 practice" href="Ros__.html">ROS 2 Practice</a>
-<a data-search="python-dsa python dsa practice" href="python-dsa.html">Python DSA Practice</a>
-<a data-search="java_dsa java dsa practice" href="Java_dsa.html">Java DSA Practice</a>
-<h3>Hub</h3>
-<a data-search="my_notes my notes — practice knowledge hub" href="my_notes.html">My Notes — Practice Knowledge Hub</a>
-</aside>
-<main><p class=meta><a href="index.html">← All projects</a></p><h1>Odin Practice</h1><p><span class="badge">odin</span><span class="badge">18 lessons</span><span class="badge">~13h study</span><span class="badge">odin</span></p><p><a href="https://github.com/ARtoRiAs10/odin">GitHub repo ↗</a> · <a href="https://github.com/ARtoRiAs10/odin/blob/main/INTERVIEW_QUESTIONS.md">Top-50 interview Q&A</a> · <a href="https://github.com/ARtoRiAs10/odin/blob/main/CHEAT_SHEET.md">Cheat sheet</a> · <a href="https://github.com/ARtoRiAs10/odin/blob/main/README.md">Roadmap</a></p><h2>Lessons — detailed docs, code, assignments, real-world use</h2><table><tr><th>#</th><th>Topic</th><th>Level · time</th><th>Real-world use</th></tr><tr><td>1</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/01-odin-setup-and-compiler-workflow/README.md">Odin setup and compiler workflow</a></td><td>Foundation · ~30 min</td><td>Scratch tools and game prototypes compiling in milliseconds.</td></tr>
-<tr><td>2</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/02-procedural-core-values-types-constants/README.md">Procedural core: values, types, constants</a></td><td>Foundation · ~30 min</td><td>Engine code where state layout is obvious in the source.</td></tr>
-<tr><td>3</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/03-arrays-slices-strings-and-maps/README.md">Arrays, slices, strings and maps</a></td><td>Foundation · ~30 min</td><td>Asset loaders handing borrowed slices to renderers.</td></tr>
-<tr><td>4</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/04-pointers-references-and-soa-aos/README.md">Pointers, references and soa/AoS</a></td><td>Foundation · ~30 min</td><td>Particle systems laid out for SIMD cache efficiency.</td></tr>
-<tr><td>5</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/05-control-flow-and-procedures/README.md">Control flow and procedures</a></td><td>Foundation · ~30 min</td><td>Allocators and parsers with guaranteed cleanup via defer.</td></tr>
-<tr><td>6</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/06-structs-unions-and-enums/README.md">Structs, unions and enums</a></td><td>Foundation · ~30 min</td><td>Protocol buffers and window/event enums.</td></tr>
-<tr><td>7</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/07-ownership-via-allocators/README.md">Ownership via allocators</a></td><td>Foundation · ~30 min</td><td>Frame arenas in a game loop freed wholesale each frame.</td></tr>
-<tr><td>8</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/08-defer-when-and-compile-time-behaviour/README.md">defer, when and compile-time behaviour</a></td><td>Core · ~45 min</td><td>Debug-only instrumentation compiled out of release.</td></tr>
-<tr><td>9</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/09-packages-imports-and-foreign/README.md">Packages, imports and #foreign</a></td><td>Core · ~45 min</td><td>Calling SDL/OpenGL directly without wrapper layers.</td></tr>
-<tr><td>10</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/10-testing-with-odin-test/README.md">Testing with odin test</a></td><td>Core · ~45 min</td><td>CI on the command line without extra frameworks.</td></tr>
-<tr><td>11</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/11-buildx-and-build-modes/README.md"> #buildx and build modes</a></td><td>Core · ~45 min</td><td>One codebase, fast iteration + shipping binaries.</td></tr>
-<tr><td>12</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/12-simd-basics-simd-types/README.md">SIMD basics: simd types</a></td><td>Core · ~45 min</td><td>Physics/Audio kernels vectorised explicitly.</td></tr>
-<tr><td>13</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/13-metaprogramming-generics-type/README.md">Metaprogramming: generics, #type</a></td><td>Core · ~45 min</td><td>Generic containers spelled out at call sites.</td></tr>
-<tr><td>14</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/14-memory-debugging-patterns/README.md">Memory debugging patterns</a></td><td>Core · ~45 min</td><td>Leak-free tools proved by tracking allocator reports.</td></tr>
-<tr><td>15</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/15-bindings-survey-raylib-sdl/README.md">Bindings survey: raylib/SDL</a></td><td>Advanced · ~60 min</td><td>Windowed demos in an afternoon.</td></tr>
-<tr><td>16</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/16-performance-measurement/README.md">Performance measurement</a></td><td>Advanced · ~60 min</td><td>Hot loops tuned by measurement, not folklore.</td></tr>
-<tr><td>17</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/17-security-safety-checklist/README.md">Security/safety checklist</a></td><td>Advanced · ~60 min</td><td>Parsers that reject malformed input instead of UB.</td></tr>
-<tr><td>18</td><td><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/18-capstone-http-log-summariser/README.md">Capstone: HTTP log summariser</a></td><td>Advanced · ~60 min</td><td>A production-shaped Odin utility end to end.</td></tr></table><h2>Revision pack</h2><p>Cheat sheet (one page) · <code>flashcards.tsv</code> for Anki · <code>python3 quiz.py</code> timed mock interviews — all in the repo root, linked above.</p><h2>Interview preview (first 10 of 50)</h2><details><summary>What is Odin setup and compiler workflow, and when do you reach for it?</summary><p>odin build/run, single-file programs and package layout. In practice: Scratch tools and game prototypes compiling in milliseconds.</p></details>
-<details><summary>Write and explain code demonstrating Odin setup and compiler workflow. What does it output and why?</summary><p>odin build/run, single-file programs and package layout. Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```odin package main // Odin setup and compiler workflow // odin build/run, single-file programs and package layout. import &quot;core:fmt&quot; import &quot;core:slice&quot; demo_add :: proc(v: []int) -&gt; []int { out := make([]int, len(v)); copy(out, v); slice.sort(out); return out } main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) } ```</p></details>
-<details><summary>You&#x27;re using Odin setup and compiler workflow in a real system and it misbehaves under load/edge cases. What breaks first and how do you fix it?</summary><p>odin build/run, single-file programs and package layout. Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Scratch tools and game prototypes compiling in milliseconds.</p></details>
-<details><summary>What is Procedural core: values, types, constants, and when do you reach for it?</summary><p>No classes/OOP: data + procedures, explicit types everywhere. In practice: Engine code where state layout is obvious in the source.</p></details>
-<details><summary>Write and explain code demonstrating Procedural core: values, types, constants. What does it output and why?</summary><p>No classes/OOP: data + procedures, explicit types everywhere. Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```odin package main // Procedural core: values, types, constants // No classes/OOP: data + procedures, explicit types everywhere. import &quot;core:fmt&quot; import &quot;core:slice&quot; demo_add :: proc(v: []int) -&gt; []int { out := make([]int, len(v)); copy(out, v); slice.sort(out); return out } main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) } ```</p></details>
-<details><summary>You&#x27;re using Procedural core: values, types, constants in a real system and it misbehaves under load/edge cases. What breaks first and how do you fix it?</summary><p>No classes/OOP: data + procedures, explicit types everywhere. Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Engine code where state layout is obvious in the source.</p></details>
-<details><summary>What is Arrays, slices, strings and maps, and when do you reach for it?</summary><p>Slices as (ptr,len), fixed arrays and built-in maps. In practice: Asset loaders handing borrowed slices to renderers.</p></details>
-<details><summary>Write and explain code demonstrating Arrays, slices, strings and maps. What does it output and why?</summary><p>Slices as (ptr,len), fixed arrays and built-in maps. Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```odin package main // Arrays, slices, strings and maps // Slices as (ptr,len), fixed arrays and built-in maps. import &quot;core:fmt&quot; import &quot;core:slice&quot; demo_add :: proc(v: []int) -&gt; []int { out := make([]int, len(v)); copy(out, v); slice.sort(out); return out } main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) } ```</p></details>
-<details><summary>You&#x27;re using Arrays, slices, strings and maps in a real system and it misbehaves under load/edge cases. What breaks first and how do you fix it?</summary><p>Slices as (ptr,len), fixed arrays and built-in maps. Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Asset loaders handing borrowed slices to renderers.</p></details>
-<details><summary>What is Pointers, references and soa/AoS, and when do you reach for it?</summary><p>Pointer arithmetic, references and struct-of-arrays layout. In practice: Particle systems laid out for SIMD cache efficiency.</p></details><p>…plus 40 more in the <a href="https://github.com/ARtoRiAs10/odin/blob/main/INTERVIEW_QUESTIONS.md">full Top-50 on GitHub</a>.</p><h2>How to use this page</h2><p>Work the lessons in order, do each practice assignment, then drill the Top-50 with <code>quiz.py</code> and finish with the capstone. Essential notes: <a href="notes/odin.html">notes/odin</a>.</p></main></div><script src="assets/app.js"></script></body></html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Odin Practice — 18 lessons, explanation left / code right (pylit style).">
+<title>Odin Practice · my_notes</title>
+<link rel="stylesheet" href="assets/pylit.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="window.renderMathInElement&&renderMathInElement(document.body)"></script>
+</head><body>
+<button id="themeBtn" title="Toggle light/dark">◐ theme</button>
+<div id="container"><div id="background"></div>
+<div class="section" id="top"><div class="docs"><span class="section-link"><a href="#top">#</a></span><p><a class="parent" href="index.html">notes</a><a class="parent" href="odin.html">odin</a></p><h1>Odin Practice</h1><p><a href="https://github.com/ARtoRiAs10/odin"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ARtoRiAs10/odin?style=social"></a></p><p>18 lessons · each lesson: explanation on the left, its runnable code on the right (click any identifier in the code to highlight all its uses).</p><p><a href="https://github.com/ARtoRiAs10/odin">View the source repo</a> · <a href="https://github.com/ARtoRiAs10/odin/blob/main/CHEAT_SHEET.md">cheat sheet</a> · <a href="https://github.com/ARtoRiAs10/odin/blob/main/INTERVIEW_QUESTIONS.md">top-50 interview Q&amp;A</a></p></div><div class="code"><p class="code-head">How to read this page — pylit style: prose on the left explains the code on the right, section by section.<br><br>Click any identifier in a code panel (e.g. a function or class name) to dim everything else and glow all its occurrences. Use ◐ (top-right) to switch light/dark. On narrow screens each code block stacks below its explanation.</p></div></div><div class="section" id="01-odin-setup-and-compiler-workflow"><div class="docs"><span class="section-link"><a href="#01-odin-setup-and-compiler-workflow">#</a></span><h2>Odin setup and compiler workflow</h2><p>odin build/run, single-file programs and package layout.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Odin setup and compiler workflow&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Odin setup and compiler workflow in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Odin setup and compiler workflow</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Odin setup and compiler workflow (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Odin setup and compiler workflow</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Odin setup and compiler workflow composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>odin build/run, single-file programs and package layout. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Odin setup and compiler workflow</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Scratch tools and game prototypes compiling in milliseconds.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Odin setup and compiler workflow</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Odin setup and compiler workflow?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/01-odin-setup-and-compiler-workflow/example.md">lessons/01-odin-setup-and-compiler-workflow/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Odin setup and compiler workflow
+// odin build/run, single-file programs and package layout.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="02-procedural-core-values-types-constants"><div class="docs"><span class="section-link"><a href="#02-procedural-core-values-types-constants">#</a></span><h2>Procedural core: values, types, constants</h2><p>No classes/OOP: data + procedures, explicit types everywhere.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Procedural core: values, types, constants&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Procedural core: values, types, constants in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Procedural core: values, types, constants</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Procedural core: values, types, constants (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Procedural core: values, types, constants</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Procedural core: values, types, constants composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>No classes/OOP: data + procedures, explicit types everywhere. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Procedural core: values, types, constants</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Engine code where state layout is obvious in the source.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Procedural core: values, types, constants</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Procedural core: values, types, constants?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/02-procedural-core-values-types-constants/example.md">lessons/02-procedural-core-values-types-constants/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Procedural core: values, types, constants
+// No classes/OOP: data + procedures, explicit types everywhere.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="03-arrays-slices-strings-and-maps"><div class="docs"><span class="section-link"><a href="#03-arrays-slices-strings-and-maps">#</a></span><h2>Arrays, slices, strings and maps</h2><p>Slices as (ptr,len), fixed arrays and built-in maps.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Arrays, slices, strings and maps&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Arrays, slices, strings and maps in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Arrays, slices, strings and maps</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Arrays, slices, strings and maps (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Arrays, slices, strings and maps</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Arrays, slices, strings and maps composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Slices as (ptr,len), fixed arrays and built-in maps. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Arrays, slices, strings and maps</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Asset loaders handing borrowed slices to renderers.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Arrays, slices, strings and maps</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Arrays, slices, strings and maps?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/03-arrays-slices-strings-and-maps/example.md">lessons/03-arrays-slices-strings-and-maps/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Arrays, slices, strings and maps
+// Slices as (ptr,len), fixed arrays and built-in maps.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="04-pointers-references-and-soa-aos"><div class="docs"><span class="section-link"><a href="#04-pointers-references-and-soa-aos">#</a></span><h2>Pointers, references and soa/AoS</h2><p>Pointer arithmetic, references and struct-of-arrays layout.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Pointers, references and soa/AoS&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Pointers, references and soa/AoS in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Pointers, references and soa/AoS</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Pointers, references and soa/AoS (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Pointers, references and soa/AoS</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Pointers, references and soa/AoS composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Pointer arithmetic, references and struct-of-arrays layout. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Pointers, references and soa/AoS</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Particle systems laid out for SIMD cache efficiency.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Pointers, references and soa/AoS</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Pointers, references and soa/AoS?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/04-pointers-references-and-soa-aos/example.md">lessons/04-pointers-references-and-soa-aos/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Pointers, references and soa/AoS
+// Pointer arithmetic, references and struct-of-arrays layout.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="05-control-flow-and-procedures"><div class="docs"><span class="section-link"><a href="#05-control-flow-and-procedures">#</a></span><h2>Control flow and procedures</h2><p>defer discipline, labelled breaks and multiple returns.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Control flow and procedures&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Control flow and procedures in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Control flow and procedures</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Control flow and procedures (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Control flow and procedures</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Control flow and procedures composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>defer discipline, labelled breaks and multiple returns. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Control flow and procedures</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Allocators and parsers with guaranteed cleanup via defer.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Control flow and procedures</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Control flow and procedures?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/05-control-flow-and-procedures/example.md">lessons/05-control-flow-and-procedures/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Control flow and procedures
+// defer discipline, labelled breaks and multiple returns.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="06-structs-unions-and-enums"><div class="docs"><span class="section-link"><a href="#06-structs-unions-and-enums">#</a></span><h2>Structs, unions and enums</h2><p>Tagged unions, bitsets and packed field layouts.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Structs, unions and enums&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Structs, unions and enums in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Structs, unions and enums</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Structs, unions and enums (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Structs, unions and enums</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Structs, unions and enums composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Tagged unions, bitsets and packed field layouts. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Structs, unions and enums</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Protocol buffers and window/event enums.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Structs, unions and enums</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Structs, unions and enums?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/06-structs-unions-and-enums/example.md">lessons/06-structs-unions-and-enums/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Structs, unions and enums
+// Tagged unions, bitsets and packed field layouts.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="07-ownership-via-allocators"><div class="docs"><span class="section-link"><a href="#07-ownership-via-allocators">#</a></span><h2>Ownership via allocators</h2><p>Context allocators, temp allocator and arena patterns — no GC.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Ownership via allocators&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Ownership via allocators in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Ownership via allocators</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Ownership via allocators (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Ownership via allocators</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Ownership via allocators composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Context allocators, temp allocator and arena patterns — no GC. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Ownership via allocators</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Frame arenas in a game loop freed wholesale each frame.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Ownership via allocators</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Ownership via allocators?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/07-ownership-via-allocators/example.md">lessons/07-ownership-via-allocators/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Ownership via allocators
+// Context allocators, temp allocator and arena patterns — no GC.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="08-defer-when-and-compile-time-behaviour"><div class="docs"><span class="section-link"><a href="#08-defer-when-and-compile-time-behaviour">#</a></span><h2>defer, when and compile-time behaviour</h2><p>Compile-time if (when ODIN_DEBUG) and constant evaluation.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;defer, when and compile-time behaviour&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of defer, when and compile-time behaviour in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for defer, when and compile-time behaviour</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing defer, when and compile-time behaviour (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for defer, when and compile-time behaviour</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How defer, when and compile-time behaviour composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Compile-time if (when ODIN_DEBUG) and constant evaluation. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>defer, when and compile-time behaviour</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Debug-only instrumentation compiled out of release.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>defer, when and compile-time behaviour</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of defer, when and compile-time behaviour?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/08-defer-when-and-compile-time-behaviour/example.md">lessons/08-defer-when-and-compile-time-behaviour/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// defer, when and compile-time behaviour
+// Compile-time if (when ODIN_DEBUG) and constant evaluation.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="09-packages-imports-and-foreign"><div class="docs"><span class="section-link"><a href="#09-packages-imports-and-foreign">#</a></span><h2>Packages, imports and #foreign</h2><p>Vendor packages, C interop via #foreign and @(link_name).</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Packages, imports and #foreign&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Packages, imports and #foreign in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Packages, imports and #foreign</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Packages, imports and #foreign (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Packages, imports and #foreign</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Packages, imports and #foreign composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Vendor packages, C interop via #foreign and @(link_name). The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Packages, imports and #foreign</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Calling SDL/OpenGL directly without wrapper layers.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Packages, imports and #foreign</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Packages, imports and #foreign?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/09-packages-imports-and-foreign/example.md">lessons/09-packages-imports-and-foreign/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Packages, imports and <span class="ni">#foreign</span>
+// Vendor packages, C interop via <span class="ni">#foreign</span> and @(link_name).
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="10-testing-with-odin-test"><div class="docs"><span class="section-link"><a href="#10-testing-with-odin-test">#</a></span><h2>Testing with odin test</h2><p>Core:test runner and table-driven checks.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Testing with odin test&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Testing with odin test in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Testing with odin test</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Testing with odin test (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Testing with odin test</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Testing with odin test composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Core:test runner and table-driven checks. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Testing with odin test</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>CI on the command line without extra frameworks.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Testing with odin test</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Testing with odin test?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/10-testing-with-odin-test/example.md">lessons/10-testing-with-odin-test/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Testing with odin test
+// Core:test runner and table-driven checks.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="11-buildx-and-build-modes"><div class="docs"><span class="section-link"><a href="#11-buildx-and-build-modes">#</a></span><h2>#buildx and build modes</h2><p>Build flags, optimisation levels and debug/release variants.</p><ul><li><strong>Core vocabulary and mental model behind &#x27; #buildx and build modes&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of  #buildx and build modes in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for  #buildx and build modes</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing  #buildx and build modes (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for  #buildx and build modes</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How  #buildx and build modes composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Build flags, optimisation levels and debug/release variants. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code> #buildx and build modes</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>One codebase, fast iteration + shipping binaries.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code> #buildx and build modes</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of  #buildx and build modes?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/11-buildx-and-build-modes/example.md">lessons/11-buildx-and-build-modes/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+//  <span class="ni">#buildx</span> and build modes
+// Build flags, optimisation levels and debug/release variants.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="12-simd-basics-simd-types"><div class="docs"><span class="section-link"><a href="#12-simd-basics-simd-types">#</a></span><h2>SIMD basics: simd types</h2><p>Fixed-width SIMD vectors and lane operations.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;SIMD basics: simd types&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of SIMD basics: simd types in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for SIMD basics: simd types</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing SIMD basics: simd types (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for SIMD basics: simd types</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How SIMD basics: simd types composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Fixed-width SIMD vectors and lane operations. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>SIMD basics: simd types</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Physics/Audio kernels vectorised explicitly.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>SIMD basics: simd types</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of SIMD basics: simd types?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/12-simd-basics-simd-types/example.md">lessons/12-simd-basics-simd-types/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// SIMD basics: simd types
+// Fixed-width SIMD vectors and lane operations.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="13-metaprogramming-generics-type"><div class="docs"><span class="section-link"><a href="#13-metaprogramming-generics-type">#</a></span><h2>Metaprogramming: generics, #type</h2><p>Polymorphic procedures and compile-time type inspection.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Metaprogramming: generics, #type&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Metaprogramming: generics, #type in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Metaprogramming: generics, #type</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Metaprogramming: generics, #type (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Metaprogramming: generics, #type</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Metaprogramming: generics, #type composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Polymorphic procedures and compile-time type inspection. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Metaprogramming: generics, #type</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Generic containers spelled out at call sites.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Metaprogramming: generics, #type</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Metaprogramming: generics, #type?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/13-metaprogramming-generics-type/example.md">lessons/13-metaprogramming-generics-type/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Metaprogramming: generics, <span class="ni">#type</span>
+// Polymorphic procedures and compile-time type inspection.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="14-memory-debugging-patterns"><div class="docs"><span class="section-link"><a href="#14-memory-debugging-patterns">#</a></span><h2>Memory debugging patterns</h2><p>Tracking allocators, freeing discipline and valgrind crossover.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Memory debugging patterns&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Memory debugging patterns in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Memory debugging patterns</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Memory debugging patterns (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Memory debugging patterns</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Memory debugging patterns composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Tracking allocators, freeing discipline and valgrind crossover. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Memory debugging patterns</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Leak-free tools proved by tracking allocator reports.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Memory debugging patterns</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Memory debugging patterns?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/14-memory-debugging-patterns/example.md">lessons/14-memory-debugging-patterns/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Memory debugging patterns
+// Tracking allocators, freeing discipline and valgrind crossover.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="15-bindings-survey-raylib-sdl"><div class="docs"><span class="section-link"><a href="#15-bindings-survey-raylib-sdl">#</a></span><h2>Bindings survey: raylib/SDL</h2><p>Where the bindings live and how examples are structured.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Bindings survey: raylib/SDL&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Bindings survey: raylib/SDL in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Bindings survey: raylib/SDL</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Bindings survey: raylib/SDL (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Bindings survey: raylib/SDL</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Bindings survey: raylib/SDL composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Where the bindings live and how examples are structured. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Bindings survey: raylib/SDL</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Windowed demos in an afternoon.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Bindings survey: raylib/SDL</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Bindings survey: raylib/SDL?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/15-bindings-survey-raylib-sdl/example.md">lessons/15-bindings-survey-raylib-sdl/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Bindings survey: raylib/SDL
+// Where the bindings live and how examples are structured.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="16-performance-measurement"><div class="docs"><span class="section-link"><a href="#16-performance-measurement">#</a></span><h2>Performance measurement</h2><p>RDTSC/timing idioms and knowing loop costs.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Performance measurement&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Performance measurement in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Performance measurement</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Performance measurement (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Performance measurement</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Performance measurement composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>RDTSC/timing idioms and knowing loop costs. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Performance measurement</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Hot loops tuned by measurement, not folklore.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Performance measurement</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Performance measurement?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/16-performance-measurement/example.md">lessons/16-performance-measurement/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Performance measurement
+// RDTSC/timing idioms and knowing loop costs.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="17-security-safety-checklist"><div class="docs"><span class="section-link"><a href="#17-security-safety-checklist">#</a></span><h2>Security/safety checklist</h2><p>Bounds checks in debug, explicit unsafe blocks audited.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Security/safety checklist&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Security/safety checklist in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Security/safety checklist</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Security/safety checklist (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Security/safety checklist</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Security/safety checklist composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>Bounds checks in debug, explicit unsafe blocks audited. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Security/safety checklist</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>Parsers that reject malformed input instead of UB.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Security/safety checklist</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Security/safety checklist?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/17-security-safety-checklist/example.md">lessons/17-security-safety-checklist/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Security/safety checklist
+// Bounds checks in debug, explicit unsafe blocks audited.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div><div class="section" id="18-capstone-http-log-summariser"><div class="docs"><span class="section-link"><a href="#18-capstone-http-log-summariser">#</a></span><h2>Capstone: HTTP log summariser</h2><p>CLI tool parsing logs with arenas and full tests.</p><ul><li><strong>Core vocabulary and mental model behind &#x27;Capstone: HTTP log summariser&#x27;</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Syntax/structure of Capstone: HTTP log summariser in real code (annotated in the example)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Idiomatic patterns vs anti-patterns for Capstone: HTTP log summariser</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Debugging and testing Capstone: HTTP log summariser (what breaks, how you prove it works)</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>Performance, security and edge-case considerations for Capstone: HTTP log summariser</strong> — covered in §2–§3 below and exercised in §5.</li><li><strong>How Capstone: HTTP log summariser composes with neighbouring topics in this curriculum</strong> — covered in §2–§3 below and exercised in §5.</li></ul><h4>3.1 The core idea, precisely</h4>
+<p>CLI tool parsing logs with arenas and full tests. The example in <code>code</code> (see file in this folder) shows the smallest complete, runnable version. Read it top-to-bottom once without running it: predict every output, then run it and check yourself.</p>
+<h4>3.2 How it works, step by step</h4>
+<ul><li><strong>Setup</strong> — create the minimal context (inputs, types, structure).</li><li><strong>Core operation</strong> — apply <code>Capstone: HTTP log summariser</code> exactly as documented.</li><li><strong>Result handling</strong> — return/print a value you can assert on.</li><li><strong>Verification</strong> — compare against the expected output in §4.</li></ul>
+<h4>3.3 Edge cases and pitfalls</h4>
+<p>producing a new result — see the assignment&#x27;s mutation-check task.</p>
+<ul><li>Empty/degenerate inputs (empty collection, zero, null/None equivalents).</li><li>Boundary values (first/last element, maximum/minimum allowed).</li><li>The classic mistake for this topic: mutating shared input instead of</li><li>Silent failure modes: swallowed errors, wrong-default fallbacks.</li></ul><details><summary>Practice assignment</summary><p>Do these in order; each builds on the previous. Write tests as you go (TDD: write the failing test first; BDD: phrase it Given/When/Then).</p>
+<p>(commit message or notes file) explain what each line does and why. <em>Acceptance:</em> you can predict the output before running a modified input.</p>
+<p>duplicates, shuffled order). Record which behave sensibly and which need a guard. Add the guard + a test. <em>Acceptance (BDD):</em> Given an edge-case input, When the code runs, Then the result is correct or it fails loudly — never silently wrong.</p>
+<p>way (different algorithm/style native to this ecosystem) and compare: complexity, readability, failure modes. <em>Acceptance (TDD):</em> both implementations pass the same test suite.</p>
+<p>(or document precisely where mutation is the contract). <em>Acceptance:</em> a test deep-copies the input, runs the code, asserts equality.</p>
+<p>data shapes (names, timestamps, amounts). Keep tests green. <em>Acceptance:</em> output matches a hand-computed expected value for your fixture.</p>
+<ul><li><strong>Reproduce &amp; explain.</strong> Run the example unchanged. In your own words</li><li><strong>Break it safely.</strong> Feed edge-case inputs (empty, single element,</li><li><strong>Variant implementation.</strong> Re-implement the core operation a second</li><li><strong>Mutation check.</strong> Prove your code does not mutate its input</li><li><strong>Real-world twist.</strong> Redo §5.3 using the scenario in §6 with realistic</li></ul></details><details><summary>Real-world scenario</summary><p>A production-shaped Odin utility end to end.</p>
+<p>Scenario walk-through: (a) the data arrives in the messy shape real systems produce; (b) <code>Capstone: HTTP log summariser</code> is applied at exactly one well-defined point; (c) failures are surfaced, not swallowed; (d) the result is verified by a test a reviewer can read. This is the same shape used in production systems — the only thing simplified here is data size.</p></details><details><summary>Self-check</summary><ul><li>What is the one-sentence purpose of Capstone: HTTP log summariser?</li><li>What input would break a naive implementation first?</li><li>When would you choose the alternative from assignment §5.3 instead?</li><li>How does this topic connect to the previous and next lessons?</li></ul></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/odin/blob/main/lessons/18-capstone-http-log-summariser/example.md">lessons/18-capstone-http-log-summariser/example.md</a> · 9 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span>package main
+// Capstone: HTTP log summariser
+// CLI tool parsing logs with arenas and full tests.
+import "core:fmt"
+import "core:slice"
+demo_add :: proc(v: []int) -&gt; []int {
+  out := make([]int, len(v)); copy(out, v); slice.sort(out); return out
+}
+main :: proc() { fmt.println(demo_add([]int{3, 1, 2})) }
+</pre></div></td></tr></table></div>
+</div></div>
+<div class="footer">
+  <a href="index.html">all notes</a> ·
+  <a href="https://github.com/ARtoRiAs10/my_notes">source on GitHub</a> ·
+  <a href="https://github.com/ARtoRiAs10">@ARtoRiAs10</a> ·
+  built by <a href="https://github.com/ARtoRiAs10/my_notes/blob/main/scripts/build_site.py">scripts/build_site.py</a>
+</div></div>
+<div id="modal"><span class="close">&times;</span><div><img alt=""><p></p></div></div>
+<script src="assets/interactive.js"></script>
+</body></html>

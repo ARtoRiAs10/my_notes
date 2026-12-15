@@ -1,94 +1,23 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Java Practice notes · Practice Docs</title>
-<link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">
-<aside><h2 style="border:0;margin:.2rem 0"><a href="index.html" style="color:var(--ink)">📚 Practice Docs</a></h2>
-<input id="q" type="search" placeholder="Filter projects…" aria-label="Filter projects">
-<h3>Languages</h3>
-<a data-search="erlang_ erlang practice" href="erlang_.html">Erlang Practice</a>
-<a data-search="more_practice_in_erlang advanced erlang practice" href="more_practice_in_erlang.html">Advanced Erlang Practice</a>
-<a data-search="elixir elixir practice" href="elixir.html">Elixir Practice</a>
-<a data-search="odin odin practice" href="odin.html">Odin Practice</a>
-<a data-search="c-_ c practice" href="C-_.html">C Practice</a>
-<a data-search="c-plus_practice c++ practice" href="c-plus_practice.html">C++ Practice</a>
-<a data-search="assembly_lang assembly language practice" href="Assembly_lang.html">Assembly Language Practice</a>
-<a data-search="rust_basicss rust basics (production track)" href="rust_basicss.html">Rust Basics (Production Track)</a>
-<a data-search="go_practice_ go practice" href="go_practice_.html">Go Practice</a>
-<a class="on" data-search="java_practice java practice" href="java_practice.html">Java Practice</a>
-<a data-search="kotlin_practice kotlin practice" href="Kotlin_practice.html">Kotlin Practice</a>
-<a data-search="scala scala practice" href="Scala.html">Scala Practice</a>
-<a data-search="dart_practice dart practice" href="dart_practice.html">Dart Practice</a>
-<a data-search="julia- julia practice" href="Julia-.html">Julia Practice</a>
-<a data-search="r- r practice" href="R-.html">R Practice</a>
-<a data-search="javascript_practice javascript practice" href="javaScript_Practice.html">JavaScript Practice</a>
-<a data-search="typescript typescript practice" href="TypeScript.html">TypeScript Practice</a>
-<h3>Web &amp; frontend</h3>
-<a data-search="react react practice" href="react.html">React Practice</a>
-<a data-search="framer-motion_practice framer motion practice" href="Framer-motion_Practice.html">Framer Motion Practice</a>
-<a data-search="redux_practice redux practice" href="Redux_Practice.html">Redux Practice</a>
-<a data-search="python-pyside6-gui-practice pyside6 gui practice" href="Python-PySide6-GUI-Practice.html">PySide6 GUI Practice</a>
-<a data-search="streamlit streamlit practice" href="Streamlit.html">Streamlit Practice</a>
-<a data-search="chatbot chatbot (openrouter, free models)" href="chatbot.html">Chatbot (OpenRouter, Free Models)</a>
-<h3>Systems, infra &amp; backend</h3>
-<a data-search="docker_practice docker practice" href="Docker_practice.html">Docker Practice</a>
-<a data-search="kubernetes-practice kubernetes practice" href="Kubernetes-Practice.html">Kubernetes Practice</a>
-<a data-search="terraform terraform practice" href="terraform.html">Terraform Practice</a>
-<a data-search="jenkins jenkins practice" href="jenkins.html">Jenkins Practice</a>
-<a data-search="github git &amp; github mastery" href="github.html">Git &amp; GitHub Mastery</a>
-<a data-search="practice-backend practice backend (production api)" href="practice-backend.html">Practice Backend (Production API)</a>
-<a data-search="go_system_design_practice go system design practice" href="Go_system_design_practice.html">Go System Design Practice</a>
-<a data-search="java_system_design_practice java system design practice" href="java_system_design_practice.html">Java System Design Practice</a>
-<h3>Data &amp; AI</h3>
-<a data-search="big_data big data frameworks practice" href="Big_data.html">Big Data Frameworks Practice</a>
-<a data-search="pytorch_practice pytorch practice" href="pytorch_practice.html">PyTorch Practice</a>
-<a data-search="llm_from_scratch llm from scratch" href="LLM_from_Scratch.html">LLM From Scratch</a>
-<a data-search="ros__ ros 2 practice" href="Ros__.html">ROS 2 Practice</a>
-<a data-search="python-dsa python dsa practice" href="python-dsa.html">Python DSA Practice</a>
-<a data-search="java_dsa java dsa practice" href="Java_dsa.html">Java DSA Practice</a>
-<h3>Hub</h3>
-<a data-search="my_notes my notes — practice knowledge hub" href="my_notes.html">My Notes — Practice Knowledge Hub</a>
-</aside>
-<main><p class=meta><a href="../java_practice.html">← Java Practice</a></p><h1>Java Practice — essential notes</h1><p>Repo <code>java_practice</code> · 43 lessons · full lessons, code and assignments live in the GitHub repo.</p><ul><li><strong>1. JDK setup, jshell and compiling</strong> — javac/java workflow, classpath, modules and running jars.<br><em>Real-world:</em> Reproducible builds matched between laptop and CI.</li>
-<li><strong>2. Types, vars and primitives vs objects</strong> — Primitives, boxing traps and var type inference rules.<br><em>Real-world:</em> Money loops where Integer cache surprises are avoided.</li>
-<li><strong>3. Control flow and switch expressions</strong> — Pattern-matching switch and exhaustive enums.<br><em>Real-world:</em> State machines for order lifecycles with compiler-checked coverage.</li>
-<li><strong>4. Arrays, String and text blocks</strong> — Immutability of String, concatenation costs and text blocks.<br><em>Real-world:</em> Log-line formatting and SQL snippets built safely.</li>
-<li><strong>5. OOP: classes, records and encapsulation</strong> — Records for DTOs, mutable classes for entities, invariant guards in constructors.<br><em>Real-world:</em> API request/response models that cannot be constructed invalidly.</li>
-<li><strong>6. Inheritance, interfaces and polymorphism</strong> — Interface-first design, default methods and composition over inheritance.<br><em>Real-world:</em> Pluggable payment providers behind one contract.</li>
-<li><strong>7. Generics</strong> — Bounded type parameters, wildcards and erasure awareness.<br><em>Real-world:</em> Type-safe collections and utility libraries.</li>
-<li><strong>8. Collections framework</strong> — List/Set/Map contracts, ordering, and choosing ArrayList vs LinkedList.<br><em>Real-world:</em> Index-friendly data structures for a reporting engine.</li>
-<li><strong>9. Streams and lambdas</strong> — Map/filter/reduce pipelines, collectors and lazy evaluation.<br><em>Real-world:</em> Transforming CSV rows into aggregates in one readable pipeline.</li>
-<li><strong>10. Exceptions and try-with-resources</strong> — Checked vs unchecked, custom exceptions and resource safety.<br><em>Real-world:</em> File/DB code that always closes handles on failure.</li>
-<li><strong>11. File I/O and NIO.2</strong> — Path/Files, buffered readers, atomic moves and watch services.<br><em>Real-world:</em> Import jobs that rename partial files only after full success.</li>
-<li><strong>12. Concurrency essentials</strong> — Threads, executors, synchronisation and avoiding race conditions.<br><em>Real-world:</em> Background email dispatch without blocking request threads.</li>
-<li><strong>13. Maven/Gradle builds</strong> — Dependencies, lifecycles, plugins and reproducible builds.<br><em>Real-world:</em> Team builds that resolve identical versions everywhere.</li>
-<li><strong>14. JUnit 5 and TDD/BDD</strong> — Assertions, parametrised tests, mocking with Mockito.<br><em>Real-world:</em> Regression gates for pricing and permission rules.</li>
-<li><strong>15. JDBC and transactions</strong> — Connections, prepared statements (injection-safe) and commit boundaries.<br><em>Real-world:</em> Ledger writes that are atomic across accounts.</li>
-<li><strong>16. HTTP and JSON APIs</strong> — HttpClient, Jackson databind and timeout/retry discipline.<br><em>Real-world:</em> Integrating a shipping API with bounded retries.</li>
-<li><strong>17. Logging with SLF4J/Logback</strong> — Structured logs, MDC correlation ids and redaction.<br><em>Real-world:</em> Incident debugging from logs without leaking PII.</li>
-<li><strong>18. Security basics (OWASP)</strong> — Input validation, password hashing, least-privilege and dependency scanning.<br><em>Real-world:</em> Any Java service accepting user input.</li>
-<li><strong>19. Modern Java features</strong> — Records, sealed classes, pattern matching, virtual threads awareness.<br><em>Real-world:</em> Expressive domain models with compiler-enforced exhaustiveness.</li>
-<li><strong>20. Packaging and running fat jars</strong> — Shade/maven-assembly, layered jars and container-friendly JVM flags.<br><em>Real-world:</em> Docker images that start fast with predictable memory.</li>
-<li><strong>21. Spring ecosystem and Spring Boot overview</strong> — Spring Framework is the DI/AOP foundation; Spring Boot adds opinionated auto-configuration, starters and an embedded server so you run a production app with one main() and one jar.<br><em>Real-world:</em> Teams replacing months of XML config with a Boot app that deploys as a single Docker image.</li>
-<li><strong>22. Dependency injection and the IoC container</strong> — The ApplicationContext creates and wires beans; constructor injection is preferred because dependencies are explicit, mandatory and testable without reflection.<br><em>Real-world:</em> A pricing service whose discount engine is swapped in tests without touching production objects.</li>
-<li><strong>23. Bean scopes, lifecycle and stereotypes</strong> — @Component/@Service/@Repository/@Controller mark beans; singleton is default, prototype/request/session exist; lifecycle callbacks (@PostConstruct/@PreDestroy) bracket initialisation and shutdown.<br><em>Real-world:</em> Request-scoped cart state that cannot leak between concurrent shoppers.</li>
-<li><strong>24. Configuration: properties, profiles and @ConfigurationProperties</strong> — Externalised config via application.{properties,yml} + profiles (dev/prod), bound to typed @ConfigurationProperties — secrets come from the environment, never from git.<br><em>Real-world:</em> The same jar promoted dev→prod by changing SPRING_PROFILES_ACTIVE and env vars only.</li>
-<li><strong>25. Spring Boot auto-configuration and starters</strong> — Starters (spring-boot-starter-web/-data-jpa/-security) bring transitive deps; auto-configuration conditionally creates beans only when you have not defined your own (@ConditionalOnMissingBean).<br><em>Real-world:</em> A REST API with JPA, security and validation working from four starter lines.</li>
-<li><strong>26. Spring MVC REST controllers</strong> — @RestController = @Controller + @ResponseBody; handler mappings are declared with @GetMapping/@PostMapping and parameters bound with @PathVariable/@RequestParam/@RequestBody.<br><em>Real-world:</em> Product catalogue APIs consumed by web, mobile and partner integrations identically.</li>
-<li><strong>27. Validation and uniform error handling</strong> — Bean Validation (@Valid, @NotBlank, @Positive) rejects bad input at the boundary; a @RestControllerAdvice translates exceptions into one consistent error shape (Spring 6: ProblemDetail, RFC 7807).<br><em>Real-world:</em> Clients handling every 4xx/5xx through one parser instead of scraping messages.</li>
-<li><strong>28. Spring Data JPA repositories</strong> — JpaRepository/CrudRepository give save/find/delete/paging for free; derived query methods (findByStatusAndDueBefore) and @Query cover custom cases without boilerplate DAO code.<br><em>Real-world:</em> Admin search screens filtering thousands of orders by status and date range.</li>
-<li><strong>29. JPA entities, transactions and the N+1 problem</strong> — @Entity/@Id/@OneToMany model the domain; @Transactional bounds work atomically; lazy loading + the N+1 selects problem is fixed with JOIN FETCH/entity graphs — measured, not guessed.<br><em>Real-world:</em> An invoice list page that went from 1+N queries to 1 by fetching line items eagerly for that screen.</li>
-<li><strong>30. Spring JDBC JdbcTemplate vs JPA, choosing rightly</strong> — JdbcTemplate gives explicit SQL control (batch, streaming, vendor SQL) with row mapping and injection-safe parameters; JPA wins for entity-centric CRUD. Many production systems use both deliberately.<br><em>Real-world:</em> A bulk import using JdbcTemplate batch updates while screens use JPA repositories.</li>
-<li><strong>31. Spring Security: filter chain, authN and authZ</strong> — SecurityFilterChain beans order authentication filters; URL rules + method security (@PreAuthorize) enforce authorisation; passwords are hashed with BCrypt — never stored reversibly.<br><em>Real-world:</em> An admin API where USER tokens are rejected at both the URL and method layers (defence in depth).</li>
-<li><strong>32. JWT and OAuth2 resource servers</strong> — Stateless JWT access tokens validated against an issuer (JWKS), short expiry + refresh rotation; the resource server never stores sessions — identity is derived per-request from verified claims.<br><em>Real-world:</em> Mobile clients whose tokens survive app restarts and load-balanced deploys without sticky sessions.</li>
-<li><strong>33. Spring AOP and cross-cutting concerns</strong> — Aspects (@Aspect, @Around/@Before/@After) intercept method calls for logging, metrics and transactions without polluting business code; proxy-based — self-invocation bypasses advice, a classic interview trap.<br><em>Real-world:</em> Request timing + audit logging across 200 endpoints from one aspect.</li>
-<li><strong>34. Testing Spring Boot: slices, MockMvc and Testcontainers</strong> — @SpringBootTest for full context, @WebMvcTest/@DataJpaTest slices for speed, MockMvc for HTTP-level assertions, Testcontainers for a real database — mirrors how much context the code actually needs.<br><em>Real-world:</em> A 40-second suite where security rules are proven with MockMvc and SQL with a real Postgres container.</li>
-<li><strong>35. Actuator: health, metrics and observability</strong> — spring-boot-starter-actuator exposes /actuator/health (liveness/readiness groups), info, metrics and Prometheus endpoints — readiness gates traffic during deploys, liveness restarts wedged pods.<br><em>Real-world:</em> Kubernetes rolling a release only when readiness passes; probes flip off when the DB is down.</li>
-<li><strong>36. Caching with Spring Cache abstraction</strong> — @Cacheable/@CacheEvict/@CachePut over a CacheManager (Caffeine in-process, Redis shared) removes repeated DB work; cache keys, TTLs and eviction on writes are where correctness lives.<br><em>Real-world:</em> Product pages served from Redis with a 60s TTL, evicted instantly on price edits.</li>
-<li><strong>37. Async execution and scheduling</strong> — @Async (via a TaskExecutor) offloads work off request threads; @Scheduled/@EnableScheduling runs cron/fixed-delay jobs — with timeouts and idempotent job bodies, because schedulers retry nothing for you.<br><em>Real-world:</em> Nightly invoice generation that survives a restart mid-batch without duplicates.</li>
-<li><strong>38. Messaging: Kafka and Rabbit with Spring</strong> — KafkaTemplate/@KafkaListener and RabbitTemplate/@RabbitListener give producer/consumer APIs with retries, DLQ and idempotent consumers; schema/contract discipline belongs in the messages themselves.<br><em>Real-world:</em> Order events fanning out to billing and search, poison messages quarantined to a DLQ for inspection.</li>
-<li><strong>39. Spring Cloud: config, discovery, gateway, resilience</strong> — Externalised-config server, service discovery (Eureka), API gateway routing, client load-balancing and Resilience4j circuit breakers compose microservices without each service reinventing them.<br><em>Real-world:</em> Twelve services sharing config/secrets patterns and degrading gracefully when payments is down.</li>
-<li><strong>40. Spring Boot 3 baseline: Jakarta EE, Java 17+, virtual threads and native image</strong> — Boot 3 requires Java 17, uses jakarta.* (not javax.*), Spring Framework 6 — and can run request-per-virtual-thread (spring.threads.virtual.enabled) or compile to GraalVM native images for fast cold starts.<br><em>Real-world:</em> A serverless-facing service starting in 200ms as a native binary instead of 8s on the JVM.</li>
-<li><strong>41. Production deployment of Spring Boot services</strong> — 12-factor packaging: java -jar or layered Docker images, config entirely from env, graceful shutdown (server.shutdown=graceful), readiness/liveness probes, and rollback by image digest.<br><em>Real-world:</em> Blue/green deploys where in-flight requests drain and readiness flips only when truly ready.</li>
-<li><strong>42. API design with Spring: versioning, idempotency, pagination</strong> — Version by URL/media type with a deprecation sunset; accept Idempotency-Key on unsafe POSTs; cursor/pageable responses are Page&lt;T&gt; contracts mobile fleets tolerate for months.<br><em>Real-world:</em> A payments API whose clients retry safely after network drops — no double charges.</li>
-<li><strong>43. Capstone: complete Spring Boot service end to end</strong> — Assemble the whole track: Boot API + JPA + Security(JWT) + validation/errors + cache + tests (MockMvc/Testcontainers) + actuator probes in Docker — the same shape as a real production service skeleton.<br><em>Real-world:</em> A portfolio service an interviewer can clone, run and review in ten minutes.</li></ul></main></div><script src="assets/app.js"></script></body></html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Java Practice notes (pylit).">
+<title>Java Practice · my_notes</title>
+<link rel="stylesheet" href="../assets/pylit.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="window.renderMathInElement&&renderMathInElement(document.body)"></script>
+</head><body>
+<button id="themeBtn" title="Toggle light/dark">◐ theme</button>
+<div id="container"><div id="background"></div>
+<div class="section" id="top"><div class="docs"><span class="section-link"><a href="#top">#</a></span><h1>Java Practice</h1><p>Notes now live in the pylit layout — <a href="../java_practice.html">open Java Practice</a>.</p></div><div class="code"><p class="code-head">Redirect stub: the canonical page is the one linked at left.</p></div></div>
+<div class="footer">
+  <a href="../index.html">all notes</a> ·
+  <a href="https://github.com/ARtoRiAs10/my_notes">source on GitHub</a> ·
+  <a href="https://github.com/ARtoRiAs10">@ARtoRiAs10</a> ·
+  built by <a href="https://github.com/ARtoRiAs10/my_notes/blob/main/scripts/build_site.py">scripts/build_site.py</a>
+</div></div>
+<div id="modal"><span class="close">&times;</span><div><img alt=""><p></p></div></div>
+<script src="../assets/interactive.js"></script>
+</body></html>

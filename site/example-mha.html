@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Scaled dot-product and multi-head attention from scratch — explanation left, code right.">
+<title>Multi-Headed Attention · my_notes</title>
+<link rel="stylesheet" href="assets/pylit.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="window.renderMathInElement&&renderMathInElement(document.body)"></script>
+</head><body>
+<button id="themeBtn" title="Toggle light/dark">◐ theme</button>
+<div id="container"><div id="background"></div>
+<div class="section" id="top"><div class="docs"><span class="section-link"><a href="#top">#</a></span><p><a class="parent" href="index.html">notes</a><a class="parent" href="example-mha.html">attention</a></p><h1>Multi-Headed Attention, from scratch</h1>
+<p>An original worked example in the exact format of the reference page
+(<a href="https://nn.labml.ai/transformers/mha.html">labml's MHA page</a>):
+prose left, code right. The idea in one line: <strong>let every token ask a
+question (query), match it against every other token's key, and return a
+weighted mix of their values</strong> — done in parallel by several
+independent heads, each looking at a different slice of the representation.</p>
+<h2>1. Scaled dot-product attention</h2>
+<p>Scores are $QK^{\top}/\sqrt{d_k}$; the $\sqrt{d_k}$ keeps logits at
+unit variance so softmax does not saturate. Each output row is a convex
+combination of value vectors, so $\text{out}_i = \sum_j w_{ij}\,v_j$
+with $\sum_j w_{ij} = 1$.</p>
+<h2>2. Why multiple heads?</h2>
+<p>One attention map must average all relation types into a single
+distribution. <em>h</em> heads run <em>h</em> smaller attentions on
+slices of width $d_k = d_{model}/h$; their outputs are concatenated and
+re-projected. Same parameter budget as one big head, strictly more
+expressive routing. Click <code>split</code> or <code>weights</code> in the
+code to see every use glow.</p>
+<details><summary>Try it</summary><p><code>pip install torch</code>, save the
+code panel as <code>mha.py</code>, then:
+<code>MultiHeadAttention(64, 8)(torch.randn(2, 5, 64))</code> →
+output shape <code>(2, 5, 64)</code>, attention weights <code>(2, 8, 5, 5)</code>.</p></details></div><div class="code"><p class="code-head"><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/site/example-mha.html">example-mha.py</a> · 29 lines <button data-copy style="float:right">copy</button></p><div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span>
+<span class="normal">26</span>
+<span class="normal">27</span>
+<span class="normal">28</span>
+<span class="normal">29</span></pre></div></td><td class="code"><div><pre><span></span><span class="sd">"""Scaled dot-product attention + multi-head attention (original, minimal).</span>
+<span class="sd">Run: pip install torch  -&gt;  python3 example-mha.py"""</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">math</span><span class="o">,</span><span class="w"> </span><span class="nn">torch</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">torch</span><span class="w"> </span><span class="kn">import</span> <span class="n">nn</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">scaled_dot_product_attention</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="n">mask</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+    <span class="c1"># q,k,v: (..., seq, d_k) / (..., seq, d_v).  Scores = Q K^T / sqrt(d_k).</span>
+    <span class="n">d_k</span> <span class="o">=</span> <span class="n">q</span><span class="o">.</span><span class="n">size</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">scores</span> <span class="o">=</span> <span class="n">q</span> <span class="o">@</span> <span class="n">k</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="n">math</span><span class="o">.</span><span class="n">sqrt</span><span class="p">(</span><span class="n">d_k</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">mask</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="n">scores</span> <span class="o">=</span> <span class="n">scores</span><span class="o">.</span><span class="n">masked_fill</span><span class="p">(</span><span class="o">~</span><span class="n">mask</span><span class="p">,</span> <span class="nb">float</span><span class="p">(</span><span class="s2">"-inf"</span><span class="p">))</span>
+    <span class="n">weights</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">softmax</span><span class="p">(</span><span class="n">scores</span><span class="p">,</span> <span class="n">dim</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span>   <span class="c1"># rows sum to 1</span>
+    <span class="k">return</span> <span class="n">weights</span> <span class="o">@</span> <span class="n">v</span><span class="p">,</span> <span class="n">weights</span>               <span class="c1"># (..., seq, d_v), attn map</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">MultiHeadAttention</span><span class="p">(</span><span class="n">nn</span><span class="o">.</span><span class="n">Module</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">d_model</span><span class="p">,</span> <span class="n">heads</span><span class="p">):</span>
+        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">()</span>
+        <span class="k">assert</span> <span class="n">d_model</span> <span class="o">%</span> <span class="n">heads</span> <span class="o">==</span> <span class="mi">0</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">heads</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">d_k</span> <span class="o">=</span> <span class="n">heads</span><span class="p">,</span> <span class="n">d_model</span> <span class="o">//</span> <span class="n">heads</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">qkv</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="n">d_model</span><span class="p">,</span> <span class="mi">3</span> <span class="o">*</span> <span class="n">d_model</span><span class="p">)</span>   <span class="c1"># fused Q,K,V projection</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">out</span> <span class="o">=</span> <span class="n">nn</span><span class="o">.</span><span class="n">Linear</span><span class="p">(</span><span class="n">d_model</span><span class="p">,</span> <span class="n">d_model</span><span class="p">)</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">forward</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">x</span><span class="p">,</span> <span class="n">mask</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+        <span class="n">B</span><span class="p">,</span> <span class="n">T</span><span class="p">,</span> <span class="n">C</span> <span class="o">=</span> <span class="n">x</span><span class="o">.</span><span class="n">shape</span>
+        <span class="n">q</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">qkv</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">.</span><span class="n">chunk</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="n">dim</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span>
+        <span class="k">def</span><span class="w"> </span><span class="nf">split</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>  <span class="c1"># (B,T,C) -&gt; (B,heads,T,d_k): each head sees its slice</span>
+            <span class="k">return</span> <span class="n">t</span><span class="o">.</span><span class="n">view</span><span class="p">(</span><span class="n">B</span><span class="p">,</span> <span class="n">T</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">heads</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">d_k</span><span class="p">)</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+        <span class="n">y</span><span class="p">,</span> <span class="n">w</span> <span class="o">=</span> <span class="n">scaled_dot_product_attention</span><span class="p">(</span><span class="n">split</span><span class="p">(</span><span class="n">q</span><span class="p">),</span> <span class="n">split</span><span class="p">(</span><span class="n">k</span><span class="p">),</span> <span class="n">split</span><span class="p">(</span><span class="n">v</span><span class="p">),</span> <span class="n">mask</span><span class="p">)</span>
+        <span class="n">y</span> <span class="o">=</span> <span class="n">y</span><span class="o">.</span><span class="n">transpose</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">contiguous</span><span class="p">()</span><span class="o">.</span><span class="n">view</span><span class="p">(</span><span class="n">B</span><span class="p">,</span> <span class="n">T</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">)</span>  <span class="c1"># concat heads</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">out</span><span class="p">(</span><span class="n">y</span><span class="p">),</span> <span class="n">w</span>
+</pre></div></td></tr></table></div>
+</div></div>
+<div class="footer">
+  <a href="index.html">all notes</a> ·
+  <a href="https://github.com/ARtoRiAs10/my_notes">source on GitHub</a> ·
+  <a href="https://github.com/ARtoRiAs10">@ARtoRiAs10</a> ·
+  built by <a href="https://github.com/ARtoRiAs10/my_notes/blob/main/scripts/build_site.py">scripts/build_site.py</a>
+</div></div>
+<div id="modal"><span class="close">&times;</span><div><img alt=""><p></p></div></div>
+<script src="assets/interactive.js"></script>
+</body></html>

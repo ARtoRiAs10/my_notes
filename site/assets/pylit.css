@@ -1,0 +1,113 @@
+/* my_notes pylit theme — fresh implementation inspired by the literate
+   "explanation left / code right" layout analysed in LABML_ANALYSIS.md.
+   Dark-first palette measured from the reference design; both
+   prefers-color-scheme and a manual [data-theme] toggle are supported. */
+html{font-size:62.5%}
+body{font-size:1.5em;line-height:1.6;font-weight:400;margin:0;padding:0;
+  font-family:system-ui,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  color:#999;background:#1d2127}
+hr{border-style:solid;border-bottom:none;border-color:#555}
+p{margin:0 0 10px 0}
+h1,h2,h3,h4,h5,h6{margin:40px 0 15px 0}
+h2,h3,h4,h5,h6{margin-top:0}
+a{color:#bbb}a:visited{color:#aaa}
+#container{position:relative}
+#background{position:absolute;top:0;left:40%;right:0;bottom:0;z-index:0;display:none;background:#282a36;border-left:1px solid #293340}
+@media(min-width:768px){#background{display:block}}
+a.parent{text-transform:uppercase;font-weight:700;font-size:12px;margin-right:10px;text-decoration:none;color:#fff}
+a.parent:after{content:">";font-size:14px;margin-left:4px;color:#aaa}
+div.footer{margin-top:25px;position:relative;padding:14px 0 30px;text-align:center;background:#30353d}
+div.footer a{display:inline-block;margin:5px;font-size:1.3rem}
+div.section{position:relative;border-top:1px solid #353745}
+div.section:after{clear:both;content:"";display:block}
+div.section:hover{background:#080a16}
+div.section:hover div.code{background:#080a16}
+div.section div.docs{box-sizing:border-box;padding:10px 8px 14px 8px;vertical-align:top;text-align:left}
+@media(min-width:768px){div.section div.docs{float:left;width:40%;min-height:5px}}
+@media(min-width:1024px){div.section div.docs{padding:10px 25px 14px 50px}}
+div.section div.docs .section-link{position:relative}
+div.section div.docs .section-link a{font:12px Arial;text-decoration:none;position:absolute;top:3px;left:-20px;padding:1px 2px;opacity:0;color:#8a8a8a}
+div.section:hover div.docs .section-link a{opacity:1}
+div.section div.docs pre code{display:block;overflow-x:auto;white-space:pre}
+div.section div.docs pre{margin:15px 0}
+div.section div.docs img{max-width:100%}
+div.section div.docs p tt,div.section div.docs li code,div.section div.docs p code,
+div.section div.docs ol code,div.section div.docs td code{background:#282a36;color:#ccc}
+div.section div.code{background:#282a36;padding:14px 8px 16px 15px;vertical-align:top}
+@media(min-width:768px){div.section div.code{margin-left:40%}}
+div.section div.code pre{font-size:12px;word-break:break-word;white-space:pre-wrap}
+div.section div.code pre code{display:block;padding:.4rem .8rem;white-space:pre-wrap}
+.code-head{font:11px Arial;color:#8f93a3;margin:0 0 6px 2px}
+.code-head a{color:#9d9dff}
+code{padding:.2rem .5rem;margin:0 .2rem;font-size:80%;white-space:nowrap;border-radius:4px;background:#282a36;border:1px solid #484a56;font-family:Monaco,Consolas,"Lucida Console",monospace}
+pre,tt,code{line-height:18px;font-family:Monaco,Consolas,"Lucida Console",monospace;margin:0;padding:0}
+.highlight{color:#f8f8f2}
+.highlight .lineno,.highlight .ln{width:22px;display:inline-block;text-align:right;padding-right:10px;opacity:.35;font-size:10px;white-space:nowrap}
+.highlight table.highlighttable{border-collapse:collapse;width:100%}
+.highlight table.highlighttable td{border:0;padding:0;vertical-align:top}
+.highlight table.highlighttable td.linenos{width:34px;text-align:right;padding-right:10px;opacity:.35;font-size:10px;user-select:none}
+.highlight table.highlighttable td.code{width:auto}
+.highlight .n,.highlight .nn,.highlight .nc,.highlight .nf{cursor:pointer}
+body.lights-off .highlight{color:whitesmoke}
+body.lights-off .highlight .clicked{color:#0ff!important;text-shadow:0 0 20px #0ff}
+body.lights-off :not(.clicked) .highlight{opacity:.28}
+.katex span{cursor:default}
+.katex span.coloredeq,span[data-eq]{cursor:pointer;font-weight:600}
+body.lights-off .katex .coloredeq.clicked,body.lights-off span.clicked{color:#0ff!important;text-shadow:0 0 20px #0ff}
+[data-eq]{color:#ffb86c}
+details{border:1px solid #353745;border-radius:6px;padding:.6rem 1rem;margin:.5rem 0}
+summary{cursor:pointer;font-weight:600;color:#ccc}
+table{border-collapse:collapse;font-size:.92em}
+th,td{border:1px solid #353745;padding:.35rem .6rem;text-align:left;vertical-align:top}
+.badge{display:inline-block;background:#282a36;border:1px solid #484a56;border-radius:999px;padding:.05rem .7rem;font-size:.82em;margin:.2rem .3rem .2rem 0;color:#ccc}
+.badge a{color:#ccc}
+p>img{max-height:240px;max-width:100%;border-radius:5px;cursor:pointer;transition:.3s}
+p>img:hover{opacity:.7}
+#modal{position:fixed;z-index:1000;left:0;top:0;right:0;bottom:0;overflow:scroll;display:none;background-color:rgba(0,0,0,.9)}
+#modal.open{display:block}
+#modal>div{padding:100px 10px 10px 10px}
+#modal>div>img{margin:auto;display:block;width:80%;max-width:700px}
+#modal>div>p{margin:auto;display:block;width:80%;max-width:700px;text-align:center;padding:10px 0;height:150px;color:#ccc}
+#modal>div>img,#modal>div>p{animation-name:zoom;animation-duration:.6s}
+@keyframes zoom{from{transform:scale(0)}to{transform:scale(1)}}
+#modal>span.close{position:absolute;top:15px;right:35px;font-size:40px;font-weight:700;transition:.3s;color:#f1f1f1;cursor:pointer}
+#themeBtn{position:fixed;top:10px;right:12px;z-index:1001;background:#282a36;color:#ccc;border:1px solid #484a56;border-radius:6px;padding:.4rem .8rem;cursor:pointer;font-size:12px}
+input[type=search]{width:100%;max-width:420px;padding:.5rem .7rem;border:1px solid #484a56;border-radius:6px;margin:.4rem 0 1rem;background:#282a36;color:#eee}
+/* ---- light scheme (system preference) ---- */
+@media(prefers-color-scheme:light){
+  body:not([data-theme=dark]){color:#777;background:#ecf0f3}
+  body:not([data-theme=dark]) a{color:#666}body:not([data-theme=dark]) a:visited{color:#777}
+  body:not([data-theme=dark]) #container{background:#ecf0f3}
+  body:not([data-theme=dark]) #background{background:#ebedef;border-left-color:#e2e2eb}
+  body:not([data-theme=dark]) div.section{border-top-color:#e2e2eb}
+  body:not([data-theme=dark]) div.section:hover,body:not([data-theme=dark]) div.section:hover div.code{background:#f8fafb}
+  body:not([data-theme=dark]) a.parent{color:#000}body:not([data-theme=dark]) a.parent:after{color:#666}
+  body:not([data-theme=dark]) div.section div.docs p code,body:not([data-theme=dark]) div.section div.docs li code{background:#ebedef;color:#666}
+  body:not([data-theme=dark]) div.section div.code{background:#ebedef}
+  body:not([data-theme=dark]) code{background:#ebedef;border-color:#cacddc}
+  body:not([data-theme=dark]) .highlight{color:#060606}
+  body:not([data-theme=dark]) .code-head{color:#888}
+  body:not([data-theme=dark]) div.footer{background:#d5dbe0}
+  body:not([data-theme=dark]) summary{color:#333}
+  body:not([data-theme=dark]) th,body:not([data-theme=dark]) td{border-color:#d5dbe0}
+  body:not([data-theme=dark]) details{border-color:#d5dbe0}
+  body:not([data-theme=dark]) input[type=search]{background:#fff;color:#111;border-color:#cacddc}
+  body:not([data-theme=dark]) #themeBtn{background:#ebedef;color:#333;border-color:#cacddc}
+  body:not([data-theme=dark]).lights-off .highlight .clicked{color:#00c!important}
+}
+/* ---- manual light (toggle, regardless of scheme) ---- */
+body[data-theme=light]{color:#777;background:#ecf0f3}
+body[data-theme=light] a{color:#666}body[data-theme=light] a:visited{color:#777}
+body[data-theme=light] #background{background:#ebedef;border-left-color:#e2e2eb}
+body[data-theme=light] div.section{border-top-color:#e2e2eb}
+body[data-theme=light] div.section:hover,body[data-theme=light] div.section:hover div.code{background:#f8fafb}
+body[data-theme=light] a.parent{color:#000}
+body[data-theme=light] div.section div.code{background:#ebedef}
+body[data-theme=light] code{background:#ebedef;border-color:#cacddc;color:#333}
+body[data-theme=light] .highlight{color:#060606}
+body[data-theme=light] div.footer{background:#d5dbe0}
+body[data-theme=light] input[type=search]{background:#fff;color:#111}
+body[data-theme=light].lights-off .highlight .clicked{color:#00c!important}
+/* print: explanation first, code below, light */
+@media print{body{background:#fff;color:#111}#background,#themeBtn{display:none}
+div.section div.code{margin-left:0;background:#fff}div.section div.docs{float:none;width:auto}}
