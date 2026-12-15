@@ -1,0 +1,31 @@
+# Notes — Streamlit Practice
+
+## Subtopics
+- Streamlit execution model
+- Widgets and inputs
+- st.cache_data / st.cache_resource
+- Layout: columns, tabs, sidebar, containers
+- Charts: native, Plotly, Altair, PyDeck
+- Session state patterns
+- Forms and batching interactions
+- File upload/download
+- Secrets and config
+- Auth patterns (survey)
+- Multipage apps
+- Performance profiling
+- Testing Streamlit apps
+- Deploying: Docker + Streamlit Cloud
+- Capstone: data-explorer app
+
+## Code example
+See the `Streamlit` repo lessons.
+
+## Practice assignment
+Read the essential notes in `notes/`, then complete that repo's lesson assignments.
+
+## Real-world
+- Streamlit execution model: Dashboards that feel instant because expensive work is cached.
+- Widgets and inputs: Analytics tools non-programmers can drive safely.
+- st.cache_data / st.cache_resource: A model loaded once per session, not per click.
+- Layout: columns, tabs, sidebar, containers: Report pages stakeholders actually read.
+- Charts: native, Plotly, Altair, PyDeck: Map dashboards over delivery data (see practice/plot.py).

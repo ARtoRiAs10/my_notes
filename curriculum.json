@@ -1,0 +1,303 @@
+{
+  "repo": "my_notes",
+  "title": "My Notes \u2014 Practice Knowledge Hub",
+  "language": "markdown",
+  "topics": [
+    {
+      "index": 1,
+      "title": "Assembly Language Practice",
+      "folder": "01-assembly-lang",
+      "code": "notes.md",
+      "explanation": "Assembly Language Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 2,
+      "title": "Big Data Frameworks Practice",
+      "folder": "02-big-data",
+      "code": "notes.md",
+      "explanation": "Big Data Frameworks Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 3,
+      "title": "C Practice",
+      "folder": "03-c",
+      "code": "notes.md",
+      "explanation": "C Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 4,
+      "title": "Docker Practice",
+      "folder": "04-docker-practice",
+      "code": "notes.md",
+      "explanation": "Docker Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 5,
+      "title": "Framer Motion Practice",
+      "folder": "05-framer-motion-practice",
+      "code": "notes.md",
+      "explanation": "Framer Motion Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 6,
+      "title": "Go System Design Practice",
+      "folder": "06-go-system-design-practice",
+      "code": "notes.md",
+      "explanation": "Go System Design Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 7,
+      "title": "Java DSA Practice",
+      "folder": "07-java-dsa",
+      "code": "notes.md",
+      "explanation": "Java DSA Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 8,
+      "title": "Julia Practice",
+      "folder": "08-julia",
+      "code": "notes.md",
+      "explanation": "Julia Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 9,
+      "title": "Kotlin Practice",
+      "folder": "09-kotlin-practice",
+      "code": "notes.md",
+      "explanation": "Kotlin Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 10,
+      "title": "Kubernetes Practice",
+      "folder": "10-kubernetes-practice",
+      "code": "notes.md",
+      "explanation": "Kubernetes Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 11,
+      "title": "LLM From Scratch",
+      "folder": "11-llm-from-scratch",
+      "code": "notes.md",
+      "explanation": "LLM From Scratch",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 12,
+      "title": "PySide6 GUI Practice",
+      "folder": "12-python-pyside6-gui-practice",
+      "code": "notes.md",
+      "explanation": "PySide6 GUI Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 13,
+      "title": "R Practice",
+      "folder": "13-r",
+      "code": "notes.md",
+      "explanation": "R Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 14,
+      "title": "Redux Practice",
+      "folder": "14-redux-practice",
+      "code": "notes.md",
+      "explanation": "Redux Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 15,
+      "title": "ROS 2 Practice",
+      "folder": "15-ros",
+      "code": "notes.md",
+      "explanation": "ROS 2 Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 16,
+      "title": "Scala Practice",
+      "folder": "16-scala",
+      "code": "notes.md",
+      "explanation": "Scala Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 17,
+      "title": "Streamlit Practice",
+      "folder": "17-streamlit",
+      "code": "notes.md",
+      "explanation": "Streamlit Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 18,
+      "title": "TypeScript Practice",
+      "folder": "18-typescript",
+      "code": "notes.md",
+      "explanation": "TypeScript Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 19,
+      "title": "C++ Practice",
+      "folder": "19-c-plus-practice",
+      "code": "notes.md",
+      "explanation": "C++ Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 20,
+      "title": "Chatbot (OpenRouter, Free Models)",
+      "folder": "20-chatbot",
+      "code": "notes.md",
+      "explanation": "Chatbot (OpenRouter, Free Models)",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 21,
+      "title": "Dart Practice",
+      "folder": "21-dart-practice",
+      "code": "notes.md",
+      "explanation": "Dart Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 22,
+      "title": "Elixir Practice",
+      "folder": "22-elixir",
+      "code": "notes.md",
+      "explanation": "Elixir Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 23,
+      "title": "Erlang Practice",
+      "folder": "23-erlang",
+      "code": "notes.md",
+      "explanation": "Erlang Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 24,
+      "title": "Git & GitHub Mastery",
+      "folder": "24-github",
+      "code": "notes.md",
+      "explanation": "Git & GitHub Mastery",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 25,
+      "title": "Go Practice",
+      "folder": "25-go-practice",
+      "code": "notes.md",
+      "explanation": "Go Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 26,
+      "title": "JavaScript Practice",
+      "folder": "26-javascript-practice",
+      "code": "notes.md",
+      "explanation": "JavaScript Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 27,
+      "title": "Java Practice",
+      "folder": "27-java-practice",
+      "code": "notes.md",
+      "explanation": "Java Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 28,
+      "title": "Java System Design Practice",
+      "folder": "28-java-system-design-practice",
+      "code": "notes.md",
+      "explanation": "Java System Design Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 29,
+      "title": "Jenkins Practice",
+      "folder": "29-jenkins",
+      "code": "notes.md",
+      "explanation": "Jenkins Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 30,
+      "title": "Advanced Erlang Practice",
+      "folder": "30-more-practice-in-erlang",
+      "code": "notes.md",
+      "explanation": "Advanced Erlang Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 31,
+      "title": "Odin Practice",
+      "folder": "31-odin",
+      "code": "notes.md",
+      "explanation": "Odin Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 32,
+      "title": "Practice Backend (Production API)",
+      "folder": "32-practice-backend",
+      "code": "notes.md",
+      "explanation": "Practice Backend (Production API)",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 33,
+      "title": "Python DSA Practice",
+      "folder": "33-python-dsa",
+      "code": "notes.md",
+      "explanation": "Python DSA Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 34,
+      "title": "PyTorch Practice",
+      "folder": "34-pytorch-practice",
+      "code": "notes.md",
+      "explanation": "PyTorch Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 35,
+      "title": "React Practice",
+      "folder": "35-react",
+      "code": "notes.md",
+      "explanation": "React Practice",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 36,
+      "title": "Rust Basics (Production Track)",
+      "folder": "36-rust-basicss",
+      "code": "notes.md",
+      "explanation": "Rust Basics (Production Track)",
+      "real_world": "Indexed from its source repo."
+    },
+    {
+      "index": 37,
+      "title": "Terraform Practice",
+      "folder": "37-terraform",
+      "code": "notes.md",
+      "explanation": "Terraform Practice",
+      "real_world": "Indexed from its source repo."
+    }
+  ]
+}

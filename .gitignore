@@ -1,0 +1,22 @@
+
+# generated artefacts / local-only files (SKILL.md is a local instruction file: never commit)
+.env
+SKILL.md
+skill.md
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+build/
+target/
+*.class
+*.o
+*.so
+.DS_Store
+*.log
+data/
+*.sqlite
