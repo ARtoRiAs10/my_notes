@@ -132,6 +132,10 @@ their assignments (not merely read them):
 - [ ] 36. Rust Basics (Production Track)
 - [ ] 37. Terraform Practice
 
+## 🎯 Interview preparation — Top 50 Q&A
+
+[INTERVIEW_QUESTIONS.md](INTERVIEW_QUESTIONS.md) — 50 actual interview questions with answers, code examples from the lessons, a rapid-fire revision table, common-mistakes table and a 7-day revision plan.
+
 ## License
 
 GPL-3.0 — see [LICENSE](LICENSE). Practice material: free to copy, adapt and share; keep the licence notice when you redistribute.
