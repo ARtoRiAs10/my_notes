@@ -2,6 +2,7 @@ name: curriculum-coverage
 on:
   push:
   pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -15,4 +16,4 @@ jobs:
       - run: pip install pytest
       - run: python -m pytest tests/ -q
       - name: Note
-        run: echo "coverage validator is the gate for this repo (toolchain-specific execution: see lesson headers)"
+        run: 'echo "coverage validator is the gate for this repo"'
