@@ -14,3 +14,5 @@ jobs:
           python-version: "3.12"
       - run: pip install pytest
       - run: python -m pytest tests/ -q
+      - name: Note
+        run: echo "coverage validator is the gate for this repo (toolchain-specific execution: see lesson headers)"

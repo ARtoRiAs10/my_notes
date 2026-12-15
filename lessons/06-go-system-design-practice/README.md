@@ -34,3 +34,21 @@ Read the essential notes in `notes/`, then complete that repo's lesson assignmen
 - Scaling reads: caching layers: Product pages served in 40ms from edge cache during a sale.
 - Scaling writes: sharding and partitioning: A chat service writing 1M msg/min across shards evenly.
 - Load balancing and stateless tiers: Deployments with zero dropped connections.
+
+## 9. Hints & solutions (progressive — peek only when stuck)
+
+<details><summary>💡 Hint 1 — the concept</summary>
+
+Go System Design Practice
+</details>
+
+<details><summary>💡 Hint 2 — approach</summary>
+
+1) Restate the task in one sentence. 2) Handle empty/boundary inputs first. 3) Write the smallest version using Go System Design Practice. 4) Run it, compare with the expected output in §4, then extend.
+</details>
+
+<details><summary>✅ Full solution</summary>
+
+The complete worked solution is the lesson code file (`notes.md`) — run it and adapt it to your assignment variant. Real-world check: Indexed from its source repo.
+</details>
+

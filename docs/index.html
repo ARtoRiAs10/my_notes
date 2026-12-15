@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Notes — Practice Knowledge Hub · Practice</title><style>
+:root{--ink:#1a1a1a;--mut:#666;--line:#e5e5e5;--bg:#fff;--side:#fafafa;--acc:#0969da;--code:#f6f8fa}
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 -apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink)}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.layout{display:flex;min-height:100vh}
+aside{width:290px;flex:0 0 290px;background:var(--side);border-right:1px solid var(--line);padding:1.2rem 1rem;position:sticky;top:0;height:100vh;overflow:auto}
+aside h3{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:1.1rem 0 .3rem}
+aside a{display:block;padding:.18rem .4rem;border-radius:4px;color:var(--ink)}
+aside a:hover{background:var(--code);text-decoration:none}
+main{flex:1;max-width:860px;margin:0 auto;padding:2.2rem 2.5rem 4rem}
+h1{font-size:2rem;line-height:1.25}h2{font-size:1.35rem;margin:2rem 0 .6rem;border-bottom:1px solid var(--line);padding-bottom:.3rem}
+.meta{color:var(--mut);font-size:.9rem}
+pre{background:var(--code);border:1px solid var(--line);border-radius:6px;padding:1rem;overflow:auto;font-size:.84rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--side)}details{border:1px solid var(--line);border-radius:6px;padding:.6rem .9rem;margin:.5rem 0}
+summary{cursor:pointer;font-weight:600}
+.badge{display:inline-block;background:var(--code);border:1px solid var(--line);border-radius:999px;padding:.05rem .6rem;font-size:.8rem;margin-right:.3rem}
+@media(max-width:820px){aside{display:none}main{padding:1.2rem}}
+</style></head><body><div class="layout"><aside><h3>My Notes — Practice Knowledge Hub</h3><a href="#lesson-1">1. Assembly Language Practice</a><a href="#lesson-2">2. Big Data Frameworks Practice</a><a href="#lesson-3">3. C Practice</a><a href="#lesson-4">4. Docker Practice</a><a href="#lesson-5">5. Framer Motion Practice</a><a href="#lesson-6">6. Go System Design Practice</a><a href="#lesson-7">7. Java DSA Practice</a><a href="#lesson-8">8. Julia Practice</a><a href="#lesson-9">9. Kotlin Practice</a><a href="#lesson-10">10. Kubernetes Practice</a><a href="#lesson-11">11. LLM From Scratch</a><a href="#lesson-12">12. PySide6 GUI Practice</a><a href="#lesson-13">13. R Practice</a><a href="#lesson-14">14. Redux Practice</a><a href="#lesson-15">15. ROS 2 Practice</a><a href="#lesson-16">16. Scala Practice</a><a href="#lesson-17">17. Streamlit Practice</a><a href="#lesson-18">18. TypeScript Practice</a><a href="#lesson-19">19. C++ Practice</a><a href="#lesson-20">20. Chatbot (OpenRouter, Free Models)</a><a href="#lesson-21">21. Dart Practice</a><a href="#lesson-22">22. Elixir Practice</a><a href="#lesson-23">23. Erlang Practice</a><a href="#lesson-24">24. Git &amp; GitHub Mastery</a><a href="#lesson-25">25. Go Practice</a><a href="#lesson-26">26. JavaScript Practice</a><a href="#lesson-27">27. Java Practice</a><a href="#lesson-28">28. Java System Design Practice</a><a href="#lesson-29">29. Jenkins Practice</a><a href="#lesson-30">30. Advanced Erlang Practice</a><a href="#lesson-31">31. Odin Practice</a><a href="#lesson-32">32. Practice Backend (Production API)</a><a href="#lesson-33">33. Python DSA Practice</a><a href="#lesson-34">34. PyTorch Practice</a><a href="#lesson-35">35. React Practice</a><a href="#lesson-36">36. Rust Basics (Production Track)</a><a href="#lesson-37">37. Terraform Practice</a><h3>Revision</h3><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/INTERVIEW_QUESTIONS.md">Top-50 interview Q&A</a><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/CHEAT_SHEET.md">Cheat sheet</a><a href="https://github.com/ARtoRiAs10/my_notes">All projects (combined site)</a></aside><main><h1>My Notes — Practice Knowledge Hub</h1><p class=meta>Practice curriculum · 37 lessons · markdown · generated frontend for this repo (LabML-style docs layout)</p><p><span class="badge">37 lessons</span><span class="badge">code + assignments</span><span class="badge">Top-50 interview prep</span></p><p><a href="https://github.com/ARtoRiAs10/my_notes">GitHub repo ↗</a> · <a href="https://github.com/ARtoRiAs10/my_notes/blob/main/INTERVIEW_QUESTIONS.md">Interview Q&A</a> · <a href="https://github.com/ARtoRiAs10/my_notes/blob/main/CHEAT_SHEET.md">Cheat sheet</a></p><h2 id="lesson-1">1. Assembly Language Practice</h2><p>Assembly Language Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Assembly Language Practice — essential notes
+
+Repo topic: `Assembly_lang` · 19 lessons · full lessons live in that repo.
+
+## Topics
+- **1. CPU, registers and the fetch-decode cycle** — General-purpose registers, RIP, flags and how instructions execute.
+  - Real-world: Reading any disassembly (crash dumps, malware triage) with comprehension.
+- **2. Machine code vs assembly vs assembler** — Mnemonics assembled to bytes; objdump/readelf inspection.
+  - Real-world: Verifying what a compiler really emitted for a hot loop.
+- **3. x86-64 calling conventions (SysV)** — Arguments, return values, caller/callee-saved registers and stack discipline.
+  - Real-world: Writing functions C can call — and debugging ones it cannot.
+- **4. Stack frames and prologues/epilogues** — push rbp; mov rbp,rsp patterns and red zone rules.
+  - Real-world: Tracing crashes to the exact return address corruption.
+- **5. Data movement and arithmetic instructions** — mov/lea differences, sign extension and flag-setting ALU ops.
+  - Real-world: Hand-optimised kernels matching compiler output instruction-for-instruction.
+- **6. Control flow: cmp, conditional jumps, loops** — Flags (ZF/SF/CF/OF) driving jae/jl/je families and loop idioms.
+  - Real-world: Reversing a licence check or a game anti-cheat logic path.
+- **7. Functions, recursion and tail calls** — Call/ret mechanics and when tail calls save stack.
+  - Real-world: Stack-overflow diagnosis in deeply recursive parsers.
+- **8. Arrays, pointers and addressing modes** — Base+index*scale addressing and pointer-chasing patterns.
+  - Real-world: Reading std::vector internals inside a stripped binary.
+- **9. Strings and memory instructions** — rep movsb/stosb, string ops and alignment rules.
+  - Real-world: Memcopy implementations and buffer-overflow mechanics (defensive).
+- **10. Syscalls and Linux ABI** — syscall instruction, rax numbers, and int 0x80 legacy interfaces.
+  - Real-world: Writing freestanding programs with no libc at all.
+- **11. Asse</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/01-assembly-lang/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-2">2. Big Data Frameworks Practice</h2><p>Big Data Frameworks Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Big Data Frameworks Practice — essential notes
+
+Repo topic: `Big_data` · 16 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Amazon Redshift** — Cloud OLAP warehouse with distribution/sort keys and spectrum federation.
+  - Real-world: BI dashboards over nightly loads with query concurrency controls.
+- **2. Apache Airflow** — DAG-based workflow orchestration with sensors, retries and SLAs.
+  - Real-world: Nightly finance loads with alerting when source files arrive late.
+- **3. Apache Beam** — Unified batch/stream portable programming model (Dataflow/Flink/Spark runners).
+  - Real-world: One pipeline definition running on-prem today and cloud tomorrow.
+- **4. Apache Flink** — Low-latency stateful stream processing with watermarks and checkpoints.
+  - Real-world: Fraud rules evaluated per-transaction in under a second with late-data handling.
+- **5. Apache Hadoop (HDFS/YARN)** — Distributed storage + MapReduce lineage; the substrate Spark/Flink still compare against.
+  - Real-world: Storing petabyte raw archives cheaply with replication and locality-aware jobs.
+- **6. Apache Hive** — SQL warehouse layer, metastore and Apache ORC/Parquet ecosystem.
+  - Real-world: Analysts querying raw event tables in SQL without writing Spark code.
+- **7. Apache Hudi** — Upsert/delete-optimised table format for streaming ingestion into lakes.
+  - Real-world: CDC streams landing as queryable tables with record-level deletes.
+- **8. Apache Iceberg** — Open table format with hidden partitioning and schema evolution.
+  - Real-world: Partition pruning over years of partitioned history without table rewrites.
+- **9. Apache Kafka** — Durable log-based streaming: topics, partitions, consumer groups, exactly-once-effects via idempotency.
+  - Real-world: Order events fanning out to billing, search and analytics consumers independently.
+- **10. Apache Spark** — Distributed batch/stream compute over Resilient Distributed Datasets and DataFrames with Catalyst optimiser.
+  - Real-world</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/02-big-data/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-3">3. C Practice</h2><p>C Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># C Practice — essential notes
+
+Repo topic: `C-_` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. C toolchain: gcc/clang, warnings, sanitizers** — -Wall -Wextra -Werror discipline and sanitizer builds in CI.
+  - Real-world: Bugs caught at compile time instead of in production segfaults.
+- **2. Compilation model and linking** — Translation units, headers, static vs dynamic linking and symbols.
+  - Real-world: Multi-file projects that link without duplicate-symbol fights.
+- **3. Types, qualifiers and integer promotions** — sizeof, signedness, promotion traps and fixed-width types.
+  - Real-world: Protocol code where a uint8_t overflow corrupts a header.
+- **4. Pointers and memory** — Stack/heap, ownership conventions and dangling-pointer rules.
+  - Real-world: Embedded drivers where a dangling pointer bricks the device.
+- **5. Arrays, strings and bounds** — NUL termination, strncpy traps and length-prefixed buffers.
+  - Real-world: Parsers surviving truncated network packets safely.
+- **6. Control flow and functions** — Guard clauses, function prototypes and consistent style.
+  - Real-world: Readable firmware logic auditable by reviewers.
+- **7. Structs, unions and bitfields** — Layout/padding, packed wire formats and type punning cautions.
+  - Real-world: Binary protocol structs matching the on-wire format exactly.
+- **8. Dynamic allocation (malloc/free)** — Failure checks, calloc/realloc idioms and valgrind-clean code.
+  - Real-world: A*_small allocator in an embedded logger without leaks.
+- **9. Modular headers and opaque types** — Accessors hiding layout, include guards and clean public APIs.
+  - Real-world: Libraries whose internals can change without breaking clients.
+- **10. File I/O and stdio vs POSIX** — Buffered stdio, binary mode and short-read handling.
+  - Real-world: Log writers flushing correctly on crash paths.
+- **11. Error handling conventions** — Return codes, errno and assert usage in production vs debug.
+  - Real-world: Kernel-sty</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/03-c/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-4">4. Docker Practice</h2><p>Docker Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Docker Practice — essential notes
+
+Repo topic: `Docker_practice` · 17 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Containers vs VMs mental model** — Namespaces/cgroups, isolation limits and image layers.
+  - Real-world: Explaining to ops why a container is not a tiny VM.
+- **2. Dockerfile authoring best practices** — Layer caching order, .dockerignore and pinned bases.
+  - Real-world: Images that rebuild in seconds and scan clean.
+- **3. Multi-stage builds** — Builder vs runtime stages and distroless options.
+  - Real-world: A 900MB dev image shipping as 80MB in production.
+- **4. BuildKit and layer caching** — Cache mounts, BuildKit frontends and cache-busting awareness.
+  - Real-world: CI builds reusing layers across jobs safely.
+- **5. Running and inspecting containers** — docker run flags, exec/logs/stats and exit-code discipline.
+  - Real-world: Debugging a crashed container from logs and inspect output.
+- **6. Volumes and bind mounts** — Named volumes, persistence and permission pitfalls.
+  - Real-world: Databases surviving container replacement intact.
+- **7. Networking: bridge, host, custom networks** — Ports, DNS by container name and network isolation.
+  - Real-world: Microservices that find each other by name, not IPs.
+- **8. Docker Compose for local stacks** — Services, healthchecks, profiles and env files.
+  - Real-world: One-command dev environments matching production topology.
+- **9. Environment and secrets handling** — Build args vs runtime env, secrets mounts and never bake keys.
+  - Real-world: Images safe to publish to a public registry.
+- **10. Users, capabilities and rootless** — Non-root USER, dropped caps and read-only filesystems.
+  - Real-world: Containers that cannot trivially escalate if compromised.
+- **11. Healthchecks and graceful shutdown** — HEALTHCHECK, PID 1 signal handling and stop signals.
+  - Real-world: Zero-downtime deploys without dropped requests.
+- **12. Image registries and tagging** — GHCR/ECR, semver ta</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/04-docker-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-5">5. Framer Motion Practice</h2><p>Framer Motion Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Framer Motion Practice — essential notes
+
+Repo topic: `Framer-motion_Practice` · 15 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Framer Motion install and core API** — motion components, animate/initial/exit props and variants.
+  - Real-world: Page transitions that explain navigation instead of shocking users.
+- **2. Animation props: transform and opacity** — Animating only compositor-friendly properties to keep 60fps.
+  - Real-world: Cards sliding/fading without layout thrash on mobile.
+- **3. Variants and staggered orchestrations** — Variant labels propagating through trees and staggerChildren timing.
+  - Real-world: List items entering in sequence in a results-first search UI.
+- **4. Gestures: hover, tap, focus, drag** — whileHover/whileTap feedback and drag constraints with momentum.
+  - Real-world: Drag-to-reorder kanban columns with drop previews.
+- **5. Layout animations and layoutId** — Shared-element transitions and FLIP layout shifts.
+  - Real-world: Filter tabs where the underline glides between options.
+- **6. AnimatePresence and exit animations** — Unmount choreography for modals, toasts and route changes.
+  - Real-world: Deleting a cart row animates out instead of vanishing.
+- **7. Scroll-based animations** — useScroll/useTransform parallax and in-view triggers (whileInView).
+  - Real-world: A marketing page whose hero parallax respects reduced-motion.
+- **8. Spring physics and transitions** — Stiffness/damping/mass tuning vs duration-based tweens.
+  - Real-world: Drawer sheets that feel physical on touch devices.
+- **9. Reduced motion and accessibility** — MotionConfig reducedMotion and useReducedMotion fallbacks.
+  - Real-world: Vestibular-safe interfaces meeting WCAG motion guidance.
+- **10. Performance budgets** — LazyMotion + m components, bundle size and transform-only rules.
+  - Real-world: Keeping animation cost out of the critical bundle (INP &lt; 200ms).
+- **11. Server/Client boundaries in Next.js-style apps** — Marking animated</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/05-framer-motion-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-6">6. Go System Design Practice</h2><p>Go System Design Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Go System Design Practice — essential notes
+
+Repo topic: `Go_system_design_practice` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Clarifying requirements and estimation** — Functional vs non-functional requirements, back-of-envelope QPS/storage math.
+  - Real-world: Interview and design-doc sessions scoped before any box is drawn.
+- **2. API and data model design** — Resource modelling, pagination, idempotency keys and schema evolution.
+  - Real-world: APIs versioned for years without breaking mobile clients.
+- **3. Scaling reads: caching layers** — Cache-aside patterns, TTLs, stampede protection and CDN placement.
+  - Real-world: Product pages served in 40ms from edge cache during a sale.
+- **4. Scaling writes: sharding and partitioning** — Shard keys, hot partitions and to avoid/mitigate them.
+  - Real-world: A chat service writing 1M msg/min across shards evenly.
+- **5. Load balancing and stateless tiers** — L4/L7 balancing, health checks and connection draining.
+  - Real-world: Deployments with zero dropped connections.
+- **6. Databases: SQL vs NoSQL selection** — Consistency needs, access patterns dictating store choice.
+  - Real-world: Ledger (SQL) vs session store (Redis) vs feed (wide-column).
+- **7. Replication and failover** — Async/sync replication, leader election and split-brain handling.
+  - Real-world: Primary loss at 02:00 with reads continuing from replicas.
+- **8. Consistency models and CAP trade-offs** — Strong vs eventual, read-your-writes and CRDT awareness.
+  - Real-world: A cart that never loses items vs a presence map that tolerates staleness.
+- **9. Queues, streams and async processing** — Kafka/SQS patterns, consumer groups and dead-letter queues.
+  - Real-world: Orders processed exactly-once-effect via idempotent consumers.
+- **10. Search and secondary indexes** — Inverted indexes, denormalisation and near-real-time sync.
+  - Real-world: Product search staying fresh without hammering the primary DB.
+- **11. Rate limit</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/06-go-system-design-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-7">7. Java DSA Practice</h2><p>Java DSA Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Java DSA Practice — essential notes
+
+Repo topic: `Java_dsa` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Big-O notation and complexity analysis** — Measuring growth, best/worst/average cases, and proving an algorithm fits its latency budget.
+  - Real-world: Choosing between O(n log n) sort and O(n) hash-count for a 10M-row analytics job.
+- **2. Arrays and strings** — Two pointers, sliding window, prefix sums and in-place manipulation.
+  - Real-world: Streaming log parsers and text search in support-ticket triage.
+- **3. Hashing: maps, sets and counting** — Hash collisions, load factor, frequency maps and dedup patterns.
+  - Real-world: Session stores, caches and plagiarism/duplicate detection.
+- **4. Linked lists** — Singly/doubly linked traversal, reversal, cycle detection (Floyd).
+  - Real-world: LRU caches and undo stacks where O(1) splice beats array shifts.
+- **5. Stacks and queues** — LIFO/FIFO semantics, monotonic stacks, deque-based structures.
+  - Real-world: Expression parsers, BFS frontiers and rate limiters.
+- **6. Recursion and backtracking** — Base cases, call-stack reasoning, pruning search trees.
+  - Real-world: Sudoku/config solvers, route planners and file-tree walks.
+- **7. Sorting algorithms** — Comparison sorts, stability, radix/counting sort and when each wins.
+  - Real-world: Sorting invoices by due date and top-K leaderboards.
+- **8. Searching: binary search family** — Lower/upper bound, rotated arrays, search on answer space.
+  - Real-world: Finding a package in a sorted warehouse index in O(log n).
+- **9. Trees: traversal and BSTs** — Pre/in/post-order, level order, BST invariants, balanced trees.
+  - Real-world: ASTs, org charts, file systems and indexed lookups.
+- **10. Heaps and priority queues** — Heap property, heapq, top-K and streaming medians.
+  - Real-world: Job schedulers, Dijkstra frontiers and leaderboard maintenance.
+- **11. Graphs: BFS, DFS, topological sort** — Adjacency structures, visited sets, cycle d</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/07-java-dsa/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-8">8. Julia Practice</h2><p>Julia Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Julia Practice — essential notes
+
+Repo topic: `Julia-` · 18 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Julia setup and Pkg environments** — Project/Manifest reproducibility and registries.
+  - Real-world: Numerical results reproducible across machines and years.
+- **2. Multiple dispatch mental model** — Functions dispatch on argument types; designing for it.
+  - Real-world: Extensible scientific code where new array types just work.
+- **3. Types and abstract hierarchies** — Abstract vs concrete types and type stability rules.
+  - Real-world: Allocations disappearing when hot loops stay type-stable.
+- **4. Control flow and comprehensions** — Loops are fast in Julia; writing them without fear.
+  - Real-world: Monte Carlo loops at C speed without macros.
+- **5. Arrays and broadcasting** — Dot broadcasting, views and avoiding allocations.
+  - Real-world: Grid physics updates vectorised without temporaries.
+- **6. Functions, closures and do-blocks** — First-class functions and performance pitfalls of closures.
+  - Real-world: Callbacks in ODE solvers and optimisers.
+- **7. Structs, mutability and fields** — Immutable structs, mutable state and field ordering for cache.
+  - Real-world: Particle simulations with cache-friendly layouts.
+- **8. Testing with Test.jl (TDD/BDD)** — Testsets, @test macros and Given/When/Then organisation.
+  - Real-world: CI proving numerical kernels stay correct after refactors.
+- **9. Metaprogramming: macros and expressions** — JuliaLim macros, quoting and hygiene basics.
+  - Real-world: DSLs generating specialised kernels safely.
+- **10. Performance: @inbounds, @simd, BenchmarkTools** — Measuring allocations before optimising anything.
+  - Real-world: A 40x speedup found by removing one unstable inference.
+- **11. DifferentialEquations and modelling** — SciML ecosystems survey and solver selection.
+  - Real-world: Pharmacokinetic models fitted reproducibly.
+- **12. DataFrames and data pipelines** — DataFrames.jl verbs and CS</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/08-julia/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-9">9. Kotlin Practice</h2><p>Kotlin Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Kotlin Practice — essential notes
+
+Repo topic: `Kotlin_practice` · 18 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Kotlin setup: kotlinc, Gradle, JVM interop** — Project scaffolding and running Kotlin on the JVM/Android.
+  - Real-world: Shared JVM services written once, tested in CI.
+- **2. Null safety** — Nullable types, safe calls, Elvis and not-null assertions discipline.
+  - Real-world: APIs where null crashes become compile errors.
+- **3. Data classes, objects and sealed types** — DTOs with copy(), singletons and sealed hierarchies.
+  - Real-world: Result-type modelling replacing exception-driven flow.
+- **4. Functions, lambdas and higher-order functions** — First-class functions, inline functions and SAM conversions.
+  - Real-world: Collection pipelines readable top-to-bottom.
+- **5. Collections and sequences** — Lazy sequences for large lists and eager-vs-lazy choice.
+  - Real-world: Reports over million-row exports without OOM.
+- **6. Immutability and stdlib idioms** — val-first code, immutable collections and scope functions (let/apply).
+  - Real-world: Domain logic pure enough to unit test without Android.
+- **7. Classes, interfaces and delegation** — Primary constructors, delegation by keyword and open/final culture.
+  - Real-world: Wrappers forwarding interfaces without boilerplate.
+- **8. Generics and variance** — in/out projections and star projections.
+  - Real-world: Type-safe repositories with covariance done right.
+- **9. Coroutines basics** — suspend, scopes, dispatchers and structured concurrency.
+  - Real-world: Non-blocking network calls from Android/UI code.
+- **10. Flow and reactive streams** — Cold flows, collectors and combining streams.
+  - Real-world: UI state streams surviving configuration changes.
+- **11. Exceptions and error modelling** — try expressions, Result patterns and custom exceptions.
+  - Real-world: Payment flows where errors are values, not crashes.
+- **12. JSON with kotlinx.serialization** — Typed serialis</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/09-kotlin-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-10">10. Kubernetes Practice</h2><p>Kubernetes Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Kubernetes Practice — essential notes
+
+Repo topic: `Kubernetes-Practice` · 18 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Kubernetes objects and declarative model** — Pods, Deployments, Services and apply-by-YAML discipline.
+  - Real-world: Clusters reconciled to desired state, not hand-tweaked snowflakes.
+- **2. Pods, containers and probes** — Liveness/readiness/startup probes and termination grace.
+  - Real-world: Bad deploys detected and rolled back automatically.
+- **3. Deployments, ReplicaSets, rollouts** — Rolling updates, surge/unavailable budgets and rollback.
+  - Real-world: Zero-downtime releases at 3pm on a Tuesday.
+- **4. Services and discovery** — ClusterIP/NodePort/LoadBalancer and headless services.
+  - Real-world: Services reached by stable DNS names across pod churn.
+- **5. Ingress and gateways** — Path/TLS routing, ingress controllers survey.
+  - Real-world: One public entrypoint with per-app TLS and rate limits.
+- **6. ConfigMaps, Secrets, env injection** — External-secrets patterns and never baking secrets into images.
+  - Real-world: Credential rotation without rebuilding images.
+- **7. Namespaces, quotas and RBAC** — Least-privilege service accounts and resource quotas.
+  - Real-world: One compromised pod cannot touch another team&#x27;s workloads.
+- **8. StatefulSets and persistent volumes** — Stable identity, PVCs, storage classes and snapshots.
+  - Real-world: Databases with ordered, durable identity per replica.
+- **9. Helm charts** — Values, templating pitfalls and chart versioning.
+  - Real-world: Reusable app packages versioned like software.
+- **10. kustomize overlays** — Base + environment patches without copy-paste manifests.
+  - Real-world: Dev/stage/prod differing by auditable overlays.
+- **11. Scheduling: requests, limits, affinities** — CPU/memory requests, priority classes and node affinity.
+  - Real-world: Pods landing where capacity actually exists.
+- **12. Autoscaling: HPA/VPA survey** — Metric-driven replicas and</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/10-kubernetes-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-11">11. LLM From Scratch</h2><p>LLM From Scratch</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># LLM From Scratch — essential notes
+
+Repo topic: `LLM_from_Scratch` · 16 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Foundations: tokens, embeddings, probability** — Tokenisation trade-offs (BPE), embedding geometry and why next-token prediction works.
+  - Real-world: Search ranking and autocomplete engines built on the same maths.
+- **2. Attention from scratch** — Scaled dot-product attention, multi-head splitting and causal masking in pure Python.
+  - Real-world: Reading any transformer paper/code without black-box fear.
+- **3. Positional encoding and RoPE** — Sinusoidal vs rotary embeddings and length extrapolation behaviour.
+  - Real-world: Long-context features customers actually notice.
+- **4. The transformer block** — Residual streams, LayerNorm placement and MLP blocks assembled end to end.
+  - Real-world: Debugging a production model&#x27;s layer-by-layer behaviour.
+- **5. Training a tiny language model** — Char/word-level n-gram + tiny transformer training on CPU with a real loss curve.
+  - Real-world: A demo model trainable on a laptop that still generates text.
+- **6. Optimisation: Adam, schedules, clipping** — Why AdamW + warmup + clipping stabilise LM training.
+  - Real-world: Training runs that converge instead of diverging at step 400.
+- **7. Scaling laws and compute budgeting** — Chinchilla-style reasoning: params vs tokens vs FLOPs trade-offs.
+  - Real-world: Planning a training budget a CFO can approve.
+- **8. Pretraining pipeline** — Data cleaning, dedup, packing sequences and checkpoint discipline at chapter scale.
+  - Real-world: Web-scale corpora turned into clean training tokens safely.
+- **9. SFT: instruction tuning** — Chat-formatted data, masking loss to answers only, and template discipline.
+  - Real-world: Base models made helpful without destroying knowledge.
+- **10. RLHF and DPO** — Preference pairs, reward modelling concepts and direct preference optimisation in miniature.
+  - Real-world: Aligning a small model toward &#x27;hel</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/11-llm-from-scratch/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-12">12. PySide6 GUI Practice</h2><p>PySide6 GUI Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># PySide6 GUI Practice — essential notes
+
+Repo topic: `Python-PySide6-GUI-Practice` · 16 lessons · full lessons live in that repo.
+
+## Topics
+- **1. PySide6 setup and Qt Designer workflow** — uic .ui files vs code-built UIs, and pyside6-uic generation.
+  - Real-world: Desktop admin tools maintained by non-Qt specialists.
+- **2. QApplication lifecycle and event loop** — App creation, exec(), signals/slots and clean shutdown.
+  - Real-world: A kiosk app that exits without zombie processes.
+- **3. Widgets: layouts and sizing policies** — QVBox/HBox/Grid layouts, stretch factors and HiDPI scaling.
+  - Real-world: Windows that resize gracefully from phone-sized to 4K.
+- **4. Buttons, inputs and forms** — QLineEdit validation, QValidator and form error display.
+  - Real-world: Data-entry screens rejecting bad values before submit.
+- **5. Signals and slots (Qt style)** — connect/disconnect, lambda slots and queued connections.
+  - Real-world: Wiring a button to a background save without blocking UI.
+- **6. Model/View architecture** — QAbstractListModel and QTableView for large data.
+  - Real-world: A 100k-row grid scrolling smoothly instead of a frozen QListWidget.
+- **7.  QPixmap/QImage and painting** — QPainter basics, icons and retina assets.
+  - Real-world: Custom charts drawn without external dependencies.
+- **8. Threads: QThread and QRunnable** — Moving work off the UI thread, signals for progress.
+  - Real-world: Exports that show progress bars and stay cancellable.
+- **9. Timers, events and shortcuts** — QTimer, key events and global shortcut handling.
+  - Real-world: Autosave every 30s and Ctrl+S handled consistently.
+- **10. Dialogs, file pickers, message boxes** — Modal vs modeless, QFileDialog filters and confirmations.
+  - Real-world: Destructive actions requiring explicit confirmation.
+- **11. Stylesheets (Qt CSS) and themes** — QSS theming, dark mode and accessibility contrast.
+  - Real-world: One stylesheet re-skins every internal tool consistently.
+- **12.</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/12-python-pyside6-gui-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-13">13. R Practice</h2><p>R Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># R Practice — essential notes
+
+Repo topic: `R-` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. R setup: RStudio, renv and CRAN** — Reproducible environments with renv lockfiles and project layout.
+  - Real-world: Analyses a reviewer can re-run a year later byte-identically.
+- **2. Vectors, types and recycling rules** — Atomic vectors, NA semantics and recycling surprises.
+  - Real-world: Data cleaning where recycling bugs silently duplicate rows.
+- **3. Data frames and tibbles** — tibble printing, tribbles for tests and column typing.
+  - Real-world: Publication tables generated from analysis frames directly.
+- **4. dplyr verbs** — filter/mutate/arrange/summarise and pipe semantics.
+  - Real-world: Monthly KPI reports audited by non-programmers reading code.
+- **5. tidyr reshaping** — pivot_longer/wider and making tidy data boundaries explicit.
+  - Real-world: Chart-ready data from messy wide hospital exports.
+- **6. ggplot2 grammar of graphics** — Layers, scales, facets and publication themes.
+  - Real-world: Journal-ready figures reproducible from script in one command.
+- **7. Strings and regex (stringr)** — Safe captures, factor levels and locale-aware sorting.
+  - Real-world: Parsing free-text clinical notes into coded categories.
+- **8. Dates: lubridate/time handling** — Time zones, intervals and DST traps.
+  - Real-world: Epidemiology curves aligned to specimen dates, not report dates.
+- **9. Factors and ordered categories** — Level ordering, relevel and contrast traps.
+  - Real-world: Survey results charted in questionnaire order.
+- **10. Programming with purrr** — map/imap/safely patterns replacing loops over files.
+  - Real-world: Batch-processing 500 clinic files with per-file error capture.
+- **11. Functions, scoping and debugging** — traceback reading, browser() and defensive checks.
+  - Real-world: Production reports that fail loudly instead of publishing wrong numbers.
+- **12. Joining and keys (relational thinking)** — join contracts</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/13-r/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-14">14. Redux Practice</h2><p>Redux Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Redux Practice — essential notes
+
+Repo topic: `Redux_Practice` · 16 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Redux mental model** — Single store, actions, reducers and unidirectional data flow.
+  - Real-world: Predictable cart state shared by header, page and drawer.
+- **2. Actions and action creators** — Typed action shapes and serialisable payloads only.
+  - Real-world: Analytics middleware seeing every meaningful user intent.
+- **3. Reducers and immutable updates** — Immer co-location, draft mutations and structural sharing.
+  - Real-world: Todo/order lists updated without accidental mutation bugs.
+- **4. combineReducers and slice design** — Feature slices with clear ownership and selectors.
+  - Real-world: Auth, cart and notifications evolving in separate teams.
+- **5. Redux Toolkit (RTK) essentials** — configureStore, createSlice and RTK Query rationale.
+  - Real-world: Boilerplate-light stores that still enforce serialisability.
+- **6. Selectors and memoisation** — reselect-style derived data and avoiding render storms.
+  - Real-world: Filtered product lists recomputed only when inputs change.
+- **7. Middleware and thunk patterns** — Async thunks vs listeners, cancellation and optimistic updates.
+  - Real-world: Checkout that optimistically clears the cart, rolls back on failure.
+- **8. RTK Query** — Cache tags, polling, optimistic mutations and endpoints from OpenAPI.
+  - Real-world: Server cache with automatic invalidation after mutations.
+- **9. DevTools and time-travel debugging** — Redux DevTools, action logging and replaying bug reports.
+  - Real-world: Reproducing a user&#x27;s exact state sequence from a support ticket.
+- **10. Testing reducers, thunks and selectors** — Pure reducer tests, mock stores and Given/When/Then flows.
+  - Real-world: CI proof that a discount rule cannot overcharge.
+- **11. Persistence and rehydration** — Selective persist, versioned migrations and secret exclusion.
+  - Real-world: A cart surviving refresh with</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/14-redux-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-15">15. ROS 2 Practice</h2><p>ROS 2 Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># ROS 2 Practice — essential notes
+
+Repo topic: `Ros__` · 18 lessons · full lessons live in that repo.
+
+## Topics
+- **1. ROS 2 mental model: nodes, topics, services** — DDS pub/sub decoupling sensors from consumers.
+  - Real-world: A robot whose camera node swaps without touching planning code.
+- **2. Workspaces, colcon and package layout** — ament_cmake/ament_python builds and overlay sourcing.
+  - Real-world: Team repos where every PC builds identically.
+- **3. Topics and message types** — Publish/subscribe QoS, custom messages and bandwidth budgets.
+  - Real-world: Lidar streams throttled so the planner never starves.
+- **4. Services and actions** — Request/response vs long-running goals with feedback/cancel.
+  - Real-world: Arm motions reporting progress and cancellable mid-move.
+- **5. TF2 transforms** — Frame trees, timestamps and extrapolation pitfalls.
+  - Real-world: Sensor fusion where a stale transform silently corrupts maps.
+- **6. Launch files and parameters** — Composable launches, YAML params and namespacing.
+  - Real-world: One launch file bringing up sim or real hardware identically.
+- **7. rqt and debugging tools** — Graph introspection, topic echo/hz and bag inspection.
+  - Real-world: Field debugging a robot that &#x27;works on the bench only&#x27;.
+- **8. rosbag2 record/playback** — Deterministic replays of field failures on the bench.
+  - Real-world: Reproducing a once-a-week navigation bug on demand.
+- **9. URDF/xacro robot description** — Links/joints, inertial tags and hardware sim parity.
+  - Real-world: Digital twins whose mass properties match the physical arm.
+- **10. Navigation2 basics** — Costmaps, planners and lifecycle nodes survey.
+  - Real-world: Warehouse AMRs sharing one nav stack across chassis.
+- **11. rviz2 visualisation** — Displays for scans, paths and TF — reading a scene at a glance.
+  - Real-world: Operators verifying perception before every field test.
+- **12. Gazebo/Ignition simulation** — Worlds, plugins and sim-to-real gaps che</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/15-ros/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-16">16. Scala Practice</h2><p>Scala Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Scala Practice — essential notes
+
+Repo topic: `Scala` · 16 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Scala 3 setup: sbt/mill, dotty** — Build tooling, -Werror discipline and REPL-driven exploration.
+  - Real-world: Teams standardised on one reproducible build.
+- **2. Values, types and inference** — val-first immutability and type inference boundaries.
+  - Real-world: Codebases where mutation is the explicit exception.
+- **3. Case classes, enums and pattern matching** — Algebraic modelling and exhaustive matches with the compiler&#x27;s help.
+  - Real-world: Domain states that cannot be constructed invalidly.
+- **4. Collections and for-comprehensions** — Immutable collections, views and comprehension desugaring.
+  - Real-world: ETL transforms readable as pipelines with error handling.
+- **5. Functions, higher-order functions and closures** — First-class functions and currying trade-offs in Scala 3.
+  - Real-world: Combinators building DSLs for configuration.
+- **6. Traits, mixing and the cake pattern** — Stackable traits, self-types and DI without frameworks.
+  - Real-world: Pluggable behaviours composed per deployment.
+- **7. Generics, variance and bounds** — Covariance in collections and evidence parameters.
+  - Real-world: Reusable libraries correct for subtypes.
+- **8. Implicits and given instances (Scala 3)** — Typeclass derivation and given/using discipline.
+  - Real-world: JSON codecs derived automatically and type-safely.
+- **9. Error handling: Either, Try, Option** — Railway-oriented pipelines instead of exception soup.
+  - Real-world: Payment flows where every failure path is explicit.
+- **10. Futures, Await and concurrency** — Non-blocking composition and timeouts everywhere.
+  - Real-world: Services fan-out calls without thread starvation.
+- **11. Testing ScalaTest with TDD/BDD** — FunSpec/FlatSpec BDD style and property tests (ScalaCheck).
+  - Real-world: Specifications reviewers read as documentation.
+- **12. sbt builds and plugins** — Re</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/16-scala/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-17">17. Streamlit Practice</h2><p>Streamlit Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Streamlit Practice — essential notes
+
+Repo topic: `Streamlit` · 15 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Streamlit execution model** — Apps rerun top-to-bottom on every interaction; caching is explicit.
+  - Real-world: Dashboards that feel instant because expensive work is cached.
+- **2. Widgets and inputs** — Sliders/selectboxes/text inputs bound to state, and their rerun costs.
+  - Real-world: Analytics tools non-programmers can drive safely.
+- **3. st.cache_data / st.cache_resource** — Memoising dataframes vs singletons (models, connections).
+  - Real-world: A model loaded once per session, not per click.
+- **4. Layout: columns, tabs, sidebar, containers** — Composing readable pages without HTML soup.
+  - Real-world: Report pages stakeholders actually read.
+- **5. Charts: native, Plotly, Altair, PyDeck** — Choosing chart libs and their serialisation costs.
+  - Real-world: Map dashboards over delivery data (see practice/plot.py).
+- **6. Session state patterns** — Initialising, guarding and namespacing session_state keys.
+  - Real-world: Multi-step forms that survive reruns without losing input.
+- **7. Forms and batching interactions** — st.form batching so apps do not rerun per keystroke.
+  - Real-world: Parameter sweeps evaluated on one explicit Submit.
+- **8. File upload/download** — BytesIO handling, size limits and type checks (OWASP).
+  - Real-world: Users analysing their own CSVs without server risk.
+- **9. Secrets and config** — st.secrets/.env handling — never hard-code keys.
+  - Real-world: Apps deployable to Streamlit Cloud with scoped secrets.
+- **10. Auth patterns (survey)** — OIDC/query-param approaches and their limits.
+  - Real-world: Internal tools gated beyond &#x27;anyone with the link&#x27;.
+- **11. Multipage apps** — pages/ routing and shared cached loaders.
+  - Real-world: Suites of small tools under one navigation.
+- **12. Performance profiling** — Callback costs, fragment reruns (@st.fragment) and measured wins.
+  - Real-world:</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/17-streamlit/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-18">18. TypeScript Practice</h2><p>TypeScript Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># TypeScript Practice — essential notes
+
+Repo topic: `TypeScript` · 18 lessons · full lessons live in that repo.
+
+## Topics
+- **1. TypeScript setup and tsconfig** — strict mode, compiler options and project references.
+  - Real-world: Catching null bugs at compile time across a team repo.
+- **2. Primitives, inference and annotation** — Letting the compiler infer, annotating public APIs explicitly.
+  - Real-world: Library APIs whose consumers get correct autocomplete.
+- **3. Interfaces vs type aliases** — Structural typing, declaration merging and choosing object shapes.
+  - Real-world: API contracts shared between frontend and backend.
+- **4. Union, intersection and literal types** — Discriminated unions for state machines and exhaustive handling.
+  - Real-world: Redux-style action types that cannot be malformed at runtime.
+- **5. Generics** — Type parameters, constraints and reusable typed utilities.
+  - Real-world: Type-safe event emitters and API clients.
+- **6. Narrowing and type guards** — typeof/instanceof/custom guards and assertion functions.
+  - Real-world: Runtime validation boundaries where server data meets typed code.
+- **7. Enums, const objects and satisfies** — Numeric/string enums, as-const maps and the satisfies operator.
+  - Real-world: Configuration tables that stay exhaustive when keys are added.
+- **8. Utility types** — Partial, Pick, Omit, Record, ReturnType and mapped types.
+  - Real-world: DTOs derived from domain models without duplication.
+- **9. Advanced mapped/conditional types** — Template literal types and recursive mapped types.
+  - Real-world: Typed CSS-in-JS props and route parameter extraction.
+- **10. Classes, access and parameter properties** — Visibility modifiers, abstract classes and DI-friendly design.
+  - Real-world: Angular-style services with testable dependencies.
+- **11. Decorators and metadata (legacy/experimental)** — How frameworks use decorators — and their runtime cost.
+  - Real-world: NestJS-style controllers with r</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/18-typescript/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-19">19. C++ Practice</h2><p>C++ Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># C++ Practice — essential notes
+
+Repo topic: `c-plus_practice` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. C++ compilation model and toolchains** — Translation units, headers, ODR and CMake builds.
+  - Real-world: Libraries that link cleanly across teams and platforms.
+- **2. Values, references and RAII** — RAII resource ownership, move semantics and rule of five.
+  - Real-world: File/socket handles that close on every exit path.
+- **3. Pointers, arrays and bounds safety** — Preferring spans/vectors; raw pointers only at boundaries.
+  - Real-world: Parsers that cannot read out of bounds on malformed input.
+- **4. Control flow and functions** — Guard clauses, constexpr and inline functions.
+  - Real-world: Hot loops with predictable branching for a game engine.
+- **5. Classes, constructors and special members** — Construction invariants, copy/move correctness and explainable APIs.
+  - Real-world: Geometry/value types safe to copy and thread through pipelines.
+- **6. Templates and generics** — Function/class templates, concepts and type traits basics.
+  - Real-world: Type-safe containers without code duplication.
+- **7. STL containers deep dive** — vector/deque/map/unordered_map complexity and invalidation rules.
+  - Real-world: Choosing structures whose asymptotics match access patterns.
+- **8. STL algorithms and iterators** — sort/find/transform pipelines replacing hand loops.
+  - Real-world: Data-cleaning jobs expressed declaratively and testably.
+- **9. Smart pointers** — unique_ptr/shared_ptr/weak_ptr ownership models.
+  - Real-world: Cyclic object graphs without leaks or double-frees.
+- **10. Exceptions and noexcept** — Exception safety guarantees and error-code boundaries.
+  - Real-world: Libraries whose destructors never throw during unwinding.
+- **11. Move semantics and perfect forwarding** — rvalue references, std::move discipline and forwarding refs.
+  - Real-world: Zero-copy buffers handed between pipeline stages.
+- **12. Lambda, std:</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/19-c-plus-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-20">20. Chatbot (OpenRouter, Free Models)</h2><p>Chatbot (OpenRouter, Free Models)</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Chatbot (OpenRouter, Free Models) — essential notes
+
+Repo topic: `chatbot` · 12 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Chatbot architecture** — Stateless request/response vs sessionful conversations and their storage needs.
+  - Real-world: Support bots that remember context without leaking it between users.
+- **2. OpenRouter free-tier models** — Using router with free model slugs, fallbacks and rate-limit behaviour.
+  - Real-world: A chatbot costing $0 in tokens while learning prompt design.
+- **3. Prompt design and system prompts** — Versioned system prompts, tone constraints and injection-aware wording.
+  - Real-world: Bots that stay on-topic under adversarial user input.
+- **4. Conversation state design** — Windowed history, summarisation triggers and per-user isolation.
+  - Real-world: Long chats that stay coherent without unbounded token bills.
+- **5. Streaming responses** — SSE/token streaming and client-side rendering.
+  - Real-world: Answers appearing word-by-word instead of after 20s.
+- **6. Tool/function calling patterns** — Schema-validated tool calls; never let model output authorise actions.
+  - Real-world: Bots that look up orders but cannot issue refunds unauthenticated.
+- **7. Retries, timeouts, fallbacks** — Backoff with jitter, provider fallback chains and circuit breakers.
+  - Real-world: Public bots surviving provider 429s gracefully.
+- **8. Cost and rate accounting** — Per-request token metering and budget alerts.
+  - Real-world: Finance-visible AI spend per feature.
+- **9. Evaluation golden sets** — Fixed Q/A pairs scored for correctness and refusal behaviour.
+  - Real-world: Prompt changes regression-tested like code.
+- **10. Safety: injection, PII, moderation** — Treating user text as untrusted; redacting secrets/PII from logs.
+  - Real-world: Bots safe to expose on a public website (OWASP LLM Top 10).
+- **11. Testing chatbots (mocked LLM)** — Deterministic fake providers so CI never calls the network.
+  - Real-world: F</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/20-chatbot/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-21">21. Dart Practice</h2><p>Dart Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Dart Practice — essential notes
+
+Repo topic: `dart_practice` · 17 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Dart SDK, pub and analysis options** — dart analyze, sound null safety and package management.
+  - Real-world: Teams shipping warning-clean Dart packages.
+- **2. Types, inference and final/const** — Type inference, const canonicalisation and final bindings.
+  - Real-world: UI code where rebuilds stay predictable.
+- **3. Null safety deep dive** — Late, flow analysis promotions and ?./?? idioms.
+  - Real-world: Eliminating a whole class of runtime NPEs at compile time.
+- **4. Functions, closures and typedefs** — First-class functions, tear-offs and function types.
+  - Real-world: Callback wiring in Flutter-free Dart services.
+- **5. Collections: lists, maps, sets** — Spread, collection-if/for and unmodifiable views.
+  - Real-world: Transforming API JSON into typed domain lists.
+- **6. Classes, mixins and extensions** — Composition via mixins and extension methods on core types.
+  - Real-world: Shared helpers without polluting global scopes.
+- **7. Generics and variance** — Bounded generics and covariance rules in Dart.
+  - Real-world: Reusable repository interfaces over many entity types.
+- **8. Async: Futures, Streams, async/await** — Error propagation, zones and stream controllers.
+  - Real-world: A CLI streaming log lines with back-pressure.
+- **9. Isolates and concurrency** — Message passing between isolates, no shared memory.
+  - Real-world: Image/JSON processing off the main isolate.
+- **10. Error handling and zones** — try/catch, StackTrace and zone-based error boundaries.
+  - Real-world: Crash reporting that preserves full context.
+- **11. Records, patterns and sealed classes (Dart 3)** — Pattern matching, switch expressions and exhaustive exhaustiveness.
+  - Real-world: State modelling where impossible states do not compile.
+- **12. Testing Dart (test package, TDD/BDD)** — Unit tests, fake async and Given/When/Then specs.
+  - Real-wo</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/21-dart-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-22">22. Elixir Practice</h2><p>Elixir Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Elixir Practice — essential notes
+
+Repo topic: `elixir` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Elixir and Mix project setup** — Mix tasks, Hex dependencies and iex-driven development.
+  - Real-world: Phoenix-ready backends scaffolded reproducibly.
+- **2. Basic types, strings and interpolation** — Atoms, strings, keywords and binaries.
+  - Real-world: Configuration and logging formats in services.
+- **3. Pattern matching everything** — Pins, guards and matching as control flow everywhere.
+  - Real-world: Parsing nested API payloads without nil surprises.
+- **4. Module, functions and recursion** — No loops: recursion and Enum are the iteration model.
+  - Real-world: List processing in data pipelines.
+- **5. Collections: lists, maps, keyword lists** — Immutable collections and prepend economics.
+  - Real-world: Event payloads and option lists through a pipeline.
+- **6. Anonymous functions and captures** — &amp;1 captures, closures and higher-order Enum usage.
+  - Real-world: Custom reducers and middleware chains.
+- **7. Structs and protocols** — Structs for domain data; protocols for polymorphic behaviour.
+  - Real-world: JSON-encodable domain types across an API.
+- **8. with, case, cond and guards** — with-chains replacing nested cases for happy paths.
+  - Real-world: Validation pipelines failing fast with readable reasons.
+- **9. Processes: spawn, send, receive** — Actor isolation and mailbox semantics on the BEAM.
+  - Real-world: One process per chat connection at scale.
+- **10. GenServer and supervision trees** — Stateful servers + restart strategies = self-healing systems.
+  - Real-world: Presence and rate-limit servers in production Phoenix apps.
+- **11. Tasks and async** — Task.async/await, supervisors for async jobs and timeouts.
+  - Real-world: Parallel external API fan-out with bounded failure.
+- **12. ETS and Agent/Registry** — Shared ETS tables, Agent state and Registry naming.
+  - Real-world: Caches and process directories without a</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/22-elixir/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-23">23. Erlang Practice</h2><p>Erlang Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Erlang Practice — essential notes
+
+Repo topic: `erlang_` · 21 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Erlang shell, atoms, numbers and strings** — Immutable literals, atoms as labels, and evaluating expressions in the REPL/observer.
+  - Real-world: Debugging a telecom switch node live without restarting it.
+- **2. Variables, tuples and lists** — Single-assignment pattern matching, tuples for fixed records, lists for sequences.
+  - Real-world: Parsing protocol frames where shape-validated tuples reject corrupt packets.
+- **3. Pattern matching and case/if** — Matching as assertion + branching; guards restrict matches safely.
+  - Real-world: Routing chat messages by type without nested if-chains.
+- **4. Functions, funs and scopes** — Named functions per module, anonymous funs, recursion as the loop construct.
+  - Real-world: Message handlers in gen_server actors across a chat backend.
+- **5. Lists and higher-order functions** — lists:map/filter/foldl, comprehensions and tail recursion for large lists.
+  - Real-world: Streaming call-detail records through billing transforms.
+- **6. Maps and records** — Maps for dynamic keys, records for compile-time field names.
+  - Real-world: JSON-like event payloads in telemetry pipelines.
+- **7. Modules, export lists and compile** — Export discipline, -module/-export, dialyzer-friendly specs.
+  - Real-world: Libraries published to hex.pm used by many BEAM services.
+- **8. Processes and message passing** — Spawned processes, mailboxes, selective receive and isolation.
+  - Real-world: One process per websocket connection in a chat server.
+- **9. Links, monitors and supervision basics** — Exit signals, links vs monitors, and letting supervisors restart crashed workers.
+  - Real-world: A banking node that restarts a dead session process in milliseconds.
+- **10. OTP behaviours: gen_server** — The gen_server callback loop for stateful servers with call/cast discipline.
+  - Real-world: Rate limiters and presence serve</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/23-erlang/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-24">24. Git &amp; GitHub Mastery</h2><p>Git &amp; GitHub Mastery</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Git &amp; GitHub Mastery — essential notes
+
+Repo topic: `github` · 18 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Git fundamentals: objects, refs, index** — Blobs/trees/commits, HEAD, and what git actually stores.
+  - Real-world: Explaining any repo state from first principles in an incident.
+- **2. Working tree, staging, commits** — add/commit/amend discipline and atomic changesets.
+  - Real-world: Reviews that read as stories, bisections that land on one commit.
+- **3. Branching and merging strategies** — Merge vs rebase vs squash and when each protects history.
+  - Real-world: Trunk-based teams shipping daily with reviewable history.
+- **4. Remotes, fetch/pull/push and upstream** — Tracking branches, force-with-lease and protected branches.
+  - Real-world: Never losing work to a careless force-push.
+- **5. History rewriting safely** — Interactive rebase, fixup commits and reflog recovery.
+  - Real-world: Cleaning a feature branch before review without losing work.
+- **6. Pull requests and code review** — Small PRs, reviewer checklists and CODEOWNERS.
+  - Real-world: Reviews that catch bugs, not formatting nits.
+- **7. Issues, projects and templates** — Issue templates, labels, milestones and project boards.
+  - Real-world: Bug reports with repro steps instead of &#x27;it broke&#x27;.
+- **8. GitHub Actions fundamentals** — Jobs/steps/runners, caching and workflow triggers.
+  - Real-world: CI running on every PR with identical results.
+- **9. Actions hardening** — Pinning actions by SHA, least-privilege permissions and secret scoping.
+  - Real-world: Supply-chain attacks blocked by pinning + permissions.
+- **10. Dependabot and dependency hygiene** — Automated update PRs, grouping and security alerts.
+  - Real-world: CVE patches landing within days, not audit cycles.
+- **11. Releases, tags and changelogs** — Semver tags, generated notes and provenance attestations.
+  - Real-world: Users upgrading with confidence from release notes.
+- **12. Branch protection and </pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/24-github/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-25">25. Go Practice</h2><p>Go Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Go Practice — essential notes
+
+Repo topic: `go_practice_` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Go toolchain, modules and layout** — go.mod, cmd/internal/pkg layout and gofmt discipline.
+  - Real-world: Monorepo services sharing internal packages safely.
+- **2. Types, variables and constants** — Static typing, inference, iota enums and shadowing traps.
+  - Real-world: Config parsing where a shadowed err cannot hide failures.
+- **3. Functions, multiple returns and named results** — Idiomatic error returns and deferred cleanup ordering.
+  - Real-world: Handlers returning (Result, error) read top-to-bottom.
+- **4. Structs, methods and interfaces** — Composition over inheritance; interfaces defined by consumers.
+  - Real-world: Storage interfaces faked easily in tests.
+- **5. Slices, maps and ranges** — Append growth, map iteration randomness and nil vs empty.
+  - Real-world: Batch processors where capacity hints avoid reallocations.
+- **6. Pointers and value semantics** — When to pass pointers, escaping analysis basics.
+  - Real-world: Large structs moved by reference in hot paths.
+- **7. Error handling idioms** — Wrapping with %w, errors.Is/As and sentinel errors.
+  - Real-world: API error mapping that preserves causes for logs.
+- **8. Goroutines and channels** — CSP concurrency, select, fan-out/fan-in and leak prevention.
+  - Real-world: Pipelines processing files in parallel with bounded workers.
+- **9. Context and cancellation** — context.WithTimeout, propagation and goroutine etiquette.
+  - Real-world: Request-scoped cancellation stopping downstream DB calls.
+- **10. Sync primitives** — Mutex/RWMutex, sync.Map, Once and WaitGroup patterns.
+  - Real-world: In-memory caches safe under concurrent load.
+- **11. Generics** — Type parameters for collections and constraints packages.
+  - Real-world: A generic stack/queue reused instead of code copies.
+- **12. HTTP servers and routing** — net/http patterns, middleware chaining and graceful shu</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/25-go-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-26">26. JavaScript Practice</h2><p>JavaScript Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># JavaScript Practice — essential notes
+
+Repo topic: `javaScript_Practice` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. JavaScript values, types and coercion** — Dynamic typing, == vs ===, NaN, and choosing explicit conversions.
+  - Real-world: Form handling where &#x27;0&#x27; == false bugs corrupt checkout totals.
+- **2. Variables: var/let/const and scoping** — Block scope, TDZ and preferring const for bindings.
+  - Real-world: Preventing accidental reassignment bugs in shared frontend state.
+- **3. Functions, arrow functions and this** — Lexical this, callbacks, and pure-function style for testability.
+  - Real-world: Event handlers and React props without binding bugs.
+- **4. Arrays and objects mastery** — map/filter/reduce, spread, destructuring and immutable updates.
+  - Real-world: Transforming API responses into view models safely.
+- **5. DOM manipulation and events** — querySelector, listeners, delegation and XSS-safe textContent.
+  - Real-world: Admin dashboards rendering user data without innerHTML injection.
+- **6. Async JS: callbacks, Promises, async/await** — The event loop, microtasks, error propagation and Promise.all.
+  - Real-world: Loading dashboard widgets in parallel with per-widget failure isolation.
+- **7. Fetch, timeouts and retries** — AbortController, backoff retries and response validation.
+  - Real-world: Payment status polling that neither hangs nor hammers an API.
+- **8. Timers, debounce and throttling** — setTimeout/setInterval pitfalls and input-rate limiting.
+  - Real-world: Search-as-you-type that fires one request per pause, not per keystroke.
+- **9. Modules (ESM) and imports** — Named/default exports, barrel files and tree-shaking friendliness.
+  - Real-world: Large SPAs split into lazy-loaded feature bundles.
+- **10. Closures and scope patterns** — Factory functions, privacy via closures and memoisation.
+  - Real-world: Memoised selectors and debounce utilities.
+- **11. Classes and prototypes** — Constructor functions, </pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/26-javascript-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-27">27. Java Practice</h2><p>Java Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Java Practice — essential notes
+
+Repo topic: `java_practice` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. JDK setup, jshell and compiling** — javac/java workflow, classpath, modules and running jars.
+  - Real-world: Reproducible builds matched between laptop and CI.
+- **2. Types, vars and primitives vs objects** — Primitives, boxing traps and var type inference rules.
+  - Real-world: Money loops where Integer cache surprises are avoided.
+- **3. Control flow and switch expressions** — Pattern-matching switch and exhaustive enums.
+  - Real-world: State machines for order lifecycles with compiler-checked coverage.
+- **4. Arrays, String and text blocks** — Immutability of String, concatenation costs and text blocks.
+  - Real-world: Log-line formatting and SQL snippets built safely.
+- **5. OOP: classes, records and encapsulation** — Records for DTOs, mutable classes for entities, invariant guards in constructors.
+  - Real-world: API request/response models that cannot be constructed invalidly.
+- **6. Inheritance, interfaces and polymorphism** — Interface-first design, default methods and composition over inheritance.
+  - Real-world: Pluggable payment providers behind one contract.
+- **7. Generics** — Bounded type parameters, wildcards and erasure awareness.
+  - Real-world: Type-safe collections and utility libraries.
+- **8. Collections framework** — List/Set/Map contracts, ordering, and choosing ArrayList vs LinkedList.
+  - Real-world: Index-friendly data structures for a reporting engine.
+- **9. Streams and lambdas** — Map/filter/reduce pipelines, collectors and lazy evaluation.
+  - Real-world: Transforming CSV rows into aggregates in one readable pipeline.
+- **10. Exceptions and try-with-resources** — Checked vs unchecked, custom exceptions and resource safety.
+  - Real-world: File/DB code that always closes handles on failure.
+- **11. File I/O and NIO.2** — Path/Files, buffered readers, atomic moves and watch services.
+  - Real-world: Import jobs</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/27-java-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-28">28. Java System Design Practice</h2><p>Java System Design Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Java System Design Practice — essential notes
+
+Repo topic: `java_system_design_practice` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Clarifying requirements and estimation** — Functional vs non-functional requirements, back-of-envelope QPS/storage math.
+  - Real-world: Interview and design-doc sessions scoped before any box is drawn.
+- **2. API and data model design** — Resource modelling, pagination, idempotency keys and schema evolution.
+  - Real-world: APIs versioned for years without breaking mobile clients.
+- **3. Scaling reads: caching layers** — Cache-aside patterns, TTLs, stampede protection and CDN placement.
+  - Real-world: Product pages served in 40ms from edge cache during a sale.
+- **4. Scaling writes: sharding and partitioning** — Shard keys, hot partitions and to avoid/mitigate them.
+  - Real-world: A chat service writing 1M msg/min across shards evenly.
+- **5. Load balancing and stateless tiers** — L4/L7 balancing, health checks and connection draining.
+  - Real-world: Deployments with zero dropped connections.
+- **6. Databases: SQL vs NoSQL selection** — Consistency needs, access patterns dictating store choice.
+  - Real-world: Ledger (SQL) vs session store (Redis) vs feed (wide-column).
+- **7. Replication and failover** — Async/sync replication, leader election and split-brain handling.
+  - Real-world: Primary loss at 02:00 with reads continuing from replicas.
+- **8. Consistency models and CAP trade-offs** — Strong vs eventual, read-your-writes and CRDT awareness.
+  - Real-world: A cart that never loses items vs a presence map that tolerates staleness.
+- **9. Queues, streams and async processing** — Kafka/SQS patterns, consumer groups and dead-letter queues.
+  - Real-world: Orders processed exactly-once-effect via idempotent consumers.
+- **10. Search and secondary indexes** — Inverted indexes, denormalisation and near-real-time sync.
+  - Real-world: Product search staying fresh without hammering the primary DB.
+- **11. Rate l</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/28-java-system-design-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-29">29. Jenkins Practice</h2><p>Jenkins Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Jenkins Practice — essential notes
+
+Repo topic: `jenkins` · 15 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Jenkins architecture and controllers/agents** — Controller vs agents, executors and label-based scheduling.
+  - Real-world: Builds running on agents that match production toolchains.
+- **2. Declarative vs scripted pipelines** — Jenkinsfile stages, parallel blocks and post conditions.
+  - Real-world: Pipelines readable by the whole team in code review.
+- **3. Pipeline-as-code hygiene** — Linting Jenkinsfiles, shared libraries and versioned config.
+  - Real-world: A pipeline bug fixed by a normal PR, tested on a branch.
+- **4. Credentials and secrets handling** — Credentials store, masking and least-privilege scopes.
+  - Real-world: No secrets echoed into build logs, ever.
+- **5. Build triggers and webhooks** — Push SCM, polling trade-offs and branch indexing.
+  - Real-world: Merges building automatically within seconds.
+- **6. Maven/Gradle/Node/Python builds in Jenkins** — Tool installers, caching and workspace cleanup.
+  - Real-world: Polygot repos building identically on every agent.
+- **7. Testing stages and test reports** — JUnit reporting, flaky-test quarantine patterns.
+  - Real-world: Red builds developers trust, with history.
+- **8. Docker builds and publishing from Jenkins** — Buildx in pipelines, registry login hygiene and image scanning.
+  - Real-world: Tagged images pushed only on green main builds.
+- **9. Deployments and approvals** — Manual gates (input), environments and rollback stages.
+  - Real-world: Production deploys with named human approval.
+- **10. Matrix builds and parallelisation** — Axes, fail-fast settings and executor economics.
+  - Real-world: A 40-minute suite finishing in 9 with parallelism.
+- **11. Notifications and failure triage** — Slack/email on failure vs noise budgets, culprit identification.
+  - Real-world: Broken builds fixed by owners within the hour.
+- **12. Security hardening Jenkins** — Signup lockdow</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/29-jenkins/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-30">30. Advanced Erlang Practice</h2><p>Advanced Erlang Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Advanced Erlang Practice — essential notes
+
+Repo topic: `more_practice_in_erlang` · 8 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Advanced OTP patterns** — gen_event, pools (worker supervision), and registration naming strategies.
+  - Real-world: Shard routing for game servers behind one logical service.
+- **2. Mnesia deep issues and alternatives** — Fragmentation, transactions vs dirty reads, and when to pick ETS/Redis instead.
+  - Real-world: Replacing a thrashing Mnesia table with segmented ETS shards.
+- **3. Cluster membership and split-brain** — Net splits, quorum decisions and conflict resolution strategies.
+  - Real-world: Multi-region presence that survives a partition without data loss.
+- **4. Large-scale concurrency tuning** — Scheduler utilisation, dirty schedulers for NIFs, and mailbox monitoring.
+  - Real-world: Fixing a node where one mailbox grew to 10M messages.
+- **5. NIFs and ports** — Calling C safely (or avoiding it) and when ports beat NIFs for isolation.
+  - Real-world: Compression/encryption offload without risking node crashes.
+- **6. Dialyzer and typespecs** — Specs that catch bugs at compile time across large codebases.
+  - Real-world: Catching wrong-shape tuples before a production release train.
+- **7. Observer, tracing and live debugging** — Observer GUI, dbg tracing and remote shell on production nodes.
+  - Real-world: Diagnosing a latency spike on a live banking node.
+- **8. Release engineering** — Rebar3 releases, boot scripts and zero-downtime upgrades.
+  - Real-world: Weekly hot upgrades to a telephony platform with no dropped calls.
+
+## How to learn this repo
+Work lessons in order, do each practice assignment, finish with the capstone. See that repo&#x27;s README progress tracker.
+</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/30-more-practice-in-erlang/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-31">31. Odin Practice</h2><p>Odin Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Odin Practice — essential notes
+
+Repo topic: `odin` · 18 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Odin setup and compiler workflow** — odin build/run, single-file programs and package layout.
+  - Real-world: Scratch tools and game prototypes compiling in milliseconds.
+- **2. Procedural core: values, types, constants** — No classes/OOP: data + procedures, explicit types everywhere.
+  - Real-world: Engine code where state layout is obvious in the source.
+- **3. Arrays, slices, strings and maps** — Slices as (ptr,len), fixed arrays and built-in maps.
+  - Real-world: Asset loaders handing borrowed slices to renderers.
+- **4. Pointers, references and soa/AoS** — Pointer arithmetic, references and struct-of-arrays layout.
+  - Real-world: Particle systems laid out for SIMD cache efficiency.
+- **5. Control flow and procedures** — defer discipline, labelled breaks and multiple returns.
+  - Real-world: Allocators and parsers with guaranteed cleanup via defer.
+- **6. Structs, unions and enums** — Tagged unions, bitsets and packed field layouts.
+  - Real-world: Protocol buffers and window/event enums.
+- **7. Ownership via allocators** — Context allocators, temp allocator and arena patterns — no GC.
+  - Real-world: Frame arenas in a game loop freed wholesale each frame.
+- **8. defer, when and compile-time behaviour** — Compile-time if (when ODIN_DEBUG) and constant evaluation.
+  - Real-world: Debug-only instrumentation compiled out of release.
+- **9. Packages, imports and #foreign** — Vendor packages, C interop via #foreign and @(link_name).
+  - Real-world: Calling SDL/OpenGL directly without wrapper layers.
+- **10. Testing with odin test** — Core:test runner and table-driven checks.
+  - Real-world: CI on the command line without extra frameworks.
+- **11.  #buildx and build modes** — Build flags, optimisation levels and debug/release variants.
+  - Real-world: One codebase, fast iteration + shipping binaries.
+- **12. SIMD basics: simd types** — Fixed-width SI</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/31-odin/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-32">32. Practice Backend (Production API)</h2><p>Practice Backend (Production API)</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Practice Backend (Production API) — essential notes
+
+Repo topic: `practice-backend` · 16 lessons · full lessons live in that repo.
+
+## Topics
+- **1. HTTP and REST fundamentals** — Methods/status codes, statelessness and content negotiation.
+  - Real-world: APIs clients can integrate against without tribal knowledge.
+- **2. Routing, middleware and request lifecycle** — Order-of-execution discipline and cross-cutting concerns.
+  - Real-world: Auth/logging/rate-limit applied uniformly, once.
+- **3. Validation and error contract** — Schema validation at the edge and a consistent error envelope.
+  - Real-world: Clients handling 400s programmatically instead of parsing prose.
+- **4. AuthN/AuthZ: sessions, JWT, OAuth2 survey** — Token lifetimes, rotation, and object-level authorisation checks.
+  - Real-world: IDOR bugs prevented by deriving identity server-side.
+- **5. Databases and migrations** — Versioned migrations, indexes, transactions and pooling.
+  - Real-world: Schema changes deployed without downtime or data loss.
+- **6. ORM vs raw SQL trade-offs** — N+1 traps, query observability and escaping discipline.
+  - Real-world: Reports staying fast as tables grow past 10M rows.
+- **7. Background jobs and queues** — Retries, dead letters and idempotent consumers.
+  - Real-world: Emails/invoices processed reliably outside request paths.
+- **8. Caching strategies** — HTTP cache headers, Redis patterns and invalidation rules.
+  - Real-world: Product pages at p95 &lt; 100ms without origin melts.
+- **9. Rate limiting and abuse defence** — Per-key quotas, body-size limits and timeouts on every call.
+  - Real-world: Public APIs surviving scrapers and retry storms.
+- **10. File uploads safely** — Streaming uploads, virus-scan hooks, type sniffing (OWASP).
+  - Real-world: User attachments that cannot become stored XSS or disk fills.
+- **11. API versioning and deprecation** — URL/header versioning and sunset policies.
+  - Real-world: Mobile fleets upgrading over months without break</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/32-practice-backend/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-33">33. Python DSA Practice</h2><p>Python DSA Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Python DSA Practice — essential notes
+
+Repo topic: `python-dsa` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Big-O notation and complexity analysis** — Measuring growth, best/worst/average cases, and proving an algorithm fits its latency budget.
+  - Real-world: Choosing between O(n log n) sort and O(n) hash-count for a 10M-row analytics job.
+- **2. Arrays and strings** — Two pointers, sliding window, prefix sums and in-place manipulation.
+  - Real-world: Streaming log parsers and text search in support-ticket triage.
+- **3. Hashing: maps, sets and counting** — Hash collisions, load factor, frequency maps and dedup patterns.
+  - Real-world: Session stores, caches and plagiarism/duplicate detection.
+- **4. Linked lists** — Singly/doubly linked traversal, reversal, cycle detection (Floyd).
+  - Real-world: LRU caches and undo stacks where O(1) splice beats array shifts.
+- **5. Stacks and queues** — LIFO/FIFO semantics, monotonic stacks, deque-based structures.
+  - Real-world: Expression parsers, BFS frontiers and rate limiters.
+- **6. Recursion and backtracking** — Base cases, call-stack reasoning, pruning search trees.
+  - Real-world: Sudoku/config solvers, route planners and file-tree walks.
+- **7. Sorting algorithms** — Comparison sorts, stability, radix/counting sort and when each wins.
+  - Real-world: Sorting invoices by due date and top-K leaderboards.
+- **8. Searching: binary search family** — Lower/upper bound, rotated arrays, search on answer space.
+  - Real-world: Finding a package in a sorted warehouse index in O(log n).
+- **9. Trees: traversal and BSTs** — Pre/in/post-order, level order, BST invariants, balanced trees.
+  - Real-world: ASTs, org charts, file systems and indexed lookups.
+- **10. Heaps and priority queues** — Heap property, heapq, top-K and streaming medians.
+  - Real-world: Job schedulers, Dijkstra frontiers and leaderboard maintenance.
+- **11. Graphs: BFS, DFS, topological sort** — Adjacency structures, visited sets, cyc</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/33-python-dsa/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-34">34. PyTorch Practice</h2><p>PyTorch Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># PyTorch Practice — essential notes
+
+Repo topic: `pytorch_practice` · 18 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Tensors: creation, dtypes, devices** — CPU/GPU tensors, views vs copies and dtype discipline.
+  - Real-world: Models that run on a laptop in dev and a GPU in prod identically.
+- **2. Autograd computational graphs** — requires_grad, backward() and graph freeing pitfalls.
+  - Real-world: Training loops that update the right parameters, measurably.
+- **3. nn.Module anatomy** — Layers as modules, parameters/buffers and state_dict loading.
+  - Real-world: Reusable blocks assembled into production architectures.
+- **4. Common layers: Linear, Conv, Embedding** — Shapes math for Linear/Conv2d/Embedding and when each applies.
+  - Real-world: Vision/NLP backbones sized correctly before training starts.
+- **5. Activations, normalisation, dropout** — ReLU/GELU, BatchNorm vs LayerNorm and eval-mode pitfalls.
+  - Real-world: Models whose train/val behaviour actually matches.
+- **6. Loss functions and metrics** — CrossEntropy/MSE, reduction modes and metric traps.
+  - Real-world: Classification services judged on the metric users feel.
+- **7. Optimizers and LR schedules** — SGD/AdamW, warmup+cosine schedules and weight decay honesty.
+  - Real-world: Training runs that converge in budget, reproducibly.
+- **8. Datasets and DataLoaders** — Map-style vs iterable datasets, collate functions and workers.
+  - Real-world: Pipelines feeding GPUs without starving them on I/O.
+- **9. Training loop fundamentals** — Zero-grad/forward/loss/backward/step order and clipping.
+  - Real-world: The canonical loop every teammate can debug at 2am.
+- **10. Validation, checkpointing, early stopping** — Saving best weights, resume-from-checkpoint correctness.
+  - Real-world: A week-long run recoverable after a cluster preemption.
+- **11. Transfer learning and fine-tuning** — Freezing backbones, discriminative LRs and head warming.
+  - Real-world: Shipping a domain model fin</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/34-pytorch-practice/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-35">35. React Practice</h2><p>React Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># React Practice — essential notes
+
+Repo topic: `react` · 18 lessons · full lessons live in that repo.
+
+## Topics
+- **1. React mental model and JSX** — Declarative UI from state, components as functions of props/state.
+  - Real-world: Dashboards re-rendering only the changed widget, not the page.
+- **2. Components, props and composition** — Small composable components, children patterns and keys.
+  - Real-world: A design system where ProductCard composes in listings and carts.
+- **3. State: useState and state colocation** — Local vs lifted state, immutable updates and derived state pitfalls.
+  - Real-world: A checkout form whose fields validate independently.
+- **4. Effects: useEffect done right** — Dependencies, cleanup, AbortController and avoiding effect chains.
+  - Real-world: Data fetching that cancels stale requests on fast navigation.
+- **5. Refs, uncontrolled patterns and DOM** — Mutating DOM sparingly, measuring and focusing imperatively.
+  - Real-world: File inputs and canvas charts embedded in React.
+- **6. Lists, keys and performance** — Stable keys, memoisation boundaries and virtualized lists.
+  - Real-world: A 10k-row admin table that stays at 60fps while scrolling.
+- **7. Forms and controlled inputs** — Controlled components, validation timing and accessibility.
+  - Real-world: Signup flows with inline errors announced to screen readers.
+- **8. Context and prop drilling** — Context for theme/auth, and its re-render costs.
+  - Real-world: Theme and current-user propagation without prop spaghetti.
+- **9. Custom hooks** — Extracting reusable logic (useFetch, useDebounce) with typed contracts.
+  - Real-world: Every list page sharing one tested data-fetching hook.
+- **10. Routing with React Router** — Nested routes, loaders, params and scroll restoration.
+  - Real-world: A docs site with deep-linkable pages and route-level code splitting.
+- **11. Code splitting and lazy loading** — React.lazy/Suspense route bundles and skeleton states.
+  - Real-world: Cut</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/35-react/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-36">36. Rust Basics (Production Track)</h2><p>Rust Basics (Production Track)</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Rust Basics (Production Track) — essential notes
+
+Repo topic: `rust_basicss` · 20 lessons · full lessons live in that repo.
+
+## Topics
+- **1. Rust toolchain: cargo, rustc, clippy** — Project layout, editions and lint-driven development.
+  - Real-world: Teams shipping warning-clean crates to crates.io.
+- **2. Ownership and moves** — Move semantics, Copy types and ownership transfer rules.
+  - Real-world: Buffers handed between pipeline stages without clones.
+- **3. Borrowing and lifetimes** — &amp; vs &amp;mut, lifetime elision and &#x27;static traps.
+  - Real-world: APIs that compile-time guarantee no use-after-free.
+- **4. References, slices and smart pointers** — Box/Rc/Arc trade-offs and when each is warranted.
+  - Real-world: Shared caches across threads with Arc&lt;Mutex&lt;T&gt;&gt;.
+- **5. Structs, enums and pattern matching** — Algebraic data types making illegal states unrepresentable.
+  - Real-world: State machines for connection lifecycles.
+- **6. Traits and generics** — Trait bounds, dyn vs impl Trait and blanket impls.
+  - Real-world: Pluggable storage backends behind one trait.
+- **7. Error handling: Result and thiserror** — ? propagation, custom error enums and anyhow at boundaries.
+  - Real-world: CLI tools reporting actionable errors with causes.
+- **8. Collections and iterators** — Vec/HashMap choices and lazy iterator adapters.
+  - Real-world: ETL transforms expressed as iterator pipelines.
+- **9. Closures and Fn traits** — Capture modes and higher-order functions.
+  - Real-world: Callback APIs for event-driven services.
+- **10. Modules, crates and visibility** — pub(crate) discipline and workspace layouts.
+  - Real-world: Monorepos where internals stay private by default.
+- **11. Testing and TDD in Rust** — Unit/integration tests, proptest basics and doc tests.
+  - Real-world: CI race + clippy gates for a production service.
+- **12. Async Rust: Tokio basics** — Async tasks, cancellation and .await discipline.
+  - Real-world: HTTP clients/servers handling thousands of i</pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/36-rust-basicss/README.md">Full lesson: doc, assignment & hints ↗</a></p><h2 id="lesson-37">37. Terraform Practice</h2><p>Terraform Practice</p><p><strong>Real-world:</strong> Indexed from its source repo.</p><pre># Terraform Practice — essential notes
+
+Repo topic: `terraform` · 17 lessons · full lessons live in that repo.
+
+## Topics
+- **1. IaC mental model and workflow** — plan/apply/destroy, state files and drift concepts.
+  - Real-world: Infrastructure reviewed like code before it touches cloud accounts.
+- **2. HCL syntax essentials** — Blocks, references, expressions and dynamic blocks.
+  - Real-world: Readable modules a reviewer can audit line by line.
+- **3. Providers and version pinning** — required_providers, lock files and provider upgrades.
+  - Real-world: Plans that stay identical until an upgrade is deliberate.
+- **4. State management and backends** — Remote state, locking, state surgery risks and imports.
+  - Real-world: Teams applying safely without state corruption races.
+- **5. Variables, locals, outputs and data sources** — Typed variables with validation and data-source lookups.
+  - Real-world: Environments parameterised without hard-coded IDs.
+- **6. Modules: structure and composition** — Reusable modules, versioning and composition patterns.
+  - Real-world: A VPC module reused by 12 services consistently.
+- **7. Resources lifecycle: create/update/replace** — -target dangers, replace triggers and taint concepts.
+  - Real-world: Zero-downtime replacements planned, not stumbled into.
+- **8. Workspaces vs per-env directories** — Trade-offs and the per-env-directory recommendation.
+  - Real-world: Promotion dev→prod through the same reviewed code.
+- **9. Looping: count vs for_each** — Stable addressing and moved blocks for refactors.
+  - Real-world: Renames that do not destroy and recreate production resources.
+- **10. Functions and expressions deep dive** — for expressions, conditionals and error handling in HCL.
+  - Real-world: Generated rulesets for firewalls and IAM policies.
+- **11. Testing terraform (native tests + terratest survey)** — terraform test with mocked providers in CI.
+  - Real-world: Plans proven before apply, in pull requests.
+- **12. Policy </pre><p><a href="https://github.com/ARtoRiAs10/my_notes/blob/main/lessons/37-terraform/README.md">Full lesson: doc, assignment & hints ↗</a></p></main></div></body></html>

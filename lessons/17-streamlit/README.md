@@ -29,3 +29,21 @@ Read the essential notes in `notes/`, then complete that repo's lesson assignmen
 - st.cache_data / st.cache_resource: A model loaded once per session, not per click.
 - Layout: columns, tabs, sidebar, containers: Report pages stakeholders actually read.
 - Charts: native, Plotly, Altair, PyDeck: Map dashboards over delivery data (see practice/plot.py).
+
+## 9. Hints & solutions (progressive — peek only when stuck)
+
+<details><summary>💡 Hint 1 — the concept</summary>
+
+Streamlit Practice
+</details>
+
+<details><summary>💡 Hint 2 — approach</summary>
+
+1) Restate the task in one sentence. 2) Handle empty/boundary inputs first. 3) Write the smallest version using Streamlit Practice. 4) Run it, compare with the expected output in §4, then extend.
+</details>
+
+<details><summary>✅ Full solution</summary>
+
+The complete worked solution is the lesson code file (`notes.md`) — run it and adapt it to your assignment variant. Real-world check: Indexed from its source repo.
+</details>
+

@@ -30,3 +30,21 @@ Read the essential notes in `notes/`, then complete that repo's lesson assignmen
 - Reducers and immutable updates: Todo/order lists updated without accidental mutation bugs.
 - combineReducers and slice design: Auth, cart and notifications evolving in separate teams.
 - Redux Toolkit (RTK) essentials: Boilerplate-light stores that still enforce serialisability.
+
+## 9. Hints & solutions (progressive — peek only when stuck)
+
+<details><summary>💡 Hint 1 — the concept</summary>
+
+Redux Practice
+</details>
+
+<details><summary>💡 Hint 2 — approach</summary>
+
+1) Restate the task in one sentence. 2) Handle empty/boundary inputs first. 3) Write the smallest version using Redux Practice. 4) Run it, compare with the expected output in §4, then extend.
+</details>
+
+<details><summary>✅ Full solution</summary>
+
+The complete worked solution is the lesson code file (`notes.md`) — run it and adapt it to your assignment variant. Real-world check: Indexed from its source repo.
+</details>
+

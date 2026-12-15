@@ -32,3 +32,21 @@ Read the essential notes in `notes/`, then complete that repo's lesson assignmen
 - Interfaces vs type aliases: API contracts shared between frontend and backend.
 - Union, intersection and literal types: Redux-style action types that cannot be malformed at runtime.
 - Generics: Type-safe event emitters and API clients.
+
+## 9. Hints & solutions (progressive — peek only when stuck)
+
+<details><summary>💡 Hint 1 — the concept</summary>
+
+TypeScript Practice
+</details>
+
+<details><summary>💡 Hint 2 — approach</summary>
+
+1) Restate the task in one sentence. 2) Handle empty/boundary inputs first. 3) Write the smallest version using TypeScript Practice. 4) Run it, compare with the expected output in §4, then extend.
+</details>
+
+<details><summary>✅ Full solution</summary>
+
+The complete worked solution is the lesson code file (`notes.md`) — run it and adapt it to your assignment variant. Real-world check: Indexed from its source repo.
+</details>
+

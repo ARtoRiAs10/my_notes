@@ -30,3 +30,21 @@ Read the essential notes in `notes/`, then complete that repo's lesson assignmen
 - Case classes, enums and pattern matching: Domain states that cannot be constructed invalidly.
 - Collections and for-comprehensions: ETL transforms readable as pipelines with error handling.
 - Functions, higher-order functions and closures: Combinators building DSLs for configuration.
+
+## 9. Hints & solutions (progressive — peek only when stuck)
+
+<details><summary>💡 Hint 1 — the concept</summary>
+
+Scala Practice
+</details>
+
+<details><summary>💡 Hint 2 — approach</summary>
+
+1) Restate the task in one sentence. 2) Handle empty/boundary inputs first. 3) Write the smallest version using Scala Practice. 4) Run it, compare with the expected output in §4, then extend.
+</details>
+
+<details><summary>✅ Full solution</summary>
+
+The complete worked solution is the lesson code file (`notes.md`) — run it and adapt it to your assignment variant. Real-world check: Indexed from its source repo.
+</details>
+
