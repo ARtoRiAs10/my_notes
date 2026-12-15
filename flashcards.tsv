@@ -1,0 +1,87 @@
+Assembly Language Practice	Assembly Language Practice
+Big Data Frameworks Practice	Big Data Frameworks Practice
+C Practice	C Practice
+Docker Practice	Docker Practice
+Framer Motion Practice	Framer Motion Practice
+Go System Design Practice	Go System Design Practice
+Java DSA Practice	Java DSA Practice
+Julia Practice	Julia Practice
+Kotlin Practice	Kotlin Practice
+Kubernetes Practice	Kubernetes Practice
+LLM From Scratch	LLM From Scratch
+PySide6 GUI Practice	PySide6 GUI Practice
+R Practice	R Practice
+Redux Practice	Redux Practice
+ROS 2 Practice	ROS 2 Practice
+Scala Practice	Scala Practice
+Streamlit Practice	Streamlit Practice
+TypeScript Practice	TypeScript Practice
+C++ Practice	C++ Practice
+Chatbot (OpenRouter, Free Models)	Chatbot (OpenRouter, Free Models)
+Dart Practice	Dart Practice
+Elixir Practice	Elixir Practice
+Erlang Practice	Erlang Practice
+Git & GitHub Mastery	Git & GitHub Mastery
+Go Practice	Go Practice
+JavaScript Practice	JavaScript Practice
+Java Practice	Java Practice
+Java System Design Practice	Java System Design Practice
+Jenkins Practice	Jenkins Practice
+Advanced Erlang Practice	Advanced Erlang Practice
+Odin Practice	Odin Practice
+Practice Backend (Production API)	Practice Backend (Production API)
+Python DSA Practice	Python DSA Practice
+PyTorch Practice	PyTorch Practice
+React Practice	React Practice
+Rust Basics (Production Track)	Rust Basics (Production Track)
+Terraform Practice	Terraform Practice
+What is Assembly Language Practice, and when do you reach for it?	Assembly Language Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Assembly Language Practice. What does it output and why?	Assembly Language Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Assembly Language Practice — essential notes Repo topic: `Assembly_lang` · 19 lessons · full lessons live in that repo.
+You're using Assembly Language Practice in a real system and it misbehaves under load/edge cases. What breaks first and	Assembly Language Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Big Data Frameworks Practice, and when do you reach for it?	Big Data Frameworks Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Big Data Frameworks Practice. What does it output and why?	Big Data Frameworks Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Big Data Frameworks Practice — essential notes Repo topic: `Big_data` · 16 lessons · full lessons live in that repo.
+You're using Big Data Frameworks Practice in a real system and it misbehaves under load/edge cases. What breaks first an	Big Data Frameworks Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is C Practice, and when do you reach for it?	C Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating C Practice. What does it output and why?	C Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # C Practice — essential notes Repo topic: `C-_` · 20 lessons · full lessons live in that repo.
+You're using C Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do you fix i	C Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Docker Practice, and when do you reach for it?	Docker Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Docker Practice. What does it output and why?	Docker Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Docker Practice — essential notes Repo topic: `Docker_practice` · 17 lessons · full lessons live in that repo.
+You're using Docker Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do you	Docker Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Framer Motion Practice, and when do you reach for it?	Framer Motion Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Framer Motion Practice. What does it output and why?	Framer Motion Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Framer Motion Practice — essential notes Repo topic: `Framer-motion_Practice` · 15 lessons · full lessons live in that repo.
+You're using Framer Motion Practice in a real system and it misbehaves under load/edge cases. What breaks first and how	Framer Motion Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Go System Design Practice, and when do you reach for it?	Go System Design Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Go System Design Practice. What does it output and why?	Go System Design Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Go System Design Practice — essential notes Repo topic: `Go_system_design_practice` · 20 lessons · full lessons live in that repo.
+You're using Go System Design Practice in a real system and it misbehaves under load/edge cases. What breaks first and h	Go System Design Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Java DSA Practice, and when do you reach for it?	Java DSA Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Java DSA Practice. What does it output and why?	Java DSA Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Java DSA Practice — essential notes Repo topic: `Java_dsa` · 20 lessons · full lessons live in that repo.
+You're using Java DSA Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do yo	Java DSA Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Julia Practice, and when do you reach for it?	Julia Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Julia Practice. What does it output and why?	Julia Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Julia Practice — essential notes Repo topic: `Julia-` · 18 lessons · full lessons live in that repo.
+You're using Julia Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do you f	Julia Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Kotlin Practice, and when do you reach for it?	Kotlin Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Kotlin Practice. What does it output and why?	Kotlin Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Kotlin Practice — essential notes Repo topic: `Kotlin_practice` · 18 lessons · full lessons live in that repo.
+You're using Kotlin Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do you	Kotlin Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Kubernetes Practice, and when do you reach for it?	Kubernetes Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Kubernetes Practice. What does it output and why?	Kubernetes Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Kubernetes Practice — essential notes Repo topic: `Kubernetes-Practice` · 18 lessons · full lessons live in that repo.
+You're using Kubernetes Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do	Kubernetes Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is LLM From Scratch, and when do you reach for it?	LLM From Scratch In practice: Indexed from its source repo.
+Write and explain code demonstrating LLM From Scratch. What does it output and why?	LLM From Scratch Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # LLM From Scratch — essential notes Repo topic: `LLM_from_Scratch` · 16 lessons · full lessons live in that repo.
+You're using LLM From Scratch in a real system and it misbehaves under load/edge cases. What breaks first and how do you	LLM From Scratch Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is PySide6 GUI Practice, and when do you reach for it?	PySide6 GUI Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating PySide6 GUI Practice. What does it output and why?	PySide6 GUI Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # PySide6 GUI Practice — essential notes Repo topic: `Python-PySide6-GUI-Practice` · 16 lessons · full lessons live in that repo.
+You're using PySide6 GUI Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do	PySide6 GUI Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is R Practice, and when do you reach for it?	R Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating R Practice. What does it output and why?	R Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # R Practice — essential notes Repo topic: `R-` · 20 lessons · full lessons live in that repo.
+You're using R Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do you fix i	R Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Redux Practice, and when do you reach for it?	Redux Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Redux Practice. What does it output and why?	Redux Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Redux Practice — essential notes Repo topic: `Redux_Practice` · 16 lessons · full lessons live in that repo.
+You're using Redux Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do you f	Redux Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is ROS 2 Practice, and when do you reach for it?	ROS 2 Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating ROS 2 Practice. What does it output and why?	ROS 2 Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # ROS 2 Practice — essential notes Repo topic: `Ros__` · 18 lessons · full lessons live in that repo.
+You're using ROS 2 Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do you f	ROS 2 Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Scala Practice, and when do you reach for it?	Scala Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Scala Practice. What does it output and why?	Scala Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Scala Practice — essential notes Repo topic: `Scala` · 16 lessons · full lessons live in that repo.
+You're using Scala Practice in a real system and it misbehaves under load/edge cases. What breaks first and how do you f	Scala Practice Diagnose in this order: (1) reproduce with the smallest failing input, (2) check the classic edge cases — empty/degenerate input, boundary values, shared-state mutation — (3) add a guard plus a regression test. Real-world anchor: Indexed from its source repo.
+What is Streamlit Practice, and when do you reach for it?	Streamlit Practice In practice: Indexed from its source repo.
+Write and explain code demonstrating Streamlit Practice. What does it output and why?	Streamlit Practice Run the lesson code, predict the output first, then verify — that prediction habit is what interviewers probe. ```markdown # Streamlit Practice — essential notes Repo topic: `Streamlit` · 15 lessons · full lessons live in that repo.

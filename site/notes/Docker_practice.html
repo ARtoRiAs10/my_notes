@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docker Practice notes · Practice Docs</title>
+<link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">
+<aside><h2 style="border:0;margin:.2rem 0"><a href="index.html" style="color:var(--ink)">📚 Practice Docs</a></h2>
+<input id="q" type="search" placeholder="Filter projects…" aria-label="Filter projects">
+<h3>Languages</h3>
+<a data-search="erlang_ erlang practice" href="erlang_.html">Erlang Practice</a>
+<a data-search="more_practice_in_erlang advanced erlang practice" href="more_practice_in_erlang.html">Advanced Erlang Practice</a>
+<a data-search="elixir elixir practice" href="elixir.html">Elixir Practice</a>
+<a data-search="odin odin practice" href="odin.html">Odin Practice</a>
+<a data-search="c-_ c practice" href="C-_.html">C Practice</a>
+<a data-search="c-plus_practice c++ practice" href="c-plus_practice.html">C++ Practice</a>
+<a data-search="assembly_lang assembly language practice" href="Assembly_lang.html">Assembly Language Practice</a>
+<a data-search="rust_basicss rust basics (production track)" href="rust_basicss.html">Rust Basics (Production Track)</a>
+<a data-search="go_practice_ go practice" href="go_practice_.html">Go Practice</a>
+<a data-search="java_practice java practice" href="java_practice.html">Java Practice</a>
+<a data-search="kotlin_practice kotlin practice" href="Kotlin_practice.html">Kotlin Practice</a>
+<a data-search="scala scala practice" href="Scala.html">Scala Practice</a>
+<a data-search="dart_practice dart practice" href="dart_practice.html">Dart Practice</a>
+<a data-search="julia- julia practice" href="Julia-.html">Julia Practice</a>
+<a data-search="r- r practice" href="R-.html">R Practice</a>
+<a data-search="javascript_practice javascript practice" href="javaScript_Practice.html">JavaScript Practice</a>
+<a data-search="typescript typescript practice" href="TypeScript.html">TypeScript Practice</a>
+<h3>Web &amp; frontend</h3>
+<a data-search="react react practice" href="react.html">React Practice</a>
+<a data-search="framer-motion_practice framer motion practice" href="Framer-motion_Practice.html">Framer Motion Practice</a>
+<a data-search="redux_practice redux practice" href="Redux_Practice.html">Redux Practice</a>
+<a data-search="python-pyside6-gui-practice pyside6 gui practice" href="Python-PySide6-GUI-Practice.html">PySide6 GUI Practice</a>
+<a data-search="streamlit streamlit practice" href="Streamlit.html">Streamlit Practice</a>
+<a data-search="chatbot chatbot (openrouter, free models)" href="chatbot.html">Chatbot (OpenRouter, Free Models)</a>
+<h3>Systems, infra &amp; backend</h3>
+<a class="on" data-search="docker_practice docker practice" href="Docker_practice.html">Docker Practice</a>
+<a data-search="kubernetes-practice kubernetes practice" href="Kubernetes-Practice.html">Kubernetes Practice</a>
+<a data-search="terraform terraform practice" href="terraform.html">Terraform Practice</a>
+<a data-search="jenkins jenkins practice" href="jenkins.html">Jenkins Practice</a>
+<a data-search="github git &amp; github mastery" href="github.html">Git &amp; GitHub Mastery</a>
+<a data-search="practice-backend practice backend (production api)" href="practice-backend.html">Practice Backend (Production API)</a>
+<a data-search="go_system_design_practice go system design practice" href="Go_system_design_practice.html">Go System Design Practice</a>
+<a data-search="java_system_design_practice java system design practice" href="java_system_design_practice.html">Java System Design Practice</a>
+<h3>Data &amp; AI</h3>
+<a data-search="big_data big data frameworks practice" href="Big_data.html">Big Data Frameworks Practice</a>
+<a data-search="pytorch_practice pytorch practice" href="pytorch_practice.html">PyTorch Practice</a>
+<a data-search="llm_from_scratch llm from scratch" href="LLM_from_Scratch.html">LLM From Scratch</a>
+<a data-search="ros__ ros 2 practice" href="Ros__.html">ROS 2 Practice</a>
+<a data-search="python-dsa python dsa practice" href="python-dsa.html">Python DSA Practice</a>
+<a data-search="java_dsa java dsa practice" href="Java_dsa.html">Java DSA Practice</a>
+<h3>Hub</h3>
+<a data-search="my_notes my notes — practice knowledge hub" href="my_notes.html">My Notes — Practice Knowledge Hub</a>
+</aside>
+<main><p class=meta><a href="../Docker_practice.html">← Docker Practice</a></p><h1>Docker Practice — essential notes</h1><p>Repo <code>Docker_practice</code> · 17 lessons · full lessons, code and assignments live in the GitHub repo.</p><ul><li><strong>1. Containers vs VMs mental model</strong> — Namespaces/cgroups, isolation limits and image layers.<br><em>Real-world:</em> Explaining to ops why a container is not a tiny VM.</li>
+<li><strong>2. Dockerfile authoring best practices</strong> — Layer caching order, .dockerignore and pinned bases.<br><em>Real-world:</em> Images that rebuild in seconds and scan clean.</li>
+<li><strong>3. Multi-stage builds</strong> — Builder vs runtime stages and distroless options.<br><em>Real-world:</em> A 900MB dev image shipping as 80MB in production.</li>
+<li><strong>4. BuildKit and layer caching</strong> — Cache mounts, BuildKit frontends and cache-busting awareness.<br><em>Real-world:</em> CI builds reusing layers across jobs safely.</li>
+<li><strong>5. Running and inspecting containers</strong> — docker run flags, exec/logs/stats and exit-code discipline.<br><em>Real-world:</em> Debugging a crashed container from logs and inspect output.</li>
+<li><strong>6. Volumes and bind mounts</strong> — Named volumes, persistence and permission pitfalls.<br><em>Real-world:</em> Databases surviving container replacement intact.</li>
+<li><strong>7. Networking: bridge, host, custom networks</strong> — Ports, DNS by container name and network isolation.<br><em>Real-world:</em> Microservices that find each other by name, not IPs.</li>
+<li><strong>8. Docker Compose for local stacks</strong> — Services, healthchecks, profiles and env files.<br><em>Real-world:</em> One-command dev environments matching production topology.</li>
+<li><strong>9. Environment and secrets handling</strong> — Build args vs runtime env, secrets mounts and never bake keys.<br><em>Real-world:</em> Images safe to publish to a public registry.</li>
+<li><strong>10. Users, capabilities and rootless</strong> — Non-root USER, dropped caps and read-only filesystems.<br><em>Real-world:</em> Containers that cannot trivially escalate if compromised.</li>
+<li><strong>11. Healthchecks and graceful shutdown</strong> — HEALTHCHECK, PID 1 signal handling and stop signals.<br><em>Real-world:</em> Zero-downtime deploys without dropped requests.</li>
+<li><strong>12. Image registries and tagging</strong> — GHCR/ECR, semver tags and immutable digests.<br><em>Real-world:</em> Rollbacks by digest when a tag was overwritten.</li>
+<li><strong>13. Scanning and SBOM (Trivy/Syft)</strong> — Vulnerability gates in CI and licence inventories.<br><em>Real-world:</em> Ship/no-ship decisions based on evidence, not hope.</li>
+<li><strong>14. Resource limits and observability</strong> — CPU/mem flags, stats and log drivers.<br><em>Real-world:</em> Noisy-neighbour containers throttled before they starve neighbours.</li>
+<li><strong>15. Compose for production-shaped staging</strong> — Restart policies, log rotation and backup volumes.<br><em>Real-world:</em> Staging that catches production failure modes early.</li>
+<li><strong>16. Debugging build failures</strong> — Buildx history, layer inspection and common cache traps.<br><em>Real-world:</em> &#x27;Works on my machine&#x27; images reproduced in CI.</li>
+<li><strong>17. Capstone: containerise a Python API + DB</strong> — Multi-stage image, compose stack, healthchecks and scan-clean gates.<br><em>Real-world:</em> A deployable service with a runbook.</li></ul></main></div><script src="assets/app.js"></script></body></html>

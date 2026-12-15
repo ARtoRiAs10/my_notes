@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assembly Language Practice notes · Practice Docs</title>
+<link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">
+<aside><h2 style="border:0;margin:.2rem 0"><a href="index.html" style="color:var(--ink)">📚 Practice Docs</a></h2>
+<input id="q" type="search" placeholder="Filter projects…" aria-label="Filter projects">
+<h3>Languages</h3>
+<a data-search="erlang_ erlang practice" href="erlang_.html">Erlang Practice</a>
+<a data-search="more_practice_in_erlang advanced erlang practice" href="more_practice_in_erlang.html">Advanced Erlang Practice</a>
+<a data-search="elixir elixir practice" href="elixir.html">Elixir Practice</a>
+<a data-search="odin odin practice" href="odin.html">Odin Practice</a>
+<a data-search="c-_ c practice" href="C-_.html">C Practice</a>
+<a data-search="c-plus_practice c++ practice" href="c-plus_practice.html">C++ Practice</a>
+<a class="on" data-search="assembly_lang assembly language practice" href="Assembly_lang.html">Assembly Language Practice</a>
+<a data-search="rust_basicss rust basics (production track)" href="rust_basicss.html">Rust Basics (Production Track)</a>
+<a data-search="go_practice_ go practice" href="go_practice_.html">Go Practice</a>
+<a data-search="java_practice java practice" href="java_practice.html">Java Practice</a>
+<a data-search="kotlin_practice kotlin practice" href="Kotlin_practice.html">Kotlin Practice</a>
+<a data-search="scala scala practice" href="Scala.html">Scala Practice</a>
+<a data-search="dart_practice dart practice" href="dart_practice.html">Dart Practice</a>
+<a data-search="julia- julia practice" href="Julia-.html">Julia Practice</a>
+<a data-search="r- r practice" href="R-.html">R Practice</a>
+<a data-search="javascript_practice javascript practice" href="javaScript_Practice.html">JavaScript Practice</a>
+<a data-search="typescript typescript practice" href="TypeScript.html">TypeScript Practice</a>
+<h3>Web &amp; frontend</h3>
+<a data-search="react react practice" href="react.html">React Practice</a>
+<a data-search="framer-motion_practice framer motion practice" href="Framer-motion_Practice.html">Framer Motion Practice</a>
+<a data-search="redux_practice redux practice" href="Redux_Practice.html">Redux Practice</a>
+<a data-search="python-pyside6-gui-practice pyside6 gui practice" href="Python-PySide6-GUI-Practice.html">PySide6 GUI Practice</a>
+<a data-search="streamlit streamlit practice" href="Streamlit.html">Streamlit Practice</a>
+<a data-search="chatbot chatbot (openrouter, free models)" href="chatbot.html">Chatbot (OpenRouter, Free Models)</a>
+<h3>Systems, infra &amp; backend</h3>
+<a data-search="docker_practice docker practice" href="Docker_practice.html">Docker Practice</a>
+<a data-search="kubernetes-practice kubernetes practice" href="Kubernetes-Practice.html">Kubernetes Practice</a>
+<a data-search="terraform terraform practice" href="terraform.html">Terraform Practice</a>
+<a data-search="jenkins jenkins practice" href="jenkins.html">Jenkins Practice</a>
+<a data-search="github git &amp; github mastery" href="github.html">Git &amp; GitHub Mastery</a>
+<a data-search="practice-backend practice backend (production api)" href="practice-backend.html">Practice Backend (Production API)</a>
+<a data-search="go_system_design_practice go system design practice" href="Go_system_design_practice.html">Go System Design Practice</a>
+<a data-search="java_system_design_practice java system design practice" href="java_system_design_practice.html">Java System Design Practice</a>
+<h3>Data &amp; AI</h3>
+<a data-search="big_data big data frameworks practice" href="Big_data.html">Big Data Frameworks Practice</a>
+<a data-search="pytorch_practice pytorch practice" href="pytorch_practice.html">PyTorch Practice</a>
+<a data-search="llm_from_scratch llm from scratch" href="LLM_from_Scratch.html">LLM From Scratch</a>
+<a data-search="ros__ ros 2 practice" href="Ros__.html">ROS 2 Practice</a>
+<a data-search="python-dsa python dsa practice" href="python-dsa.html">Python DSA Practice</a>
+<a data-search="java_dsa java dsa practice" href="Java_dsa.html">Java DSA Practice</a>
+<h3>Hub</h3>
+<a data-search="my_notes my notes — practice knowledge hub" href="my_notes.html">My Notes — Practice Knowledge Hub</a>
+</aside>
+<main><p class=meta><a href="../Assembly_lang.html">← Assembly Language Practice</a></p><h1>Assembly Language Practice — essential notes</h1><p>Repo <code>Assembly_lang</code> · 19 lessons · full lessons, code and assignments live in the GitHub repo.</p><ul><li><strong>1. CPU, registers and the fetch-decode cycle</strong> — General-purpose registers, RIP, flags and how instructions execute.<br><em>Real-world:</em> Reading any disassembly (crash dumps, malware triage) with comprehension.</li>
+<li><strong>2. Machine code vs assembly vs assembler</strong> — Mnemonics assembled to bytes; objdump/readelf inspection.<br><em>Real-world:</em> Verifying what a compiler really emitted for a hot loop.</li>
+<li><strong>3. x86-64 calling conventions (SysV)</strong> — Arguments, return values, caller/callee-saved registers and stack discipline.<br><em>Real-world:</em> Writing functions C can call — and debugging ones it cannot.</li>
+<li><strong>4. Stack frames and prologues/epilogues</strong> — push rbp; mov rbp,rsp patterns and red zone rules.<br><em>Real-world:</em> Tracing crashes to the exact return address corruption.</li>
+<li><strong>5. Data movement and arithmetic instructions</strong> — mov/lea differences, sign extension and flag-setting ALU ops.<br><em>Real-world:</em> Hand-optimised kernels matching compiler output instruction-for-instruction.</li>
+<li><strong>6. Control flow: cmp, conditional jumps, loops</strong> — Flags (ZF/SF/CF/OF) driving jae/jl/je families and loop idioms.<br><em>Real-world:</em> Reversing a licence check or a game anti-cheat logic path.</li>
+<li><strong>7. Functions, recursion and tail calls</strong> — Call/ret mechanics and when tail calls save stack.<br><em>Real-world:</em> Stack-overflow diagnosis in deeply recursive parsers.</li>
+<li><strong>8. Arrays, pointers and addressing modes</strong> — Base+index*scale addressing and pointer-chasing patterns.<br><em>Real-world:</em> Reading std::vector internals inside a stripped binary.</li>
+<li><strong>9. Strings and memory instructions</strong> — rep movsb/stosb, string ops and alignment rules.<br><em>Real-world:</em> Memcopy implementations and buffer-overflow mechanics (defensive).</li>
+<li><strong>10. Syscalls and Linux ABI</strong> — syscall instruction, rax numbers, and int 0x80 legacy interfaces.<br><em>Real-world:</em> Writing freestanding programs with no libc at all.</li>
+<li><strong>11. Assembler flavours: GAS vs NASM</strong> — AT&amp;T vs Intel syntax and choosing per project.<br><em>Real-world:</em> Reading distro sources and your own toolchain output interchangeably.</li>
+<li><strong>12. Linking, sections and ELF layout</strong> — .text/.data/.bss, relocations and ld script basics.<br><em>Real-world:</em> Understanding why a symbol is undefined at link time, instantly.</li>
+<li><strong>13. Compiler output reading exercises</strong> — -O0 vs -O2 disassembly of the same C function.<br><em>Real-world:</em> Knowing when to trust the compiler and when it pessimises.</li>
+<li><strong>14. Floating point: SSE basics</strong> — movss/movaps, scalar vs packed and ABI passing rules.<br><em>Real-world:</em> Vector kernels and ABI-boundary float bugs.</li>
+<li><strong>15. Optimization and manual intrinsics survey</strong> — Auto-vectoriser limits and hand-written SIMD assembly cases.<br><em>Real-world:</em> Hot codecs where asm still wins — done safely.</li>
+<li><strong>16. Debugging: gdb disassembly and breakpoints</strong> — break at addresses, stepi, examining registers/memory live.<br><em>Real-world:</em> Post-mortem of a production segfault from a core dump.</li>
+<li><strong>17. Security: shellcode concepts (defensive)</strong> — How exploits abuse stacks — and mitigations (NX, PIE, canaries, CET).<br><em>Real-world:</em> Hardening builds and incident response for memory-corruption bugs.</li>
+<li><strong>18. ARM64 preview</strong> — AArch64 registers (x0-x30), calling convention contrasts.<br><em>Real-world:</em> Raspberry Pi / Apple-Silicon firmware and driver reading.</li>
+<li><strong>19. Capstone: strlen + itoa in assembly with C tests</strong> — Hand-written routines linked into a C test harness, sanitizer-checked.<br><em>Real-world:</em> Proof the learning is real: working asm, tested from C.</li></ul></main></div><script src="assets/app.js"></script></body></html>

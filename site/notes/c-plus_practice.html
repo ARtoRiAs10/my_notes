@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C++ Practice notes · Practice Docs</title>
+<link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">
+<aside><h2 style="border:0;margin:.2rem 0"><a href="index.html" style="color:var(--ink)">📚 Practice Docs</a></h2>
+<input id="q" type="search" placeholder="Filter projects…" aria-label="Filter projects">
+<h3>Languages</h3>
+<a data-search="erlang_ erlang practice" href="erlang_.html">Erlang Practice</a>
+<a data-search="more_practice_in_erlang advanced erlang practice" href="more_practice_in_erlang.html">Advanced Erlang Practice</a>
+<a data-search="elixir elixir practice" href="elixir.html">Elixir Practice</a>
+<a data-search="odin odin practice" href="odin.html">Odin Practice</a>
+<a data-search="c-_ c practice" href="C-_.html">C Practice</a>
+<a class="on" data-search="c-plus_practice c++ practice" href="c-plus_practice.html">C++ Practice</a>
+<a data-search="assembly_lang assembly language practice" href="Assembly_lang.html">Assembly Language Practice</a>
+<a data-search="rust_basicss rust basics (production track)" href="rust_basicss.html">Rust Basics (Production Track)</a>
+<a data-search="go_practice_ go practice" href="go_practice_.html">Go Practice</a>
+<a data-search="java_practice java practice" href="java_practice.html">Java Practice</a>
+<a data-search="kotlin_practice kotlin practice" href="Kotlin_practice.html">Kotlin Practice</a>
+<a data-search="scala scala practice" href="Scala.html">Scala Practice</a>
+<a data-search="dart_practice dart practice" href="dart_practice.html">Dart Practice</a>
+<a data-search="julia- julia practice" href="Julia-.html">Julia Practice</a>
+<a data-search="r- r practice" href="R-.html">R Practice</a>
+<a data-search="javascript_practice javascript practice" href="javaScript_Practice.html">JavaScript Practice</a>
+<a data-search="typescript typescript practice" href="TypeScript.html">TypeScript Practice</a>
+<h3>Web &amp; frontend</h3>
+<a data-search="react react practice" href="react.html">React Practice</a>
+<a data-search="framer-motion_practice framer motion practice" href="Framer-motion_Practice.html">Framer Motion Practice</a>
+<a data-search="redux_practice redux practice" href="Redux_Practice.html">Redux Practice</a>
+<a data-search="python-pyside6-gui-practice pyside6 gui practice" href="Python-PySide6-GUI-Practice.html">PySide6 GUI Practice</a>
+<a data-search="streamlit streamlit practice" href="Streamlit.html">Streamlit Practice</a>
+<a data-search="chatbot chatbot (openrouter, free models)" href="chatbot.html">Chatbot (OpenRouter, Free Models)</a>
+<h3>Systems, infra &amp; backend</h3>
+<a data-search="docker_practice docker practice" href="Docker_practice.html">Docker Practice</a>
+<a data-search="kubernetes-practice kubernetes practice" href="Kubernetes-Practice.html">Kubernetes Practice</a>
+<a data-search="terraform terraform practice" href="terraform.html">Terraform Practice</a>
+<a data-search="jenkins jenkins practice" href="jenkins.html">Jenkins Practice</a>
+<a data-search="github git &amp; github mastery" href="github.html">Git &amp; GitHub Mastery</a>
+<a data-search="practice-backend practice backend (production api)" href="practice-backend.html">Practice Backend (Production API)</a>
+<a data-search="go_system_design_practice go system design practice" href="Go_system_design_practice.html">Go System Design Practice</a>
+<a data-search="java_system_design_practice java system design practice" href="java_system_design_practice.html">Java System Design Practice</a>
+<h3>Data &amp; AI</h3>
+<a data-search="big_data big data frameworks practice" href="Big_data.html">Big Data Frameworks Practice</a>
+<a data-search="pytorch_practice pytorch practice" href="pytorch_practice.html">PyTorch Practice</a>
+<a data-search="llm_from_scratch llm from scratch" href="LLM_from_Scratch.html">LLM From Scratch</a>
+<a data-search="ros__ ros 2 practice" href="Ros__.html">ROS 2 Practice</a>
+<a data-search="python-dsa python dsa practice" href="python-dsa.html">Python DSA Practice</a>
+<a data-search="java_dsa java dsa practice" href="Java_dsa.html">Java DSA Practice</a>
+<h3>Hub</h3>
+<a data-search="my_notes my notes — practice knowledge hub" href="my_notes.html">My Notes — Practice Knowledge Hub</a>
+</aside>
+<main><p class=meta><a href="../c-plus_practice.html">← C++ Practice</a></p><h1>C++ Practice — essential notes</h1><p>Repo <code>c-plus_practice</code> · 20 lessons · full lessons, code and assignments live in the GitHub repo.</p><ul><li><strong>1. C++ compilation model and toolchains</strong> — Translation units, headers, ODR and CMake builds.<br><em>Real-world:</em> Libraries that link cleanly across teams and platforms.</li>
+<li><strong>2. Values, references and RAII</strong> — RAII resource ownership, move semantics and rule of five.<br><em>Real-world:</em> File/socket handles that close on every exit path.</li>
+<li><strong>3. Pointers, arrays and bounds safety</strong> — Preferring spans/vectors; raw pointers only at boundaries.<br><em>Real-world:</em> Parsers that cannot read out of bounds on malformed input.</li>
+<li><strong>4. Control flow and functions</strong> — Guard clauses, constexpr and inline functions.<br><em>Real-world:</em> Hot loops with predictable branching for a game engine.</li>
+<li><strong>5. Classes, constructors and special members</strong> — Construction invariants, copy/move correctness and explainable APIs.<br><em>Real-world:</em> Geometry/value types safe to copy and thread through pipelines.</li>
+<li><strong>6. Templates and generics</strong> — Function/class templates, concepts and type traits basics.<br><em>Real-world:</em> Type-safe containers without code duplication.</li>
+<li><strong>7. STL containers deep dive</strong> — vector/deque/map/unordered_map complexity and invalidation rules.<br><em>Real-world:</em> Choosing structures whose asymptotics match access patterns.</li>
+<li><strong>8. STL algorithms and iterators</strong> — sort/find/transform pipelines replacing hand loops.<br><em>Real-world:</em> Data-cleaning jobs expressed declaratively and testably.</li>
+<li><strong>9. Smart pointers</strong> — unique_ptr/shared_ptr/weak_ptr ownership models.<br><em>Real-world:</em> Cyclic object graphs without leaks or double-frees.</li>
+<li><strong>10. Exceptions and noexcept</strong> — Exception safety guarantees and error-code boundaries.<br><em>Real-world:</em> Libraries whose destructors never throw during unwinding.</li>
+<li><strong>11. Move semantics and perfect forwarding</strong> — rvalue references, std::move discipline and forwarding refs.<br><em>Real-world:</em> Zero-copy buffers handed between pipeline stages.</li>
+<li><strong>12. Lambda, std::function and callbacks</strong> — Capturing rules and callable ownership.<br><em>Real-world:</em> Event handlers and async completions in GUI/engine code.</li>
+<li><strong>13. Concepts and ranges (C++20)</strong> — Constraints with readable errors and range pipelines.<br><em>Real-world:</em> Generic algorithms a compiler can diagnose clearly.</li>
+<li><strong>14. Concurrency: threads, mutex, atomics</strong> — Data races, lock ordering and lock-free trade-offs.<br><em>Real-world:</em> Thread pools feeding a physics/render pipeline.</li>
+<li><strong>15. Memory model and sanitizers</strong> — ASan/UBSan/TSan builds catching UB in CI.<br><em>Real-world:</em> Production crashes traced to a specific invalid access.</li>
+<li><strong>16. File, streams and std::format</strong> — fstream pitfalls, std::format and binary-safe I/O.<br><em>Real-world:</em> Config/log processors portable across platforms.</li>
+<li><strong>17. CMake and package management</strong> — Targets, find_package and vcpkg/Conan basics.<br><em>Real-world:</em> Reproducible builds for a multi-team native codebase.</li>
+<li><strong>18. Testing C++ (Catch2/GoogleTest) + TDD</strong> — Unit tests for pure logic and Given/When/Then specs.<br><em>Real-world:</em> A pricing engine whose refactors cannot drift silently.</li>
+<li><strong>19. Performance: profiling and optimisation</strong> — perf/VTune, cache behaviour and measuring before optimising.<br><em>Real-world:</em> A parser sped up 5x by fixing cache misses, not micro-tricks.</li>
+<li><strong>20. Security hardening</strong> — Fuzzing parsers, _GLIBCXX assertions and OWASP C++ guidance.<br><em>Real-world:</em> Network-facing C++ parsers surviving hostile input.</li></ul></main></div><script src="assets/app.js"></script></body></html>

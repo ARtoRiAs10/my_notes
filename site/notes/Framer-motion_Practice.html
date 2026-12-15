@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Framer Motion Practice notes · Practice Docs</title>
+<link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">
+<aside><h2 style="border:0;margin:.2rem 0"><a href="index.html" style="color:var(--ink)">📚 Practice Docs</a></h2>
+<input id="q" type="search" placeholder="Filter projects…" aria-label="Filter projects">
+<h3>Languages</h3>
+<a data-search="erlang_ erlang practice" href="erlang_.html">Erlang Practice</a>
+<a data-search="more_practice_in_erlang advanced erlang practice" href="more_practice_in_erlang.html">Advanced Erlang Practice</a>
+<a data-search="elixir elixir practice" href="elixir.html">Elixir Practice</a>
+<a data-search="odin odin practice" href="odin.html">Odin Practice</a>
+<a data-search="c-_ c practice" href="C-_.html">C Practice</a>
+<a data-search="c-plus_practice c++ practice" href="c-plus_practice.html">C++ Practice</a>
+<a data-search="assembly_lang assembly language practice" href="Assembly_lang.html">Assembly Language Practice</a>
+<a data-search="rust_basicss rust basics (production track)" href="rust_basicss.html">Rust Basics (Production Track)</a>
+<a data-search="go_practice_ go practice" href="go_practice_.html">Go Practice</a>
+<a data-search="java_practice java practice" href="java_practice.html">Java Practice</a>
+<a data-search="kotlin_practice kotlin practice" href="Kotlin_practice.html">Kotlin Practice</a>
+<a data-search="scala scala practice" href="Scala.html">Scala Practice</a>
+<a data-search="dart_practice dart practice" href="dart_practice.html">Dart Practice</a>
+<a data-search="julia- julia practice" href="Julia-.html">Julia Practice</a>
+<a data-search="r- r practice" href="R-.html">R Practice</a>
+<a data-search="javascript_practice javascript practice" href="javaScript_Practice.html">JavaScript Practice</a>
+<a data-search="typescript typescript practice" href="TypeScript.html">TypeScript Practice</a>
+<h3>Web &amp; frontend</h3>
+<a data-search="react react practice" href="react.html">React Practice</a>
+<a class="on" data-search="framer-motion_practice framer motion practice" href="Framer-motion_Practice.html">Framer Motion Practice</a>
+<a data-search="redux_practice redux practice" href="Redux_Practice.html">Redux Practice</a>
+<a data-search="python-pyside6-gui-practice pyside6 gui practice" href="Python-PySide6-GUI-Practice.html">PySide6 GUI Practice</a>
+<a data-search="streamlit streamlit practice" href="Streamlit.html">Streamlit Practice</a>
+<a data-search="chatbot chatbot (openrouter, free models)" href="chatbot.html">Chatbot (OpenRouter, Free Models)</a>
+<h3>Systems, infra &amp; backend</h3>
+<a data-search="docker_practice docker practice" href="Docker_practice.html">Docker Practice</a>
+<a data-search="kubernetes-practice kubernetes practice" href="Kubernetes-Practice.html">Kubernetes Practice</a>
+<a data-search="terraform terraform practice" href="terraform.html">Terraform Practice</a>
+<a data-search="jenkins jenkins practice" href="jenkins.html">Jenkins Practice</a>
+<a data-search="github git &amp; github mastery" href="github.html">Git &amp; GitHub Mastery</a>
+<a data-search="practice-backend practice backend (production api)" href="practice-backend.html">Practice Backend (Production API)</a>
+<a data-search="go_system_design_practice go system design practice" href="Go_system_design_practice.html">Go System Design Practice</a>
+<a data-search="java_system_design_practice java system design practice" href="java_system_design_practice.html">Java System Design Practice</a>
+<h3>Data &amp; AI</h3>
+<a data-search="big_data big data frameworks practice" href="Big_data.html">Big Data Frameworks Practice</a>
+<a data-search="pytorch_practice pytorch practice" href="pytorch_practice.html">PyTorch Practice</a>
+<a data-search="llm_from_scratch llm from scratch" href="LLM_from_Scratch.html">LLM From Scratch</a>
+<a data-search="ros__ ros 2 practice" href="Ros__.html">ROS 2 Practice</a>
+<a data-search="python-dsa python dsa practice" href="python-dsa.html">Python DSA Practice</a>
+<a data-search="java_dsa java dsa practice" href="Java_dsa.html">Java DSA Practice</a>
+<h3>Hub</h3>
+<a data-search="my_notes my notes — practice knowledge hub" href="my_notes.html">My Notes — Practice Knowledge Hub</a>
+</aside>
+<main><p class=meta><a href="../Framer-motion_Practice.html">← Framer Motion Practice</a></p><h1>Framer Motion Practice — essential notes</h1><p>Repo <code>Framer-motion_Practice</code> · 15 lessons · full lessons, code and assignments live in the GitHub repo.</p><ul><li><strong>1. Framer Motion install and core API</strong> — motion components, animate/initial/exit props and variants.<br><em>Real-world:</em> Page transitions that explain navigation instead of shocking users.</li>
+<li><strong>2. Animation props: transform and opacity</strong> — Animating only compositor-friendly properties to keep 60fps.<br><em>Real-world:</em> Cards sliding/fading without layout thrash on mobile.</li>
+<li><strong>3. Variants and staggered orchestrations</strong> — Variant labels propagating through trees and staggerChildren timing.<br><em>Real-world:</em> List items entering in sequence in a results-first search UI.</li>
+<li><strong>4. Gestures: hover, tap, focus, drag</strong> — whileHover/whileTap feedback and drag constraints with momentum.<br><em>Real-world:</em> Drag-to-reorder kanban columns with drop previews.</li>
+<li><strong>5. Layout animations and layoutId</strong> — Shared-element transitions and FLIP layout shifts.<br><em>Real-world:</em> Filter tabs where the underline glides between options.</li>
+<li><strong>6. AnimatePresence and exit animations</strong> — Unmount choreography for modals, toasts and route changes.<br><em>Real-world:</em> Deleting a cart row animates out instead of vanishing.</li>
+<li><strong>7. Scroll-based animations</strong> — useScroll/useTransform parallax and in-view triggers (whileInView).<br><em>Real-world:</em> A marketing page whose hero parallax respects reduced-motion.</li>
+<li><strong>8. Spring physics and transitions</strong> — Stiffness/damping/mass tuning vs duration-based tweens.<br><em>Real-world:</em> Drawer sheets that feel physical on touch devices.</li>
+<li><strong>9. Reduced motion and accessibility</strong> — MotionConfig reducedMotion and useReducedMotion fallbacks.<br><em>Real-world:</em> Vestibular-safe interfaces meeting WCAG motion guidance.</li>
+<li><strong>10. Performance budgets</strong> — LazyMotion + m components, bundle size and transform-only rules.<br><em>Real-world:</em> Keeping animation cost out of the critical bundle (INP &lt; 200ms).</li>
+<li><strong>11. Server/Client boundaries in Next.js-style apps</strong> — Marking animated leaves as client components only.<br><em>Real-world:</em> Streaming server-rendered pages with small animated islands.</li>
+<li><strong>12. SVG path animations</strong> — pathLength drawing, icon morphs and stroke animations.<br><em>Real-world:</em> Onboarding checkmarks that draw themselves on success.</li>
+<li><strong>13. Micro-interactions</strong> — Button press, toggle switches and like-button bursts.<br><em>Real-world:</em> Immediate tactile feedback on every primary action.</li>
+<li><strong>14. Testing animated components</strong> — Reduced-motion test modes and visual regression baselines.<br><em>Real-world:</em> CI ensuring a motion change did not break layout.</li>
+<li><strong>15. Design tokens for motion</strong> — Duration/easing scales shared with the design system.<br><em>Real-world:</em> Consistent 150/250/400ms motion language across product.</li></ul></main></div><script src="assets/app.js"></script></body></html>

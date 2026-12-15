@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jenkins Practice notes · Practice Docs</title>
+<link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">
+<aside><h2 style="border:0;margin:.2rem 0"><a href="index.html" style="color:var(--ink)">📚 Practice Docs</a></h2>
+<input id="q" type="search" placeholder="Filter projects…" aria-label="Filter projects">
+<h3>Languages</h3>
+<a data-search="erlang_ erlang practice" href="erlang_.html">Erlang Practice</a>
+<a data-search="more_practice_in_erlang advanced erlang practice" href="more_practice_in_erlang.html">Advanced Erlang Practice</a>
+<a data-search="elixir elixir practice" href="elixir.html">Elixir Practice</a>
+<a data-search="odin odin practice" href="odin.html">Odin Practice</a>
+<a data-search="c-_ c practice" href="C-_.html">C Practice</a>
+<a data-search="c-plus_practice c++ practice" href="c-plus_practice.html">C++ Practice</a>
+<a data-search="assembly_lang assembly language practice" href="Assembly_lang.html">Assembly Language Practice</a>
+<a data-search="rust_basicss rust basics (production track)" href="rust_basicss.html">Rust Basics (Production Track)</a>
+<a data-search="go_practice_ go practice" href="go_practice_.html">Go Practice</a>
+<a data-search="java_practice java practice" href="java_practice.html">Java Practice</a>
+<a data-search="kotlin_practice kotlin practice" href="Kotlin_practice.html">Kotlin Practice</a>
+<a data-search="scala scala practice" href="Scala.html">Scala Practice</a>
+<a data-search="dart_practice dart practice" href="dart_practice.html">Dart Practice</a>
+<a data-search="julia- julia practice" href="Julia-.html">Julia Practice</a>
+<a data-search="r- r practice" href="R-.html">R Practice</a>
+<a data-search="javascript_practice javascript practice" href="javaScript_Practice.html">JavaScript Practice</a>
+<a data-search="typescript typescript practice" href="TypeScript.html">TypeScript Practice</a>
+<h3>Web &amp; frontend</h3>
+<a data-search="react react practice" href="react.html">React Practice</a>
+<a data-search="framer-motion_practice framer motion practice" href="Framer-motion_Practice.html">Framer Motion Practice</a>
+<a data-search="redux_practice redux practice" href="Redux_Practice.html">Redux Practice</a>
+<a data-search="python-pyside6-gui-practice pyside6 gui practice" href="Python-PySide6-GUI-Practice.html">PySide6 GUI Practice</a>
+<a data-search="streamlit streamlit practice" href="Streamlit.html">Streamlit Practice</a>
+<a data-search="chatbot chatbot (openrouter, free models)" href="chatbot.html">Chatbot (OpenRouter, Free Models)</a>
+<h3>Systems, infra &amp; backend</h3>
+<a data-search="docker_practice docker practice" href="Docker_practice.html">Docker Practice</a>
+<a data-search="kubernetes-practice kubernetes practice" href="Kubernetes-Practice.html">Kubernetes Practice</a>
+<a data-search="terraform terraform practice" href="terraform.html">Terraform Practice</a>
+<a class="on" data-search="jenkins jenkins practice" href="jenkins.html">Jenkins Practice</a>
+<a data-search="github git &amp; github mastery" href="github.html">Git &amp; GitHub Mastery</a>
+<a data-search="practice-backend practice backend (production api)" href="practice-backend.html">Practice Backend (Production API)</a>
+<a data-search="go_system_design_practice go system design practice" href="Go_system_design_practice.html">Go System Design Practice</a>
+<a data-search="java_system_design_practice java system design practice" href="java_system_design_practice.html">Java System Design Practice</a>
+<h3>Data &amp; AI</h3>
+<a data-search="big_data big data frameworks practice" href="Big_data.html">Big Data Frameworks Practice</a>
+<a data-search="pytorch_practice pytorch practice" href="pytorch_practice.html">PyTorch Practice</a>
+<a data-search="llm_from_scratch llm from scratch" href="LLM_from_Scratch.html">LLM From Scratch</a>
+<a data-search="ros__ ros 2 practice" href="Ros__.html">ROS 2 Practice</a>
+<a data-search="python-dsa python dsa practice" href="python-dsa.html">Python DSA Practice</a>
+<a data-search="java_dsa java dsa practice" href="Java_dsa.html">Java DSA Practice</a>
+<h3>Hub</h3>
+<a data-search="my_notes my notes — practice knowledge hub" href="my_notes.html">My Notes — Practice Knowledge Hub</a>
+</aside>
+<main><p class=meta><a href="../jenkins.html">← Jenkins Practice</a></p><h1>Jenkins Practice — essential notes</h1><p>Repo <code>jenkins</code> · 15 lessons · full lessons, code and assignments live in the GitHub repo.</p><ul><li><strong>1. Jenkins architecture and controllers/agents</strong> — Controller vs agents, executors and label-based scheduling.<br><em>Real-world:</em> Builds running on agents that match production toolchains.</li>
+<li><strong>2. Declarative vs scripted pipelines</strong> — Jenkinsfile stages, parallel blocks and post conditions.<br><em>Real-world:</em> Pipelines readable by the whole team in code review.</li>
+<li><strong>3. Pipeline-as-code hygiene</strong> — Linting Jenkinsfiles, shared libraries and versioned config.<br><em>Real-world:</em> A pipeline bug fixed by a normal PR, tested on a branch.</li>
+<li><strong>4. Credentials and secrets handling</strong> — Credentials store, masking and least-privilege scopes.<br><em>Real-world:</em> No secrets echoed into build logs, ever.</li>
+<li><strong>5. Build triggers and webhooks</strong> — Push SCM, polling trade-offs and branch indexing.<br><em>Real-world:</em> Merges building automatically within seconds.</li>
+<li><strong>6. Maven/Gradle/Node/Python builds in Jenkins</strong> — Tool installers, caching and workspace cleanup.<br><em>Real-world:</em> Polygot repos building identically on every agent.</li>
+<li><strong>7. Testing stages and test reports</strong> — JUnit reporting, flaky-test quarantine patterns.<br><em>Real-world:</em> Red builds developers trust, with history.</li>
+<li><strong>8. Docker builds and publishing from Jenkins</strong> — Buildx in pipelines, registry login hygiene and image scanning.<br><em>Real-world:</em> Tagged images pushed only on green main builds.</li>
+<li><strong>9. Deployments and approvals</strong> — Manual gates (input), environments and rollback stages.<br><em>Real-world:</em> Production deploys with named human approval.</li>
+<li><strong>10. Matrix builds and parallelisation</strong> — Axes, fail-fast settings and executor economics.<br><em>Real-world:</em> A 40-minute suite finishing in 9 with parallelism.</li>
+<li><strong>11. Notifications and failure triage</strong> — Slack/email on failure vs noise budgets, culprit identification.<br><em>Real-world:</em> Broken builds fixed by owners within the hour.</li>
+<li><strong>12. Security hardening Jenkins</strong> — Signup lockdown, CSRF crumbs, agent trust boundaries.<br><em>Real-world:</em> A controller that is not a universal root shell.</li>
+<li><strong>13. Backups, JCasC and config as code</strong> — Configuration-as-Code YAML and controller backups.<br><em>Real-world:</em> Controller rebuilds from Git after corruption.</li>
+<li><strong>14. Shared libraries</strong> — vars/ steps and library versioning/testing.<br><em>Real-world:</em> One hardened pipeline reused by 30 repos.</li>
+<li><strong>15. Capstone: full CI/CD Jenkinsfile for a Python service</strong> — Checkout→test→scan→docker→(manual) deploy with reports.<br><em>Real-world:</em> A production-shaped Jenkins project with docs.</li></ul></main></div><script src="assets/app.js"></script></body></html>

@@ -136,6 +136,31 @@ their assignments (not merely read them):
 
 [INTERVIEW_QUESTIONS.md](INTERVIEW_QUESTIONS.md) — 50 actual interview questions with answers, code examples from the lessons, a rapid-fire revision table, common-mistakes table and a 7-day revision plan.
 
+## 🗺️ Roadmap & time estimates
+
+Estimated total study time: **~26 hours** (Foundation ≈30 min/lesson, Core ≈45 min, Advanced ≈60 min incl. assignments).
+- **Foundation** — lessons 1–14
+- **Core** — lessons 15–29
+- **Advanced + Capstone** — lessons 30–37
+- **Capstone** — combine the final lessons into one project (`lessons/CAPSTONE.md`)
+- **Interview** — [INTERVIEW_QUESTIONS.md](INTERVIEW_QUESTIONS.md) Top-50, then [CHEAT_SHEET.md](CHEAT_SHEET.md) on the last day
+
+```mermaid
+flowchart LR
+  A[Foundation lessons] --> B[Core lessons] --> C[Advanced lessons] --> D[Capstone project] --> E[Top-50 mock interview]
+  E --> F[Cheat-sheet final revision]
+```
+
+## 🎯 Revision pack
+
+- [CHEAT_SHEET.md](CHEAT_SHEET.md) — one-page hooks + mistakes table
+- [flashcards.tsv](flashcards.tsv) — import into Anki/process any spaced-repetition app (Topic ⇥ Hook, then Q ⇥ A)
+- `python3 quiz.py --count 10` — timed mock interview from the Top-50 (hides answers, self-scores)
+
+## 🌐 Combined docs website
+
+This project’s page on the combined practice-docs site: [my_notes site](https://github.com/ARtoRiAs10/my_notes/blob/main/site/my_notes.html) (deploy the whole site from the `my_notes` repo — see its README).
+
 ## License
 
 GPL-3.0 — see [LICENSE](LICENSE). Practice material: free to copy, adapt and share; keep the licence notice when you redistribute.

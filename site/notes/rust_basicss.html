@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rust Basics (Production Track) notes · Practice Docs</title>
+<link rel="stylesheet" href="assets/style.css"></head><body><div class="layout">
+<aside><h2 style="border:0;margin:.2rem 0"><a href="index.html" style="color:var(--ink)">📚 Practice Docs</a></h2>
+<input id="q" type="search" placeholder="Filter projects…" aria-label="Filter projects">
+<h3>Languages</h3>
+<a data-search="erlang_ erlang practice" href="erlang_.html">Erlang Practice</a>
+<a data-search="more_practice_in_erlang advanced erlang practice" href="more_practice_in_erlang.html">Advanced Erlang Practice</a>
+<a data-search="elixir elixir practice" href="elixir.html">Elixir Practice</a>
+<a data-search="odin odin practice" href="odin.html">Odin Practice</a>
+<a data-search="c-_ c practice" href="C-_.html">C Practice</a>
+<a data-search="c-plus_practice c++ practice" href="c-plus_practice.html">C++ Practice</a>
+<a data-search="assembly_lang assembly language practice" href="Assembly_lang.html">Assembly Language Practice</a>
+<a class="on" data-search="rust_basicss rust basics (production track)" href="rust_basicss.html">Rust Basics (Production Track)</a>
+<a data-search="go_practice_ go practice" href="go_practice_.html">Go Practice</a>
+<a data-search="java_practice java practice" href="java_practice.html">Java Practice</a>
+<a data-search="kotlin_practice kotlin practice" href="Kotlin_practice.html">Kotlin Practice</a>
+<a data-search="scala scala practice" href="Scala.html">Scala Practice</a>
+<a data-search="dart_practice dart practice" href="dart_practice.html">Dart Practice</a>
+<a data-search="julia- julia practice" href="Julia-.html">Julia Practice</a>
+<a data-search="r- r practice" href="R-.html">R Practice</a>
+<a data-search="javascript_practice javascript practice" href="javaScript_Practice.html">JavaScript Practice</a>
+<a data-search="typescript typescript practice" href="TypeScript.html">TypeScript Practice</a>
+<h3>Web &amp; frontend</h3>
+<a data-search="react react practice" href="react.html">React Practice</a>
+<a data-search="framer-motion_practice framer motion practice" href="Framer-motion_Practice.html">Framer Motion Practice</a>
+<a data-search="redux_practice redux practice" href="Redux_Practice.html">Redux Practice</a>
+<a data-search="python-pyside6-gui-practice pyside6 gui practice" href="Python-PySide6-GUI-Practice.html">PySide6 GUI Practice</a>
+<a data-search="streamlit streamlit practice" href="Streamlit.html">Streamlit Practice</a>
+<a data-search="chatbot chatbot (openrouter, free models)" href="chatbot.html">Chatbot (OpenRouter, Free Models)</a>
+<h3>Systems, infra &amp; backend</h3>
+<a data-search="docker_practice docker practice" href="Docker_practice.html">Docker Practice</a>
+<a data-search="kubernetes-practice kubernetes practice" href="Kubernetes-Practice.html">Kubernetes Practice</a>
+<a data-search="terraform terraform practice" href="terraform.html">Terraform Practice</a>
+<a data-search="jenkins jenkins practice" href="jenkins.html">Jenkins Practice</a>
+<a data-search="github git &amp; github mastery" href="github.html">Git &amp; GitHub Mastery</a>
+<a data-search="practice-backend practice backend (production api)" href="practice-backend.html">Practice Backend (Production API)</a>
+<a data-search="go_system_design_practice go system design practice" href="Go_system_design_practice.html">Go System Design Practice</a>
+<a data-search="java_system_design_practice java system design practice" href="java_system_design_practice.html">Java System Design Practice</a>
+<h3>Data &amp; AI</h3>
+<a data-search="big_data big data frameworks practice" href="Big_data.html">Big Data Frameworks Practice</a>
+<a data-search="pytorch_practice pytorch practice" href="pytorch_practice.html">PyTorch Practice</a>
+<a data-search="llm_from_scratch llm from scratch" href="LLM_from_Scratch.html">LLM From Scratch</a>
+<a data-search="ros__ ros 2 practice" href="Ros__.html">ROS 2 Practice</a>
+<a data-search="python-dsa python dsa practice" href="python-dsa.html">Python DSA Practice</a>
+<a data-search="java_dsa java dsa practice" href="Java_dsa.html">Java DSA Practice</a>
+<h3>Hub</h3>
+<a data-search="my_notes my notes — practice knowledge hub" href="my_notes.html">My Notes — Practice Knowledge Hub</a>
+</aside>
+<main><p class=meta><a href="../rust_basicss.html">← Rust Basics (Production Track)</a></p><h1>Rust Basics (Production Track) — essential notes</h1><p>Repo <code>rust_basicss</code> · 20 lessons · full lessons, code and assignments live in the GitHub repo.</p><ul><li><strong>1. Rust toolchain: cargo, rustc, clippy</strong> — Project layout, editions and lint-driven development.<br><em>Real-world:</em> Teams shipping warning-clean crates to crates.io.</li>
+<li><strong>2. Ownership and moves</strong> — Move semantics, Copy types and ownership transfer rules.<br><em>Real-world:</em> Buffers handed between pipeline stages without clones.</li>
+<li><strong>3. Borrowing and lifetimes</strong> — &amp; vs &amp;mut, lifetime elision and &#x27;static traps.<br><em>Real-world:</em> APIs that compile-time guarantee no use-after-free.</li>
+<li><strong>4. References, slices and smart pointers</strong> — Box/Rc/Arc trade-offs and when each is warranted.<br><em>Real-world:</em> Shared caches across threads with Arc&lt;Mutex&lt;T&gt;&gt;.</li>
+<li><strong>5. Structs, enums and pattern matching</strong> — Algebraic data types making illegal states unrepresentable.<br><em>Real-world:</em> State machines for connection lifecycles.</li>
+<li><strong>6. Traits and generics</strong> — Trait bounds, dyn vs impl Trait and blanket impls.<br><em>Real-world:</em> Pluggable storage backends behind one trait.</li>
+<li><strong>7. Error handling: Result and thiserror</strong> — ? propagation, custom error enums and anyhow at boundaries.<br><em>Real-world:</em> CLI tools reporting actionable errors with causes.</li>
+<li><strong>8. Collections and iterators</strong> — Vec/HashMap choices and lazy iterator adapters.<br><em>Real-world:</em> ETL transforms expressed as iterator pipelines.</li>
+<li><strong>9. Closures and Fn traits</strong> — Capture modes and higher-order functions.<br><em>Real-world:</em> Callback APIs for event-driven services.</li>
+<li><strong>10. Modules, crates and visibility</strong> — pub(crate) discipline and workspace layouts.<br><em>Real-world:</em> Monorepos where internals stay private by default.</li>
+<li><strong>11. Testing and TDD in Rust</strong> — Unit/integration tests, proptest basics and doc tests.<br><em>Real-world:</em> CI race + clippy gates for a production service.</li>
+<li><strong>12. Async Rust: Tokio basics</strong> — Async tasks, cancellation and .await discipline.<br><em>Real-world:</em> HTTP clients/servers handling thousands of idle connections.</li>
+<li><strong>13. Concurrency: threads, channels, atomics</strong> — Message passing, Send/Sync and lock-free counters.<br><em>Real-world:</em> Worker pools processing jobs with back-pressure.</li>
+<li><strong>14. Lifetimes in practice (hard cases)</strong> — Self-referential structs, lifetimes in traits and workarounds.<br><em>Real-world:</em> Parsers lending slices of borrowed buffers safely.</li>
+<li><strong>15. Macros</strong> — macro_rules patterns and when macros hurt readability.<br><em>Real-world:</em> Generated boilerplate for repetitive protocol messages.</li>
+<li><strong>16. Serde and JSON</strong> — Derive serialisation, deny_unknown_fields and streaming.<br><em>Real-world:</em> Strict webhook parsing rejecting unexpected fields.</li>
+<li><strong>17. FFI and unsafe discipline</strong> — unsafe blocks audited, raw pointers at boundaries only.<br><em>Real-world:</em> Wrapping a C library without exporting UB to users.</li>
+<li><strong>18. Profiling and performance</strong> — cargo flamegraph, allocation counting and bench harnesses.<br><em>Real-world:</em> A JSON pipeline cut from 900ms to 120ms by removing clones.</li>
+<li><strong>19. Publishing crates</strong> — Semver, docs.rs metadata and MSRV policy.<br><em>Real-world:</em> Libraries other teams can depend on for years.</li>
+<li><strong>20. Security: supply chain and audits</strong> — cargo-audit, pinned deps and OWASP Rust guidance.<br><em>Real-world:</em> SBOM-friendly releases for regulated customers.</li></ul></main></div><script src="assets/app.js"></script></body></html>
